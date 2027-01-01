@@ -1,0 +1,307 @@
+row_id,house_no,street,block,lot,lot_id,owner,ward
+1,6,Gifford Avenue,17804,36,17804-36,"6 Gifford, LLC",B
+2,9,Bergen Avenue,25503,30,25503-30,private individual,B
+3,10,Sherman Place,3702,36,3702-36,Dao Lam BSRE LLC,D
+4,11,Clinton Avenue,18801,10,18801-10,"Mauro Solution, LLC",F
+5,11,Vroom Street,12306,3,12306-3,private individual,C
+6,12,Lott Street,8001,21,8001-21,"12 Lott Street, LLC",C
+7,13,Lincoln Street,3403,12,3403-12,"113 Lincoln Street, LLC",D
+8,14,Lott Street,8001,22,8001-22,14 Lott Street. LLC,C
+8,14,Romaine Avenue,12004,42,12004-42,"14 Romaine Ave., LLC",C
+10,15,Manhattan Ave,4402,23,4402-23,private individual,D
+11,16,Bleecker ST,1507,28,1507-28,private individual,D
+12,16,Fulton Ave,25202,42,25202-42,Hudson Ventures LLC,A
+13,16,Lott Street,8001,23,8001-23,"16 Lott Street, LLC",C
+12,16,Wallis Avenue,10301,5,10301-5,private individual,C
+15,17,Freedom Place,24201,20,24201-20,Secretary of Housing and Urban Development,A
+16,18,Orchard Street,15104,2.01,15104-2.01,"18 Orchard JC, LLC",B
+17,20,Van Wagenen Avenue,12003,38,12003-38,20 VANW LLC,C
+18,23,Wallis Avenue,10203,65,10203-65,private individual,C
+19,24,Monticello Avenue,18604,9,18604-9,"CAPC NJ Asset Stabilization Fund 1, LLC",F
+20,25,Hancock Avenue,4405,27,4405-27,"25 Hancock JCNJ, LLC",D
+20,25,Perrine Avenue,10803,1,10803-1,"Perrine Avenue, LLC",C
+22,26,Beacon Ave,5903,28,5903-28,26 Beacon JC LLC,C
+22,26,Siedler Street,18503,33,18503-33,"RSM Palisade 461, LLC",F
+24,27,Hancock Avenue,4405,26,4405-26,27 Hancock JCNJ. LLC,D
+25,28,Beacon Avenue,5903,29,5903-29,Onan Properties LLC,C
+26,29,Stagg Street,5401,5,5401-5,private individual,D
+27,29,Van Reipen Avenue,7904,1,7904-1,private individual,C
+28,30,Cambridge Avenue,4405,12,4405-12,private individual,D
+29,31,Irving Street,804,10.02,804-10.02,Irving Street Commons LLC,D
+30,33,Graham Street,1504,14,1504-14,"9 Pierce Ave., LLC",D
+31,33,Irving St,804,10.01,804-10.01,Irving Street Commons LLC,D
+32,34,Charles St,2804,43,2804-43,377 Ogden Avenue JC LLC,D
+33,35,Fulton Ave,25903,19,25903-19,103 Ocean LLC,A
+34,35,Wright Avenue,10301,68,10301-68,Mindy Realty,C
+32,36,Claremont Avenue,22703,27,22703-27,private individual,F
+36,36,Westervelt PL,17205,21,17205-21,private individual,F
+37,37,Van Reipen Avenue,7905,19,7905-19,Green Home Investment LLC,C
+35,40,Cottage Street,7902,50,7902-50,"Shree Bhuvneshwari Realty, LLC",C
+39,42,Bryant Ave,10401,3,10401-3,Fusion Sights LLC,C
+40,42,Passaic AVE,1506,2,1506-2,private individual,D
+41,43,Van Reipen Avenue,7905,16,7905-16,Shellpoint Mortgage Servicing,C
+42,47,Van Reipen Avenue,7905,14,7905-14,private individual,C
+43,51,Dwight St,25202,6,25202-6,private individual,A
+44,51,Newkirk St,10801,14,10801-14,Newkirk Commons LLC,C
+43,55,Beach Street,4307,13,4307-13,private individual,C
+46,56,Bergen Avenue,24903,8,24903-8,private individual,A
+39,56,Williams Avenue,20501,78,20501-78,private individual,B
+48,61,Arlington Avenue,23603,4,23603-4,private individual,F
+45,61,Liberty Avenue,6303,2,6303-2,private individual,C
+50,63,Wegman Parkway,24103,6,24103-6,private individual,A
+51,65,Reservoir Avenue,5006,9,5006-9,"Abdev Group, LLC",D
+52,66,Oakland AVE,6806,26,6806-26,66 Oakland devlopment LLC,C
+53,70,Wayne ST,12901,30,12901-30,70 REALTY LLC,E
+50,75,Graham Street,1402,16,1402-16,"75 Graham Street, LLC",D
+55,76,Thorne ST,2104,53,2104-53,private individual,D
+50,77,Nelson Avenue,1301,40,1301-40,"77 Nelson, LLC",D
+57,77,Van Reypen Street,12101,31,12101-31,Adams Property LLC,C
+58,79,Warner Ave,27102,13,27102-13,Ballente Realty,A
+59,80,Boyd AVE,20601,46,20601-46,"AH 80 Boyd, LLC",B
+60,80,Wade ST,26403,28,26403-28,"Specialized Loan Servicing, LLC",A
+61,81,Hutton ST,4404,22,4404-22,private individual,D
+62,81,Orient Ave,22503,34,22503-34,Hudson Ventures LLC,F
+63,81,Sterling AVE,25304,6,25304-6,Federal National Mortgage Association,B
+64,81.5,Orient Ave,22503,33,22503-33,Hudson Caliber Holding LLC,F
+65,83,"Martin Luther King, Jr. Drive",24901,17,24901-17,Guardian Asset Management,A
+54,85,Armstrong Avenue,25801,12,25801-12,private individual,A
+67,88,Dwight St,25101,31,25101-31,"Hudson Ventures, LLC",F
+68,90,Webster Avenue,4505,16,4505-16,377 Ogden Avenue JC LLC,D
+69,91,Hancock Ave,2902,20,2902-20,91 Hancock Avenue Project LLC,D
+70,93,Zabriskie ST,3601,21,3601-21,"93 Zabriskie JCNJ, LLC",D
+62,95,Bidwell Avenue,24002,51,24002-51,private individual,F
+72,95,Ocean Ave.,29301,19,29301-19,private individual,A
+73,96,Clerk St,23302,46,23302-46,Guardian Asset Management,F
+74,97,Ocean Ave.,29301,18,29301-18,"97-99 Ocean Ave., LLC",A
+75,99,Belmont Ave.,16701,13,16701-13,"JVJC Management, LLC",F
+76,99,Ocean Ave.,29301,17,29301-17,"97-99 Ocean Ave., LLC",A
+65,99,Woodlawn Avenue,25802,5,25802-5,"629 Newark Ave., LLC",A
+78,101,Ocean Ave,29302,31,29302-31,103 Ocean LLC,A
+79,101,Poplar ST,703,21,703-21,"Kwality Builder, LLC",D
+80,102,Ferry Street,4402,49,4402-49,"102 Ferry St., LLC",D
+75,102,Van Horne Street,19902,7,19902-7,"102 Van Horne St. Holdings, LLC",A
+82,103,Claremont AVE,23201,8,23201-8,private individual,F
+83,103,Ocean AVE,29302,29,29302-29,103 Ocean LLC,A
+84,103,Poplar ST,703,20,703-20,Shellpoint Mortgage Servicing,D
+85,104,Armstrong Avenue,25802,1,25802-1,private individual,A
+86,109,Beacon AVE,5704,4,5704-4,"109-111 BEACON AVENUE, LLC & ETALS",C
+87,109,Saint Paul's Avenue,5702,6,5702-6,"SMVS Jersey City, LLC",C
+88,115,Beach ST,4203,5,4203-5,"Altisource Solutions, Inc.",D
+89,116,Old Bergen Road,29302,2,29302-2,"Barzel Oh Neh Hoset Menalecha, LLC",A
+74,116,Terhune Avenue,26201,66,26201-66,private individual,A
+91,117,Storms Avenue,15003,10,15003-10,"NJ Properties 117 USA, LLC",B
+92,119,Myrtle Avenue,23203,20,23203-20,private individual,F
+93,120,Hague Street,401,52,401-52,"Hague Street Partners, LLC",D
+94,120,Ocean Avenue,29401,9,29401-9,298 Atlantic Management LLC,A
+85,126,Logan Avenue,10202,9,10202-9,"7LienauPl, LLC",C
+96,126,New York Avenue,4504,2,4504-2,"126 New York Avenue, LLC",D
+95,128,Woodward Street,20101,7,20101-7,"Historic Development Partners, LLC",A
+96,128,Randolph Avenue,22704,36,22704-36,private individual,F
+99,130,Summit Avenue,15305,11.01,15305-11.01,"Hilltop View Holding, LLC",B
+100,131,Irving Street,704,4,704-4,private individual,D
+101,133,North Street,1505,7,1505-7,private individual,D
+102,134,New York Avenue,4504,6,4504-6,76 Hutton JC LLC,D
+103,138,Monticello Avenue,16902,14,16902-14,private individual,F
+104,140,Monticello Avenue,16902,15,16902-15,Monticello 140 LLC,F
+105,147,Lincoln Street,3402,5,3402-5,"147 Developer, LLC",D
+106,149,Monticello AVE,16701,22,16701-22,"149-151 Monticello Avenue, LLC",F
+107,150,Williams AVE,19102,18,19102-18,private individual,B
+108,151,Monticello Ave,16701,21,16701-21,"149-151 Monticello Avenue Associates, LLC",F
+109,151,Monticello AVE,16701,21,16701-21,"149-151 Monticello Avenue Associates, LLC",F
+110,152,Bidwell AVE,24001,68,24001-68,"152 Bidwell, LLC",F
+111,152,Bleecker ST,1203,77,1203-77,"John & Maryan, LLC",D
+112,156,Delaware Ave,16102,37,16102-37,"Altisource Solutions, Inc.",B
+113,159,Van Horne Street,20101,66,20101-66,private individual,A
+114,161,Newkirk ST,12106,29,12106-29,Hudson County Community college,C
+97,162,Van Nostrand Avenue,25601,30,25601-30,private individual,A
+116,166,Union Street,19501,45,19501-45,Soul Saving Church of God in Christ,F
+117,167,Baldwin AVE,10802,29,10802-29,ILD 44 Newkirk LLC,C
+105,170,Claremont Avenue,22503,51,22503-51,private individual,F
+119,170,Hutton St,3601,51,3601-51,Vaani Construction,D
+120,170,Lincoln Street,2601,38,2601-38,private individual,D
+121,171,Baldwin AVE,10802,26,10802-26,ILD 44 Newkirk LLC,C
+119,175,Hopkins Avenue,6601,4,6601-4,"175 Hopkins Ave., LLC",C
+123,177,Fulton AVE,25603,11,25603-11,private individual,A
+114,182,Webster Avenue,2905,32,2905-32,"182 Shree Ganesh, LLC",D
+125,184,Central Ave,4904,3,4904-3,Sherman Property LLC,D
+126,185,Bidwell Avenue,24002,3,24002-3,CEEAAR LLC,F
+127,195,Baldwin Avenue,10803,35,10803-35,"195 Baldwin Avenue Holdings, LLC",C
+128,195,Danforth AVE,28102,20,28102-20,GUARDIAN ASSET MANAGEMENT,A
+129,195,Grand ST,14205,13,14205-13,"Sussex Street Associates, LLC",F
+130,197,Hopkins Ave.,5503,4,5503-4,private individual,C
+131,197,Webster Ave,2904,18,2904-18,95 Webster JC LLC,D
+132,199,Webster Ave,2904,17,2904-17,Ogden & Zabriskie JC LLC,D
+133,202,Fairview Avenue,16302,61,16302-61,"MKWN Holdings, LLC",B
+134,203,Third Street,11301,2,11301-2,BSI Financial Services,E
+135,204,Webster Avenue,2905,42,2905-42,"Leonard Street Commons, LLC",D
+136,205,Thorne Street,2502,30,2502-30,private individual,D
+137,207,Fourth Street,11302,15,11302-15,"207 4th Street, LLC",E
+138,208,Thorne ST,2001,2,2001-2,Lima One Capital LLC,D
+134,214,Fourth Street,11303,35,11303-35,private individual,E
+135,216,Palisade Avenue,6001,8,6001-8,"214-216 Palisade Ave., LLC",D
+141,217,Fourth Street,11302,7,11302-7,"C&Z 217 4th Street, LLC",E
+136,219,Jewett Avenue,16402,21,16402-21,"219 Jewett, LLC",B
+143,221,Bayview Avenue,23403,18,23403-18,private individual,F
+144,221,Olean Avenue,14703,2,14703-2,private individual,B
+145,225,Montgomery ST,14101,12,14101-12,225 MONTGOMERY LLC,F
+146,227,Terrace AVE,1201,34,1201-34,"Cyprexx Services, LLC",D
+147,230,Bay ST,11403,27,11403-27,230 Bay Partners LLC,E
+148,234,Montgomery ST,12905,26,12905-26,234 REALTY LLC,E
+149,235,New Avenue,3805,5,3805-5,"235 New York, LLC",D
+150,236,Montgomery Street,12905,27,12905-27,private individual,E
+149,239,Montgomery Street,14101,6,14101-6,"239 Montgomery, LLC",F
+152,241,Clinton Avenue,18303,10,18303-10,private individual,B
+142,244,New York Avenue,3001,34,3001-34,"244 NYA, LLC",D
+144,252,Central Avenue,4404,3,4404-3,"AK 471, LLC",D
+155,253,Winfield Avenue,28502,18.02,28502-18.02,private individual,A
+156,262,Linden Avenue,28001,28,28001-28,private individual,A
+157,263,Columbia Avenue,603,44,603-44,"263 Columbia, LLC",D
+157,268,Boyd Avenue,19107,64,19107-64,private individual,B
+159,271,Webster Avenue,2301,35,2301-35,218 Webster JC LLC,D
+160,274,Seventh Street,10006,34,10006-34,"JGA Development, LLC",E
+152,274-276,Columbia Avenue,604,5,604-5,"274-276 Columbia Avenue, LLC",D
+162,275,Third Street,11108,12,11108-12,private individual,E
+163,275,Forrest Street,21305,16,21305-16,"275 Forrest, LLC",F
+164,275,Third Street,11108,12,11108-12,private individual,E
+165,279,Communipaw Avenue,20303,21,20303-21,"279 Communipaw Realty, LLC",A
+166,282,Danforth Avenue,26904,31,26904-31,"KBP21, LLC",A
+167,282,"Martin Luther King, Jr. Drive",23203,1,23203-1,Cenlar FSB,F
+168,282,Fulton Avenue,23904,40,23904-40,private individual,B
+169,288,Grand Street,14105,5,14105-5,"Open Water 6090, LLC",F
+170,294,Forrest ST,21301,35,21301-35,private individual,F
+171,294,Grand ST,14105,2,14105-2,private individual,F
+172,295,Ege AVE,20802,20,20802-20,private individual,B
+173,299,Bergen Avenue,22404,18,22404-18,private individual,B
+174,301,Fifth Street,11213,1,11213-1,88 COLES ST LLC,E
+175,304,Old Bergen Road,27004,50,27004-50,private individual,A
+176,305,Cator Avenue,26905,11,26905-11,"Specialized Loan Servicing, LLC",A
+177,310,"Martin Luther King, Jr. Drive",22604,22,22604-22,private individual,F
+178,312,Linden Avenue,26801,42,26801-42,private individual,A
+179,316,Garfield Avenue,28903,13,28903-13,private individual,A
+180,319,Fourth Street,11101,11,11101-11,"319-321 Fourth St., LLC",E
+181,321,Fourth Street,11101,10,11101-10,"319-321 Fourth St., LLC",E
+182,322,Princeton AVE,29505,41,29505-41,"322 Princeton Holdinsg, LLC",A
+183,324,Whiton Street,19005,26,19005-26,"95 Webster JC, LLC",A
+184,332,Randolph AVE,19703,22,19703-22,private individual,F
+185,334,Randolph AVE,19703,23,19703-23,private individual,F
+186,337,Communipaw Ave,20201,80,20201-80,private individual,A
+187,345,Central AVE,2802,28,2802-28,"KDL19, LLC",D
+188,348,Mercer LOOP,12503,22,12503-22,private individual,C
+189,349,West Side Avenue,21802,19,21802-19,"Seaview Homes, LLC",B
+190,351,Claremont AVE,22203,13,22203-13,Shellpoint Mortgage Servicing,B
+191,355,Webster Avenue,1604,11,1604-11,218 Webster JC LLC,D
+192,355.5,Fourth Street,9902,3,9902-3,private individual,E
+193,358,New Avenue,2304,5,2304-5,private individual,D
+194,358,Central Avenue,2901,34,2901-34,"358-360 Central Ave., LLC",D
+194,360,Arlington Avenue,18803,19,18803-19,"Arlington JC, LLC",F
+196,360,Central Avenue,2901,35,2901-35,"358-360 Central Ave., LLC",D
+197,367,Webster Avenue,1604,6,1604-6,private individual,D
+198,370,Bergen Avenue,21101,1,21101-1,private individual,F
+199,373.5,Bramhall Avenue,19901,25,19901-25,private individual,A
+200,375,Fourth Street,11002,6,11002-6,"DM Capital Group, LLC",E
+201,380,Palisade Avenue,3903,6,3903-6,Fourth Street JC LLC,D
+202,400,Palisade Avenue,3903,16,3903-16,"400-402 Palisade Holdings, LLC",D
+203,402,Palisade Avenue,3903,17,3903-17,"400-402 Palisade Holdings, LLC",D
+204,413,Liberty Avenue,2503,40,2503-40,"413 Liberty, LLC",D
+205,415,Palisade Avenue,3902,35.01,3902-35.01,377 Ogden Avenue JC LLC,D
+206,415.5,Monmouth Street,9902,17,9902-17,415 Monmouth Street Associates LLC,E
+207,417,Communipaw Avenue,18901,23,18901-23,"J.C. Mac Elroy Co., Inc.",A
+197,417,Monmouth Street,9902,16,9902-16,US Bank Trust National Association,E
+209,428,Pacific Avenue,17506,17,17506-17,private individual,A
+210,437,Ogden Avenue,2403,8,2403-8,437 Ogden Avenue Condominium Associations Inc.,D
+177,442,West Side Avenue,20901,65,20901-65,private individual,B
+212,444,Palisade Avenue,3002,9,3002-9,"318 Whiton JC, LLC",D
+213,454,Palisade Avenue,3002,13,3002-13,"Paho Properties, LLC",D
+214,457,Garfield Avenue,26602,37,26602-37,private individual,A
+215,461,Palisade Avenue,3001,22,3001-22,"CB Domestic Holdings, LLC",D
+216,461,Palisade Avenue,3001,22,3001-22,CB Domestic Holdings LLC,D
+217,479,"Martin Luther King, Jr. Drive",19501,28,19501-28,Hudson Ventures LLC,F
+218,479,Bramhall Avenue,19603,3,19603-3,private individual,F
+219,479,Martin Luther King Drive,19501,28,19501-28,"Hudson Ventures, LLC",F
+220,483,Mercer ST,13502,6,13502-6,"483 JC, LLC",C
+221,512,Ocean Avenue,24102,82,24102-82,Garden State Episcopal Community Development Corp.,A
+222,539,"Martin Luther King, Jr. Drive",18503,9,18503-9,Terry Developments LLC,F
+223,563,Communipaw Ave,18603,17.01,18603-17.01,Communipaw Development LLC,F
+224,569,Palisade Avenue,2304,25,2304-25,"569 Palisade, LLC",D
+225,605,Grove Street,7105,9,7105-9,"605 Grove St., LLC",E
+226,607,Grove Street,7105,8,7105-8,"605 Grove St., LLC",E
+227,610,Montgomery Street,12406,19,12406-19,private individual,C
+228,619,Marin Boulevard,7103,8,7103-8,"JCU Prop. H, LLC & JCU II H, LLC",E
+229,622,Bramhall Avenue,18506,10,18506-10,private individual,F
+230,625,Newark Avenue,8001,18,8001-18,"625 Newark Owner, LLC",C
+231,627,Newark Avenue,8001,17,8001-17,627-29 Newark Avenue. LLC,C
+232,629,Newark Avenue,8001,16,8001-16,627-29 Newark Avenue. LLC,C
+233,650,Route 440,20701,4,20701-4,"Water Street Lots 4-5, LLC",B
+234,746,Grand Street,18703,9,18703-9,private individual,F
+235,754,Garfield Avenue,23305,5,23305-5,Hudson Valley Residential Management,F
+236,789,Secaucus Road,401,22,401-22,"John & Matyan, LLC",D
+226,792,Communipaw Avenue,18301,67,18301-67,"792 Communipaw Holdings, LLC",B
+238,794,Ocean Avenue,21302,5,21302-5,private individual,F
+239,829,Bergen Avenue,13302,22,13302-22,29-31 COURT HOUSE PL LLC,C
+240,999,West Side Avenue,10402,9,10402-9,"Altawheed Center, Inc.",C
+208,208,Fifteenth Street,7102,8,7102-8,"15 Street Jersey, LLC",E
+242,1021,Summit Avenue,2705,18,2705-18,"1021 Summit, LLC",D
+243,1123,Summit Avenue,805,11,805-11,"1123 S Ave., LLC",D
+244,3342,John F. Kennedy Boulevard,3502,35,3502-35,"218 Webster JC, LLC",D
+245,112,Palisade Avenue,6901,15,6901-15,"JC OPCO, LLC",D
+246,116,Terhune Avenue,26201,66,26201-66,private individual,A
+247,119-121,Monticello Avenue,17907,31.01,17907-31.01,private individual,F
+248,123,Pearsall Avenue,29304,17,29304-17,private individual,A
+249,125,Monitor Street,17503,1.01,17503-1.01,Jersey City Redevelopment Agency,A
+250,14-22,Clinton Avenue,18705,35,18705-35,14-22 Clinton JC LLC 337,F
+251,145,Grant Avenue,18703,9,18703-9,private individual,F
+252,153,Van Nostrand Avenue,26402,12,26402-12,private individual,A
+235,154,Neptune Avenue,29203,46,29203-46,private individual,A
+254,156,Union Street,19501,40,19501-40,"Jersey Holdings USA, LLC",F
+255,159-159A,Virginia Avenue,21002,12,21002-12,"Lakay Virginia, LLC",B
+256,161,New York Avenue,4503,31,4503-31,"161 New York Ave, LLC",A
+257,163-5,Newark AVE,12704,15,12704-15,"165 Newark Ave. Fee, LLC",E
+258,169,Webster Avenue,3804,5,3804-5,"169 Webster JC, LLC",D
+259,169,Summit Avenue,15202,20,15202-20,"KNS Properties 2022, LLC",B
+260,1754,Kennedy Boulevard,28101,1,28101-1,"Siegel Shelter, LLC",A
+261,17A-19,Ash Street,17506,2,17506-2,Ash Street Property LLC,A
+262,182,Claremont Avenue,22503,58,22503-58,private individual,F
+263,197,Palisade Avenue,5902,20,5902-20,"197 Palisade Avenue, LLC",C
+264,200,Rose Avenue,25704,37,25704-37,private individual,A
+265,2012,Kennedy Boulevard,23001,1,23001-1,private individual,B
+266,205,Clinton Avenue,18303,27,18303-27,private individual,B
+267,206,Palisade Avenue,6001,9,6001-9,"Castle Realty Partners, LLC",D
+268,214,Fourth Street,11303,35,11303-35,private individual,E
+237,219,Jewett Avenue,16402,21,16402-21,"219 Jewett, LLC",B
+270,2303,Kennedy Boulevard,19303,37,19303-37,private individual,B
+271,251,Bergen Avenue,22401,9,22401-9,private individual,B
+272,26,Siedler Street,18503,33,18503-33,"PSA Partners, LLC",F
+273,26,Siedler Street,18503,36,18503-36,Hudson Ventrues. LLC,F
+274,268,Boyd Avenue,19107,64,19107-64,private individual,B
+256,277-301,West Side Avenue,22103,14,22103-14,"West Side Holdings, LP",B
+276,29,Summit Avenue,17101,35,17101-35,private individual,F
+277,299,Bergen Avenue,22404,18,22404-18,"Woodrow Properties, LLC",B
+278,299,Ege Avenue,20802,18,20802-18,private individual,B
+279,31,Claremont Avenue,23303,3,23303-3,private individual,F
+280,3148,John F. Kennedy Boulevard,5402,6,5402-6,"3148-3150 Kennedy, LLC",C
+281,319,Old Bergen Road,27005,5.01,27005-5.01,"Nooran, LLC",A
+282,330-334,Baldwin Avenue,8205,4,8205-4,"Linda Realty, Corp.",C
+283,3509,Kennedy Boulevard,2005,12,2005-12,private individual,D
+284,355.5,Fourth Street,9902,3,9902-3,private individual,E
+285,360,Arlington Avenue,18803,19,18803-19,private individual,F
+286,364-366,Palisade Avenue,5101,1,5101-1,"Roxy 364-366, LLC",D
+287,369,Webster Avenue,1604,5,1604-5,"Waverly Street, LLC",D
+288,414-414A,Pacific Avenue,17506,12,17506-12,"414 Pacific Holdings, LLC",A
+289,420-420A,Pacific Avenue,17506,13,17506-13,private individual,A
+290,46,Seaview Avenue,30106,33,30106-33,private individual,A
+291,4A,Dwight Street,25201,38,25201-38,298 Atlantic Management LLC,A
+292,54,Wayne Street,12901,22,12901-22,"54 Wayne, LLC",E
+293,56,Williams Avenue,20501,78,20501-78,private individual,B
+294,58,Gardner Avenue,16802,60,16802-60,"Gardner Ave Holdings, LLC",F
+295,60A,Rose Avenue,27102,5,27102-5,"60A Rose, LLC",A
+296,61,Prospect Street,5802,6,5802-6,"61 Prospect, LLC",D
+297,64,Broadway,9301,30.01,9301-30.01,"West Broadway Corbin, LP",C
+298,80,Astor Place,17002,55,17002-55,private individual,F
+299,815,Montgomery Street,14906,1,14906-1,"815 Montgomery Street, LLC",B
+300,87,Storms Avenue,15203,4,15203-4,"Jeet Singh, LLC",B
+301,9,Myrtle Avenue,23703,12,23703-12,"9 Myrtle Realty, LLC",F
+302,9-11,Troy Street,4801,13,4801-13,"Vilna Management, LLC",C
+303,93,Woodlawn Avenue,25802,8,25802-8,private individual,A
+304,94,Thorne Street,2104,62,2104-62,"94 Thorne St., LLC",D
+305,97,Charles Street,2604,24,2604-24,private individual,D
+306,98,Western Avenue,2501,9,2501-9,"FTF Properties, LLP",D

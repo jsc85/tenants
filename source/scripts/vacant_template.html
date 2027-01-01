@@ -1,0 +1,368 @@
+<title>Jersey City Vacant Lots</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* VOICE work: same civic field map as the tenant research map, so the two read as one project
+   IDEA a planner's land-use sheet: vacant parcels inked in solid colour on a pale city base
+   PICTURE the city map with every vacant lot drawn as its own outline, coloured by who owns it
+   COLOUR pale grey-blue ground; companies in deep orange (the focus), individuals violet, public grey-blue, institutions teal; lots on the city's vacant list in hot magenta
+   TYPE Public Sans + IBM Plex Mono for figures (as the housing map)
+   LAYOUT laptop: map left, ledger right (legend, selected lot/owner), owners table full width below; phone: stacked */
+:root{
+  --bg:#f3f6f7; --surface:#ffffff; --ink:#18232a; --muted:#5a6a74; --line:#d3dce1;
+  --ward:#e6ecef; --ward-hi:#d2dee4; --ward-edge:#8a9aa4; --focus:#2f6fbd;
+  --k-co:#d4561c; --k-ind:#7a5cc2; --k-gov:#6d8796; --k-inst:#16907f; --k-condo:#b0507e; --k-city:#e6007e; --plan:#8a8f2a; --st:#ffffff;
+  --font-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-data:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#10161a; --surface:#182026; --ink:#e2e9ed; --muted:#93a3ad; --line:#2a353c;
+  --ward:#1d262c; --ward-hi:#27333a; --ward-edge:#5f707a; --focus:#6ea3e6;
+  --k-co:#f07a3e; --k-ind:#a387e6; --k-gov:#8fa6b4; --k-inst:#3cbfab; --k-condo:#e07fa8; --k-city:#ff4fa8; --plan:#c2c75a; --st:#4b5d68; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10161a; --surface:#182026; --ink:#e2e9ed; --muted:#93a3ad; --line:#2a353c;
+  --ward:#1d262c; --ward-hi:#27333a; --ward-edge:#5f707a; --focus:#6ea3e6;
+  --k-co:#f07a3e; --k-ind:#a387e6; --k-gov:#8fa6b4; --k-inst:#3cbfab; --k-condo:#e07fa8; --k-city:#ff4fa8; --plan:#c2c75a; --st:#4b5d68; color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:14px;line-height:1.45;margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px;overflow-x:clip}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:10px}
+h1{font-size:24px;font-weight:800;letter-spacing:-.01em;margin:0}
+h2{font-size:12px;font-weight:600;color:var(--muted);margin:0 0 8px}
+.sub{color:var(--muted);margin:0}
+.num{font-family:var(--font-data);font-variant-numeric:tabular-nums}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-bottom:10px}
+.grp{display:inline-flex;align-items:center;gap:4px}
+.grp .lab{font-size:12px;color:var(--muted);margin-right:2px}
+.pill{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:4px 11px;font:12px var(--font-body);cursor:pointer;min-height:30px}
+.pill[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=search]{font:14px var(--font-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:6px 9px;width:min(320px,100%)}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}
+@media (max-width:860px){.app{grid-template-columns:minmax(0,1fr)}}
+.mapwrap{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+svg#map{display:block;width:100%;height:min(76vh,760px);touch-action:none;cursor:grab}
+svg#map.drag{cursor:grabbing}
+@media (max-width:860px){svg#map{height:60vh}}
+.zoom{position:absolute;top:10px;right:10px;display:flex;flex-direction:column;gap:4px}
+.zoom button{width:32px;height:32px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:4px;font:600 16px var(--font-body);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.scale{position:absolute;left:10px;bottom:8px;font-size:11px;color:var(--muted);background:var(--surface);padding:2px 6px;border-radius:3px}
+.ward{fill:var(--ward);stroke:var(--ward-edge);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.nbl{fill:var(--ward);stroke:var(--ward-edge);stroke-width:.9;vector-effect:non-scaling-stroke}
+.lbl{fill:var(--muted);font-family:var(--font-body);font-weight:800;text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--ward);stroke-width:3px}
+.nblbl{fill:var(--muted);font-family:var(--font-body);font-weight:700;text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--ward);stroke-width:3px}
+.edge{fill:none!important;pointer-events:none}
+:root{--pf0:#2f6fbd;--pf1:#d27a22;--pf2:#16907f;--pf3:#c43d4b;--pf4:#7a5cc2;--pf5:#8a8f2a;--pf6:#b5507f;--pf7:#3d8b3d;--pf8:#9c6b30;--pf9:#1f9bc4;--pf10:#c9970f;--pf11:#5563b8;--pfo:#a4b1b9;--pub:#5f6f78}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--pf0:#5b95e0;--pf1:#eb9845;--pf2:#3cbfab;--pf3:#e5636f;--pf4:#a387e6;--pf5:#c2c75a;--pf6:#e07fae;--pf7:#6cc26c;--pf8:#c9975c;--pf9:#55c3e8;--pf10:#e8c04a;--pf11:#8c98e8;--pfo:#4a5860;--pub:#8396a1}}
+:root[data-theme="dark"]{--pf0:#5b95e0;--pf1:#eb9845;--pf2:#3cbfab;--pf3:#e5636f;--pf4:#a387e6;--pf5:#c2c75a;--pf6:#e07fae;--pf7:#6cc26c;--pf8:#c9975c;--pf9:#55c3e8;--pf10:#e8c04a;--pf11:#8c98e8;--pfo:#4a5860;--pub:#8396a1}
+.lot.cl{stroke:var(--k-city);stroke-width:2}
+.lot.gap{stroke:var(--ink);stroke-width:2;stroke-dasharray:4 3;fill-opacity:.3}
+.lot.asmx{fill-opacity:.45}
+.gl{background:none;border:0;padding:0;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.gl:hover{color:var(--focus)}
+.plan{fill:var(--plan);fill-opacity:.13;stroke:var(--plan);stroke-width:1;vector-effect:non-scaling-stroke}
+.str{fill:none;stroke:var(--st);stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none}
+.str.mn{stroke-width:.7;stroke-opacity:.85}.str.mj{stroke-width:1.8}
+.lot{stroke-width:.8;vector-effect:non-scaling-stroke;cursor:pointer;fill-opacity:.85}
+.lot.dim{fill-opacity:.18;stroke-opacity:.25}
+.lot.hl{stroke:var(--ink);stroke-width:2;fill-opacity:1}
+.lot.sel{stroke:var(--ink);stroke-width:3;fill-opacity:1}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-bottom:12px}
+.chk{display:flex;align-items:center;gap:8px;padding:4px 0;cursor:pointer}
+.chk .sw{width:12px;height:12px;border-radius:2px;flex:none}
+.chk .ct{margin-left:auto;color:var(--muted);font-size:12px}
+.chk input{margin:0;flex:none}
+dl.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;margin:0;font-size:13px}
+dl.kv dt{color:var(--muted)}dl.kv dd{margin:0;overflow-wrap:anywhere}
+.addr{font-weight:800;font-size:16px;margin:0 0 2px}
+.meta{color:var(--muted);margin:0 0 8px;font-size:12.5px}
+.empty{color:var(--muted);margin:0}
+.lotlist{max-height:240px;overflow:auto;margin-top:8px;border-top:1px solid var(--line)}
+.lotlist button{display:flex;gap:8px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:5px 0;color:var(--ink);font:13px var(--font-body);cursor:pointer}
+.lotlist button:hover{color:var(--focus)}
+.conf{font-size:11px;padding:1px 6px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.conf.low{border-style:dashed}
+.note{font-size:12.5px;color:var(--muted);border-left:3px solid var(--k-co);padding:6px 10px;background:var(--surface);margin:0 0 12px;max-width:90ch}
+.tblhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:18px 0 8px}
+.tblhead h3{font-size:18px;margin:0}
+.tblwrap{overflow:auto;max-height:min(75vh,900px);background:var(--surface);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;font-size:12.5px;min-width:980px;width:100%}
+th{position:sticky;top:0;z-index:2;background:var(--surface);text-align:left;padding:8px;white-space:nowrap;border-bottom:1px solid var(--line);color:var(--muted);font-weight:600;cursor:pointer}
+th.r,td.r{text-align:right}
+th[aria-sort]{color:var(--ink)}
+td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child,th:first-child{position:sticky;left:0;background:var(--surface);box-shadow:inset -1px 0 0 var(--line)}
+th:first-child{z-index:3}
+td:first-child{z-index:1;min-width:220px;max-width:280px}
+tr.pick td{background:var(--ward-hi)}
+tbody tr{cursor:pointer}
+tbody tr:hover td{background:var(--ward)}
+td.tx{font-size:11.5px;color:var(--muted);min-width:240px;max-width:320px;line-height:1.35}
+.sw2{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:0}
+.more{margin-top:8px}
+#csvbox{position:fixed;inset:0;z-index:9;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px}
+#csvbox[hidden]{display:none}
+#csvbox>div{background:var(--surface);color:var(--ink);max-width:820px;width:100%;border-radius:8px;padding:14px}
+#csvbox textarea{width:100%;height:50vh;font:12px var(--font-data)}
+@media (max-width:600px){h1{font-size:21px}}
+</style>
+
+<header><h1>Jersey City vacant lots, parking and abandoned properties</h1>
+<p class="sub"><span class="num">__NLOTS__</span> lots: vacant land, parking, vacant and abandoned buildings, construction sites, and unbuilt or near-empty lots, coloured by owner group. Owners linked by name, mailing address, deeds or state filings are grouped, as on the housing map's Top landlords tab.</p></header>
+<div class="bar">
+  <span class="grp"><span class="lab">Boundaries</span><button class="pill" id="bW" aria-pressed="true">Wards</button><button class="pill" id="bN" aria-pressed="false">Neighborhoods</button></span>
+  <span class="grp"><span class="lab">Filter</span><button class="pill" id="fA" aria-pressed="false" title="Owners holding 3 or more lots that touch, with any gaps between them">Assemblages only</button></span>
+  <span class="grp"><span class="lab">Overlay</span><button class="pill" id="oP" aria-pressed="false">Redevelopment plans</button><button class="pill" id="oS" aria-pressed="true">Streets</button></span>
+  <input type="search" id="q" placeholder="Search owner, address or lot" aria-label="Search owner, address or lot">
+</div>
+<p class="note">The tests are the ones used for the Monticello list, applied citywide. Each lot has one type, checked in this order: abandoned property list; under construction; vacant building list, a city vacant-property case or a state registry status of vacant, boarded and sealed, or under renovation; parking or paved lot; approved or proposed but not built; vacant land; little or no building value. Parks, schools, churches and condo common areas are left out unless a city list names them. Piers, land under water and permanent parkland are always left out (Liberty State Park and other state DEP land, public land on the river or bay, park and open-space lots in a partner project's buildout model, and piers such as LeFrak's Sixth Street Pier). A lot with a planning approval counts as not built only when no real building stands on it. City vacant-property cases are known only for lots searched in the city's permit system (about 4,900), and leave out cases the city closed as unfounded or that are older than the building. Click a lot or a table row to see the owner group and every lot it holds; click again to clear.</p>
+<p class="note" id="asmnote" hidden><b>Assemblages:</b> one private owner (a linked owner group, or one owner name) holding 3 or more lots whose outlines share an edge, with at least one of them on this map. Finished high-rises (7 or more stories) are left out. A <b>gap</b> (dashed outline) is someone else's lot sitting between two of the owner's lots that do not touch, no bigger than 1.5 times the larger of them, as at 14 Nevin St. With this filter on, the owner's built lots in the run are shown too (paler). Lots across a street are not joined.</p>
+<div class="app">
+  <div class="mapwrap">
+    <svg id="map" role="img" aria-label="Map of Jersey City with vacant lots outlined and coloured by owner"></svg>
+    <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">&minus;</button><button id="zr" aria-label="Reset view" style="font-size:12px">&#10226;</button></div>
+    <div class="scale" id="scale">Scroll or use buttons to zoom, drag to pan</div>
+  </div>
+  <div>
+    <div class="panel"><h2>Type</h2><div id="typ"></div></div>
+    <div class="panel"><h2>Planning and zoning</h2><div id="app"></div></div>
+    <div class="panel"><h2>Owner groups with the most lots</h2><div id="leg"></div></div>
+    <div class="panel" id="det"><h2>Selected</h2><p class="empty">Select a lot on the map or an owner in the table.</p></div>
+  </div>
+</div>
+<div class="tblhead"><h3>Top owners of vacant, parking and abandoned lots</h3><span class="sub" id="tcount"></span>
+  <button class="pill" id="pub" aria-pressed="false">Include public and institutional owners</button>
+  <button class="pill" id="csv">Download table (CSV)</button></div>
+<div class="tblwrap"><table><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
+<button class="pill more" id="more">Show all</button>
+<div class="tblhead"><h3>Lots shown</h3><span class="sub" id="lcount"></span><button class="pill" id="lcsv">Download lots (CSV)</button></div>
+<div class="tblwrap"><table><thead><tr id="lth"></tr></thead><tbody id="ltb"></tbody></table></div>
+<button class="pill more" id="lmore">Show all</button>
+
+<script>
+{
+const NS="http://www.w3.org/2000/svg";
+const KN={co:"Companies (LLCs and corporations)",ind:"Individuals",gov:"Government, transit and utilities",inst:"Religious, schools and nonprofits",condo:"Condo and homeowner associations"};
+const AN={appr:"Approved by the Planning or Zoning Board",pend:"Application heard or pending, not approved",none:"No board application on file"};
+const TN={land:"Vacant land",park:"Parking and paved lots",vbldg:"Vacant buildings (city list, city vacant-property case or state registry)",aband:"Abandoned properties (city list)",uc:"Under construction",unbuilt:"Approved or proposed, not built",lowval:"Little or no building value",pubempty:"Public buildings with no homes in use"};
+const KS={co:"Company",ind:"Individual",gov:"Public",inst:"Institution",condo:"Association"};
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>Number(n||0).toLocaleString("en-US");
+const acres=sq=>(sq/43560).toFixed(sq<43560?2:1);
+const TNX={...TN,asm:"In an assemblage: built lot or gap"};
+const st={asm:false,city:false,bound:"w",plans:false,streets:true,show:new Set(["top","oth","pub"]),types:new Set(Object.keys(TN)),apps:new Set(["appr","pend","none"]),q:"",sel:null,grp:null,pub:false,sk:"_n",sd:-1,all:false};
+try{const s=JSON.parse(localStorage.getItem("jcvac")||"{}");if(s.bound)st.bound=s.bound;if(s.plans!=null)st.plans=s.plans;if(s.streets!=null)st.streets=s.streets;}catch(_){}
+const save=()=>{try{localStorage.setItem("jcvac",JSON.stringify({bound:st.bound,plans:st.plans,streets:st.streets}));}catch(_){}};
+Promise.all(["base.json","lots.json","groups.json","asm.json"].map(f=>fetch(f).then(r=>r.json()))).then(([B,LOTS,GRP,ASM])=>{
+  const ABY=Object.fromEntries(ASM.map(a=>[a.id,a]));
+  const GBY=Object.fromEntries(GRP.map(g=>[g.id,g]));
+  LOTS.forEach(x=>{x.gid=x.gid||x.g||("name:"+x.o);x.cl=x.why.includes("city vacant lot list");});
+  GRP.forEach(g=>{g.n=g.n||g.id.replace(/^name:/,"");});
+  LOTS.forEach(x=>{if(!GBY[x.gid]){const g={id:x.gid,n:x.o,c:"",t:x.t,vl:0,sq:0,gl:0,gu:0,on:1,names:x.o,nn:1,ev:"",ma:x.ma,co:"",nt:"",ids:[]};GBY[x.gid]=g;GRP.push(g);}});
+  // Colour by named owner group (LLCs linked as on the Top landlords tab): the 12 private groups holding the most lots
+  const PRIV=t=>t==="co"||t==="ind";
+  // The 12 groups (and their colours) follow the type and planning filters
+  let cnt={},TOP=[],TI={};
+  const vis=x=>st.apps.has(x.ab)&&(st.asm?!!x.as&&(x.c==="asm"||st.types.has(x.c)):st.types.has(x.c));
+  function rank(){cnt={};LOTS.forEach(x=>{if(PRIV(x.t)&&vis(x))cnt[x.gid]=(cnt[x.gid]||0)+1;});
+    TOP=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||GBY[a].n.localeCompare(GBY[b].n)).slice(0,12);TI=Object.fromEntries(TOP.map((g,i)=>[g,i]));}
+  rank();
+  const band=x=>x.gid in TI?"top":PRIV(x.t)?"oth":"pub";
+  const col=x=>st.asm&&x.as?`var(--pf${ABY[x.as].ci})`:x.gid in TI?`var(--pf${TI[x.gid]})`:PRIV(x.t)?"var(--pfo)":"var(--pub)";
+  let minLng=1e9,maxLng=-1e9,minLat=1e9,maxLat=-1e9;
+  Object.values(B.wards).forEach(w=>w.pts.forEach(([x,y])=>{minLng=Math.min(minLng,x);maxLng=Math.max(maxLng,x);minLat=Math.min(minLat,y);maxLat=Math.max(maxLat,y);}));
+  const S=10000,kx=Math.cos((minLat+maxLat)/2*Math.PI/180);
+  const px=l=>(l-minLng)*kx*S, py=l=>(maxLat-l)*S;
+  const W0=px(maxLng),H0=py(minLat),pad=W0*.03;
+  const home={x:-pad,y:-pad,w:W0+2*pad,h:H0+2*pad}; let v={...home};
+  const svg=document.getElementById("map");
+  const mk=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e;};
+  // layer order as on the tenant map: boundary fills, streets, boundary lines redrawn over the streets, plans, lots, labels
+  const gB=mk("g"),gS=mk("g"),gE=mk("g"),gP=mk("g"),gL=mk("g"),gT=mk("g"); svg.append(gB,gS,gE,gP,gL,gT);
+  const centroid=ring=>{let a=0,cx=0,cy=0;for(let i=0;i<ring.length-1;i++){const [x1,y1]=ring[i],[x2,y2]=ring[i+1],f=x1*y2-x2*y1;a+=f;cx+=(x1+x2)*f;cy+=(y1+y2)*f}a/=2;return [cx/(6*a),cy/(6*a)]};
+  const path=rings=>rings.map(r=>"M"+r.map(([x,y])=>px(x).toFixed(1)+","+py(y).toFixed(1)).join("L")+"Z").join("");
+  const flat=a=>{let d="M";for(let i=0;i<a.length;i+=2)d+=(i?"L":"")+px(a[i]).toFixed(1)+","+py(a[i+1]).toFixed(1);return d;};
+  const ppu=()=>{const w=svg.clientWidth,h=svg.clientHeight;return Math.min(w/v.w,h/v.h)||1;};
+  const setV=()=>svg.setAttribute("viewBox",`${v.x} ${v.y} ${v.w} ${v.h}`);
+  function drawBase(){
+    gB.replaceChildren(); gE.replaceChildren(); const labs=[];
+    if(st.bound==="w") Object.entries(B.wards).forEach(([k,w])=>{gB.append(mk("path",{d:path([w.pts]),class:"ward"}));
+      let [cx,cy]=centroid(w.pts.map(([x,y])=>[px(x),py(y)])); if(k==="A"){cx=px(-74.083);cy=py(40.695);}
+      labs.push([`Ward ${k}`,cx,cy,"lbl"]);});
+    else B.nbh.forEach(n=>{gB.append(mk("path",{d:path(n.rings),class:"nbl"}));
+      const big=n.rings.reduce((a,r)=>r.length>a.length?r:a,n.rings[0]).map(([x,y])=>[px(x),py(y)]);
+      const [cx,cy]=centroid(big); labs.push([n.n.replace("Palus Hook","Paulus Hook"),cx,cy,"nblbl"]);});
+    gB.querySelectorAll("path").forEach(p=>{const c=p.cloneNode(false);c.classList.add("edge");gE.append(c);});
+    gT.replaceChildren(...labs.map(([t,x,y,c])=>{const e=mk("text",{x,y,class:c});e.textContent=t;return e;}));
+    gP.replaceChildren(); if(st.plans) B.plans.forEach(p=>{const e=mk("path",{d:path(p.rings),class:"plan"});const tt=mk("title");tt.textContent=p.n+" redevelopment plan";e.append(tt);gP.append(e);});
+    gS.replaceChildren(); if(st.streets){gS.append(mk("path",{d:B.streets.minor.map(flat).join(""),class:"str mn"}),mk("path",{d:B.streets.major.map(flat).join(""),class:"str mj"}));}
+  }
+  const inQ=x=>!st.q||(x.o+" "+x.a+" "+x.k+" "+(GBY[x.gid]||{}).n).toUpperCase().includes(st.q);
+  function drawLots(){
+    const u=1/ppu(), frag=document.createDocumentFragment(); const sx=st.sel&&LOTS.find(y=>y.k===st.sel), selAs=sx&&sx.as;
+    gL.replaceChildren();
+    LOTS.forEach((x,i)=>{
+      if(!st.show.has(band(x))||!vis(x)) return;
+      const on=inQ(x)&&(!st.grp||x.gid===st.grp||(st.asm&&selAs&&x.as===selAs));   // with Assemblages on, the selected lot's whole run stays lit
+      const cls="lot"+(st.asm&&x.gp?" gap":"")+(st.asm&&x.c==="asm"&&!x.gp?" asmx":"")+(st.city&&x.cl?" cl":"")+(st.grp&&x.gid===st.grp?" hl":"")+(st.sel===x.k?" sel":"")+((st.grp||st.q)&&!on?" dim":"");
+      // tiny lots get a dot so they stay visible when the whole city is in view
+      let ext=0; if(x.r.length){const xs=x.r[0].map(p=>p[0]);ext=(Math.max(...xs)-Math.min(...xs))*kx*S/u;}
+      const e= ext<5 ? mk("circle",{cx:px(x.lng),cy:py(x.lat),r:((st.grp&&x.gid===st.grp?5:3)*u).toFixed(2),class:cls,fill:col(x),stroke:col(x)})
+                     : mk("path",{d:path(x.r),class:cls,fill:col(x),stroke:col(x)});
+      e.dataset.i=i; frag.append(e);
+    });
+    gL.append(frag);
+    gT.querySelectorAll("text").forEach(t=>t.setAttribute("font-size",((t.classList.contains("lbl")?12:9)*u).toFixed(2)));
+  }
+  gL.addEventListener("click",e=>{const i=e.target.dataset&&e.target.dataset.i; if(i==null||moved) return; const x=LOTS[+i]; if(st.sel===x.k){st.sel=null;st.grp=null;} else {st.sel=x.k; st.grp=x.gid;} drawLots(); detail(); markRow();});   // click the selected lot again to clear
+  gL.addEventListener("mouseover",e=>{const i=e.target.dataset&&e.target.dataset.i; if(i==null||e.target.firstChild) return; const x=LOTS[+i];
+    const t=mk("title");t.textContent=`${x.a} — ${x.o}`;e.target.append(t);});
+  function zoomAt(f,cx,cy){const nw=Math.min(home.w*1.2,Math.max(home.w/80,v.w*f)),r=nw/v.w;v={x:cx-(cx-v.x)*r,y:cy-(cy-v.y)*r,w:nw,h:v.h*r};setV();drawLots();}
+  const toV=e=>{const b=svg.getBoundingClientRect(),s=Math.max(v.w/b.width,v.h/b.height),ox=(b.width*s-v.w)/2,oy=(b.height*s-v.h)/2;return [v.x-ox+(e.clientX-b.left)*s,v.y-oy+(e.clientY-b.top)*s];};
+  svg.addEventListener("wheel",e=>{e.preventDefault();const [x,y]=toV(e);zoomAt(e.deltaY>0?1.2:1/1.2,x,y);},{passive:false});
+  let d=null,moved=false;
+  svg.addEventListener("pointerdown",e=>{d={x:e.clientX,y:e.clientY,v:{...v},id:e.pointerId};moved=false;});
+  svg.addEventListener("pointermove",e=>{if(!d)return;const b=svg.getBoundingClientRect(),s=Math.max(v.w/b.width,v.h/b.height),dx=e.clientX-d.x,dy=e.clientY-d.y;
+    if(!moved){if(Math.abs(dx)+Math.abs(dy)<=4)return;moved=true;svg.classList.add("drag");try{svg.setPointerCapture(d.id);}catch(_){}}
+    v={...v,x:d.v.x-dx*s,y:d.v.y-dy*s};setV();});
+  const end=()=>{d=null;svg.classList.remove("drag");setTimeout(()=>{moved=false;},0);};
+  svg.addEventListener("pointerup",end);svg.addEventListener("pointercancel",end);
+  const mid=()=>[v.x+v.w/2,v.y+v.h/2];
+  document.getElementById("zi").onclick=()=>zoomAt(1/1.6,...mid());
+  document.getElementById("zo").onclick=()=>zoomAt(1.6,...mid());
+  document.getElementById("zr").onclick=()=>{v={...home};setV();drawLots();};
+  window.addEventListener("resize",drawLots);
+  function fitTo(xs){if(!xs.length)return;const X=xs.map(x=>px(x.lng)),Y=xs.map(x=>py(x.lat));
+    const x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y),w=Math.max(x1-x0,home.w/30)*1.5,h=Math.max(y1-y0,home.h/30)*1.5;
+    v={x:(x0+x1)/2-w/2,y:(y0+y1)/2-h/2,w,h};setV();drawLots();}
+  // legend
+  const leg=document.getElementById("leg");
+  const lab=(k,l,n,c)=>`<label class="chk"><input type="checkbox" data-s="${k}" ${st.show.has(k)?"checked":""}><span class="sw" style="background:${c}"></span><span>${l}</span><span class="ct num">${fmt(n)}</span></label>`;
+  function legend(){
+  leg.innerHTML=(st.asm?`<p class="meta" style="margin:0 0 8px">Each assemblage has its own colour. Colours repeat, but not within about a quarter mile (400 m) of each other. Gaps are outlined dashed; the owner's built lots are paler.</p>`:"")+`<div${st.asm?' hidden':''}>${TOP.map((g,i)=>`<div class="chk"><span class="sw" style="background:var(--pf${i})"></span><button class="gl" data-g="${esc(g)}">${esc(GBY[g].n)}</button><span class="ct num">${cnt[g]}</span></div>`).join("")||'<p class="empty">No private owners match these filters.</p>'}</div>`
+    +`<div style="margin-top:6px;border-top:1px solid var(--line);padding-top:6px">`
+    +lab("top",`Show the ${TOP.length} groups above`,TOP.reduce((a,g)=>a+cnt[g],0),"linear-gradient(90deg,var(--pf0),var(--pf4),var(--pf9))")
+    +lab("oth","Other private owners",LOTS.filter(x=>vis(x)&&band(x)==="oth").length,"var(--pfo)")
+    +lab("pub","Public, institutional and association owners",LOTS.filter(x=>vis(x)&&band(x)==="pub").length,"var(--pub)")
+    +`<label class="chk"><input type="checkbox" id="cityc"${st.city?" checked":""}><span class="sw" style="background:transparent;border:2px solid var(--k-city)"></span><span>Outline lots on the city's vacant lot list</span><span class="ct num">${fmt(LOTS.filter(x=>vis(x)&&x.cl).length)}</span></label></div>`
+    +`<p class="meta" style="margin:8px 0 0">${fmt(LOTS.filter(vis).reduce((a,x)=>a+x.sq,0)/43560|0)} acres shown. Unbuildable vacant land (rail, streets, parks, slivers, water) is left out. Small lots show as dots until you zoom in.</p>`;
+  leg.querySelectorAll(".gl").forEach(b=>b.onclick=()=>{st.sel=null;if(st.grp===b.dataset.g){st.grp=null;markRow();drawLots();detail();return;}st.grp=b.dataset.g;markRow();fitTo(LOTS.filter(x=>x.gid===st.grp));detail();});
+  }
+  legend();
+  const refilter=()=>{rank();legend();drawLots();table();};
+  const typ=document.getElementById("typ");
+  typ.innerHTML=Object.entries(TN).map(([k,l])=>`<label class="chk"><input type="checkbox" data-c="${k}" checked><span>${l}</span><span class="ct num">${fmt(LOTS.filter(x=>x.c===k).length)}</span></label>`).join("");
+  typ.addEventListener("change",e=>{const c=e.target.dataset.c;if(!c)return;e.target.checked?st.types.add(c):st.types.delete(c);refilter();});
+  const app=document.getElementById("app");
+  app.innerHTML=Object.entries(AN).map(([k,l])=>`<label class="chk"><input type="checkbox" data-a="${k}" checked><span>${l}</span><span class="ct num">${fmt(LOTS.filter(x=>x.ab===k).length)}</span></label>`).join("")
+    +`<p class="meta" style="margin:8px 0 0">From the city's Planning and Zoning Board application records, 2021 to 2026.</p>`;
+  app.addEventListener("change",e=>{const a=e.target.dataset.a;if(!a)return;e.target.checked?st.apps.add(a):st.apps.delete(a);refilter();});
+  // per-group counts by type
+  const BYG={};LOTS.forEach(x=>{(BYG[x.gid]=BYG[x.gid]||[]).push(x);});
+  GRP.forEach(g=>{const xs=BYG[g.id]||[];g.cland=xs.filter(x=>x.c==="land").length;g.cpark=xs.filter(x=>x.c==="park").length;g.cvb=xs.filter(x=>x.c==="vbldg").length;g.cab=xs.filter(x=>x.c==="aband").length;g.coth=xs.filter(x=>["uc","unbuilt","lowval","pubempty"].includes(x.c)).length;});
+  leg.addEventListener("change",e=>{if(e.target.id==="cityc"){st.city=e.target.checked;drawLots();return;}const k=e.target.dataset.s;if(!k)return;e.target.checked?st.show.add(k):st.show.delete(k);drawLots();table();});
+  // detail panel
+  const det=document.getElementById("det");
+  function detail(){
+    if(!st.grp){det.innerHTML=`<h2>Selected</h2><p class="empty">Select a lot on the map or an owner in the table.</p>`;return;}
+    const g=GBY[st.grp]; const x=st.sel&&LOTS.find(y=>y.k===st.sel); const xs=LOTS.filter(y=>y.gid===st.grp&&(y.c!=="asm"||st.asm));
+    const A=x&&x.as&&ABY[x.as], AX=A?LOTS.filter(y=>y.as===A.id):[];
+    let h=`<h2>Selected</h2>`;
+    if(x) h+=`<p class="addr">${esc(x.a)}</p><p class="meta">Lot <span class="num">${esc(x.k)}</span> · Ward ${esc(x.w||"—")} · ${esc(x.h||"")}</p>
+      <dl class="kv"><dt>Owner</dt><dd>${esc(x.o)}</dd><dt>${x.c==="asm"?"Why shown":"Why vacant"}</dt><dd>${esc(x.why)}</dd><dt>Size</dt><dd><span class="num">${fmt(x.sq)}</span> sq ft</dd>
+      ${x.z?`<dt>Zone</dt><dd>${esc(x.z)}</dd>`:""}${x.pl?`<dt>Plan area</dt><dd>${esc(x.pl)}</dd>`:""}${x.ap?`<dt>Approvals</dt><dd>${esc(x.ap)}</dd>`:""}${x.pr?`<dt>Restricted homes</dt><dd>${esc(x.pr)}. Not checked against the current plan.</dd>`:""}
+      ${x.pp?`<dt>Homes planned</dt><dd class="num">${fmt(x.pp)}</dd>`:""}${x.d?`<dt>Last deed</dt><dd class="num">${esc(x.d)}</dd>`:""}${x.ma?`<dt>Tax bill to</dt><dd>${esc(x.ma)}</dd>`:""}</dl>
+      ${A?`<div class="asmbox"><p class="meta" style="margin:6px 0 2px"><b>Assemblage ${esc(A.id)}</b>${x.gp?" · this lot is a <b>gap</b>":""}</p><dl class="kv"><dt>Assembler</dt><dd>${esc(A.n)}</dd><dt>Lots</dt><dd><span class="num">${A.ol}</span> held${A.gl?`, <span class="num">${A.gl}</span> gap${A.gl>1?"s":""}`:""} · <span class="num">${A.ac}</span> acres · block ${esc(A.b)}</dd>${A.d?`<dt>Latest deed</dt><dd class="num">${esc(A.d)}</dd>`:""}</dl>
+      ${AX.filter(y=>y.gp).length?`<p class="meta" style="margin:4px 0 2px">Gaps</p><div class="lotlist">${AX.filter(y=>y.gp).map(y=>`<button data-k="${esc(y.k)}"><span class="num">${esc(y.k)}</span><span>${esc(y.a)} — ${esc(y.o)}</span></button>`).join("")}</div>`:""}
+      <button class="pill" id="fitA" style="margin-top:6px">Zoom to this assemblage</button></div>`:""}<hr style="border:0;border-top:1px solid var(--line);margin:10px 0">`;
+    h+=`<p class="addr" style="font-size:15px">${esc(g.n)}</p><p class="meta">${KS[g.t]}${g.c?` · link confidence <span class="conf${g.c==="low"?" low":""}">${esc(g.c)}</span>`:""}</p>
+      <dl class="kv"><dt>Lots</dt><dd><span class="num">${g.vl}</span> (${acres(g.sq)} acres): ${[["land","bare land"],["park","parking or paved"],["uc","under construction"],["lowval","little or no building value"],["unbuilt","approved or proposed, not built"],["vbldg","city or state vacancy case"],["aband","abandoned"],["pubempty","public, not in use"]].map(([k,l])=>{const y=(BYG[g.id]||[]).filter(x=>x.c===k);return y.length?`${y.length} ${l} (${acres(y.reduce((a,x)=>a+x.sq,0))} ac)`:"";}).filter(Boolean).join(", ")}</dd>
+      ${g.gl>g.vl?`<dt>All lots held</dt><dd><span class="num">${fmt(g.gl)}</span>, <span class="num">${fmt(g.gu)}</span> homes. Built lots are not on this map.</dd>`:""}
+      <dt>Owner names</dt><dd>${esc(g.names)}${g.nn>3?` (${g.nn} names in all)`:""}</dd>
+      ${g.ev?`<dt>How linked</dt><dd>${esc(g.ev)}</dd>`:""}${g.ma?`<dt>Mailing</dt><dd>${esc(g.ma)}</dd>`:""}${g.co?`<dt>Care of</dt><dd>${esc(g.co)}</dd>`:""}
+      ${g.dt?`<dt>Distress</dt><dd>${esc(g.dt)}<br><span class="meta">${esc(g.dd)}</span></dd>`:""}${g.nt?`<dt>Notes</dt><dd>${esc(g.nt)}</dd>`:""}</dl>
+      <div class="lotlist">${xs.map(y=>`<button data-k="${esc(y.k)}"><span class="num">${esc(y.k)}</span><span>${esc(y.a)}</span></button>`).join("")}</div>
+      <button class="pill" id="fit" style="margin-top:8px">Zoom to these lots</button> <button class="pill" id="clr" style="margin-top:8px">Clear</button>`;
+    det.innerHTML=h;
+    det.querySelectorAll(".lotlist button").forEach(b=>b.onclick=()=>{st.sel=b.dataset.k;const y=LOTS.find(z=>z.k===st.sel);fitTo([y]);detail();});
+    document.getElementById("fit").onclick=()=>fitTo(xs);
+    const fa=document.getElementById("fitA"); if(fa) fa.onclick=()=>{if(!st.asm){st.asm=true;syncA();}fitTo(AX);};
+    document.getElementById("clr").onclick=()=>{st.grp=null;st.sel=null;drawLots();detail();markRow();};
+  }
+  // table
+  const COLS=[["n","Owner group",0],["t","Kind",0],["_n","Lots shown",1],["cland","Vacant land",1],["cpark","Parking",1],["cvb","Vacant bldgs",1],["cab","Abandoned",1],["coth","Unbuilt / low value",1],["_sq","Acres",1],["gl","All lots held",1],["gu","Homes held",1],["nn","Owner names",1],
+    ["ev","How linked",0],["hood","Most lots in",0],["ap","With approvals",1],["pp","Homes planned",1],["ls","On city lists",1],["dts","Distress tier",0],["last","Latest deed",0]];
+  const th=document.getElementById("th"),tb=document.getElementById("tb");
+  th.innerHTML=COLS.map(([k,l,r])=>`<th class="${r?"r":""}" data-k="${k}" tabindex="0" scope="col">${l}</th>`).join("");
+  th.querySelectorAll("th").forEach(t=>{const go=()=>{const k=t.dataset.k;st.sd=st.sk===k?-st.sd:(["n","t","ev","hood"].includes(k)?1:-1);st.sk=k;table();};t.onclick=go;t.onkeydown=e=>{if(e.key==="Enter")go();};});
+  let shown=[];
+  function rows(){const q=st.q;GRP.forEach(g=>{const xs=(BYG[g.id]||[]).filter(x=>vis(x)&&st.show.has(band(x)));g._n=xs.length;g._sq=xs.reduce((a,x)=>a+x.sq,0);g.cland=xs.filter(x=>x.c==="land").length;g.cpark=xs.filter(x=>x.c==="park").length;g.cvb=xs.filter(x=>x.c==="vbldg").length;g.cab=xs.filter(x=>x.c==="aband").length;g.coth=xs.filter(x=>["uc","unbuilt","lowval","pubempty"].includes(x.c)).length;});return GRP.filter(g=>g._n>0&&(st.pub||g.t==="co"||g.t==="ind")&&(!q||(g.n+" "+g.names).toUpperCase().includes(q)||LOTS.some(x=>x.gid===g.id&&inQ(x))));}
+  let table=function(){
+    const k=st.sk,dd=st.sd; shown=rows().sort((a,b)=>{const x=a[k],y=b[k];return (typeof x==="number"?x-y:String(x).localeCompare(String(y)))*dd||b._n-a._n;});
+    const list=st.all?shown:shown.slice(0,150);
+    document.getElementById("tcount").textContent=`${fmt(shown.length)} owners · ${fmt(shown.reduce((a,g)=>a+g._n,0))} lots`;
+    document.getElementById("more").hidden=st.all||shown.length<=150;
+    tb.innerHTML=list.map(g=>`<tr data-id="${esc(g.id)}"${st.grp===g.id?' class="pick"':""}><td><span class="sw2" style="background:${g.id in TI?`var(--pf${TI[g.id]})`:PRIV(g.t)?"var(--pfo)":"var(--pub)"}"></span><b>${esc(g.n)}</b>${g.c?` <span class="conf${g.c==="low"?" low":""}">${esc(g.c)}</span>`:""}</td>
+      <td>${KS[g.t]}</td><td class="r num">${g._n}</td><td class="r num">${g.cland||"—"}</td><td class="r num">${g.cpark||"—"}</td><td class="r num">${g.cvb||"—"}</td><td class="r num">${g.cab||"—"}</td><td class="r num">${g.coth||"—"}</td><td class="r num">${acres(g._sq)}</td><td class="r num">${fmt(g.gl)}</td><td class="r num">${fmt(g.gu)}</td><td class="r num">${g.nn}</td>
+      <td class="tx">${esc(g.ev||"one owner name")}</td><td>${esc(g.hood)}</td><td class="r num">${g.ap||"—"}</td><td class="r num">${g.pp?fmt(g.pp):"—"}</td><td class="r num">${g.ls||"—"}</td>
+      <td title="${esc(g.dd)}">${g.dts?esc(g.dt):"—"}</td><td class="num">${esc(g.last||"—")}</td></tr>`).join("");
+    th.querySelectorAll("th").forEach(t=>t.dataset.k===k?t.setAttribute("aria-sort",dd>0?"ascending":"descending"):t.removeAttribute("aria-sort"));
+  }
+  function markRow(){tb.querySelectorAll("tr").forEach(r=>r.classList.toggle("pick",r.dataset.id===st.grp));ltable();}
+  tb.addEventListener("click",e=>{const r=e.target.closest("tr");if(!r)return;if(st.grp===r.dataset.id){st.grp=null;st.sel=null;markRow();drawLots();detail();return;}st.grp=r.dataset.id;st.sel=null;markRow();fitTo(LOTS.filter(x=>x.gid===st.grp));detail();
+    document.querySelector(".mapwrap").scrollIntoView({behavior:"smooth",block:"nearest"});});
+  document.getElementById("more").onclick=()=>{st.all=true;table();};
+  const pub=document.getElementById("pub"); pub.onclick=()=>{st.pub=!st.pub;pub.setAttribute("aria-pressed",String(st.pub));table();};
+  document.getElementById("q").addEventListener("input",e=>{st.q=e.target.value.trim().toUpperCase();drawLots();table();});
+  // toggles
+  const tog=(id,f)=>document.getElementById(id).onclick=f;
+  const sync=()=>{document.getElementById("bW").setAttribute("aria-pressed",String(st.bound==="w"));document.getElementById("bN").setAttribute("aria-pressed",String(st.bound==="n"));
+    document.getElementById("oP").setAttribute("aria-pressed",String(st.plans));document.getElementById("oS").setAttribute("aria-pressed",String(st.streets));};
+  tog("bW",()=>{st.bound="w";save();sync();drawBase();drawLots();});tog("bN",()=>{st.bound="n";save();sync();drawBase();drawLots();});
+  const syncA=()=>{document.getElementById("fA").setAttribute("aria-pressed",String(st.asm));document.getElementById("asmnote").hidden=!st.asm;refilter();};
+  tog("fA",()=>{st.asm=!st.asm;syncA();if(st.asm)fitTo(LOTS.filter(vis));});
+  tog("oP",()=>{st.plans=!st.plans;save();sync();drawBase();});tog("oS",()=>{st.streets=!st.streets;save();sync();drawBase();});
+  // Lots table: every lot the filters and search leave on the map
+  const LC=[["a","Address",0],["k","Lot",0],["c","Type",0],["ab","Planning / zoning",0],["o","Owner",0],["gn","Owner group",0],["w","Ward",0],["h","Neighborhood",0],
+    ["sq","Acres",1],["z","Zone",0],["pl","Redevelopment plan",0],["pp","Homes planned",1],["d","Last deed",0],["why","Why it is listed",0]];
+  const AS={appr:"Approved",pend:"Heard / pending",none:"None on file"};
+  const lth=document.getElementById("lth"),ltb=document.getElementById("ltb"); let lshown=[],lk="sq",ld=-1,lall=false;
+  lth.innerHTML=LC.map(([k,l,r])=>`<th class="${r?"r":""}" data-k="${k}" tabindex="0" scope="col">${l}</th>`).join("");
+  lth.querySelectorAll("th").forEach(t=>{const go=()=>{const k=t.dataset.k;ld=lk===k?-ld:(["sq","pp","d"].includes(k)?-1:1);lk=k;ltable();};t.onclick=go;t.onkeydown=e=>{if(e.key==="Enter")go();};});
+  const lval=(x,k)=>k==="gn"?(GBY[x.gid]||{}).n||"":k==="c"?TNX[x.c]:k==="ab"?AS[x.ab]:x[k];
+  function ltable(){
+    lshown=LOTS.filter(x=>vis(x)&&st.show.has(band(x))&&inQ(x)&&(!st.grp||x.gid===st.grp));
+    lshown.sort((a,b)=>{const x=lval(a,lk),y=lval(b,lk);return (typeof x==="number"?x-y:String(x||"").localeCompare(String(y||"")))*ld;});
+    const list=lall?lshown:lshown.slice(0,200);
+    document.getElementById("lcount").textContent=`${fmt(lshown.length)} lots · ${acres(lshown.reduce((a,x)=>a+x.sq,0))} acres`+(st.grp?` · ${GBY[st.grp].n} only`:"");
+    document.getElementById("lmore").hidden=lall||lshown.length<=200;
+    ltb.innerHTML=list.map(x=>`<tr data-k="${esc(x.k)}"${st.sel===x.k?' class="pick"':""}><td><b>${esc(x.a)}</b></td><td class="num">${esc(x.k)}</td><td>${esc(TNX[x.c])}${x.as?` <span class="meta">${esc(x.as)}${x.gp?" gap":""}</span>`:""}</td><td>${AS[x.ab]}</td><td>${esc(x.o)}</td>
+      <td><span class="sw2" style="background:${col(x)}"></span>${esc((GBY[x.gid]||{}).n||"")}</td><td>${esc(x.w)}</td><td>${esc(x.h)}</td><td class="r num">${acres(x.sq)}</td><td>${esc(x.z)}</td><td>${esc(x.pl)}</td>
+      <td class="r num">${x.pp?fmt(x.pp):"—"}</td><td class="num">${esc(x.d||"—")}</td><td class="tx">${esc(x.why)}</td></tr>`).join("");
+    lth.querySelectorAll("th").forEach(t=>t.dataset.k===lk?t.setAttribute("aria-sort",ld>0?"ascending":"descending"):t.removeAttribute("aria-sort"));
+  }
+  ltb.addEventListener("click",e=>{const r=e.target.closest("tr");if(!r)return;const x=LOTS.find(y=>y.k===r.dataset.k);
+    if(st.sel===x.k){st.sel=null;st.grp=null;}else{st.sel=x.k;st.grp=x.gid;fitTo([x]);}drawLots();detail();markRow();ltable();
+    if(st.sel)document.querySelector(".mapwrap").scrollIntoView({behavior:"smooth",block:"nearest"});});
+  document.getElementById("lmore").onclick=()=>{lall=true;ltable();};
+  const _t0=table; table=function(){_t0();ltable();};
+  // CSV: Claude's download where the viewer allows it, else a plain download plus a box to copy from
+  async function saveCsv(fn,rows){
+    const e=s=>{s=s==null?"":String(s);return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;};
+    const txt="\ufeff"+rows.map(r=>r.map(e).join(",")).join("\r\n");
+    try{const dl=window.claude&&window.claude.use?await window.claude.use("downloads"):null;if(dl){await dl.save({filename:fn,data:txt});return;}}catch(_){}
+    try{const u=URL.createObjectURL(new Blob([txt],{type:"text/csv"}));const a=document.createElement("a");a.href=u;a.download=fn;document.body.append(a);a.click();a.remove();}catch(_){}
+    let m=document.getElementById("csvbox");if(!m){m=document.createElement("div");m.id="csvbox";m.innerHTML=`<div><p style="margin:0 0 6px"><b class="fn"></b> · if it did not download, copy this text into a spreadsheet.</p><textarea readonly></textarea><p><button class="pill" id="cx">Close</button></p></div>`;document.body.append(m);m.querySelector("#cx").onclick=()=>m.hidden=true;}
+    m.querySelector(".fn").textContent=fn;m.hidden=false;m.querySelector("textarea").value=txt.slice(1);}
+  const today=()=>new Date().toISOString().slice(0,10);
+  document.getElementById("lcsv").onclick=()=>saveCsv(`jc_vacant_lots_${today()}.csv`,[LC.map(c=>c[1]).concat(["Owner kind","Approvals","Mailing"]),
+    ...lshown.map(x=>LC.map(([k])=>k==="sq"?acres(x.sq):lval(x,k)).concat([KS[x.t],x.ap,x.ma]))]);
+  // owners CSV
+  document.getElementById("csv").onclick=async()=>{
+    await saveCsv(`jc_vacant_lot_owners_${today()}.csv`,[COLS.map(c=>c[1]).concat(["Owner names (top)","Mailing","Lots"]),
+      ...shown.map(g=>[g.n,KS[g.t],g._n,g.cland,g.cpark,g.cvb,g.cab,g.coth,acres(g._sq),g.gl,g.gu,g.nn,g.ev,g.hood,g.ap,g.pp,g.ls,g.dt,g.last,g.names,g.ma,g.ids.join(" ")])]);};
+  sync();setV();drawBase();drawLots();table();
+}).catch(e=>{document.getElementById("det").innerHTML=`<h2>Selected</h2><p class="empty">The map data could not load (${esc(e.message)}). Reload the page.</p>`;});
+}
+</script>

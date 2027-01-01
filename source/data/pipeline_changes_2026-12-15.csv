@@ -1,0 +1,209 @@
+date,change,project,lots,field,before,after
+2026-12-15,added,"Holland Gardens (235 16th St, JCHA / WinnDevelopment)",7101-1,new project,,"561 homes, approved, 2030/2031/2034"
+2026-12-15,split off (phase),201 Hudson by Urby (200 Greene phase 2),11603-28;11603-30;11603-31.03;11603-31.04;11603-31.05,"phase of 200 Greene Street (185,195,215 Hudson Street)",,"748 homes, under construction, 2029/2029/2030"
+2026-12-15,split off (phase),Harborside 8 (7 Waterfront Way),11603-27,phase of 242 HUDSON ST.,,"678 homes, under construction, 2028/2028/2029"
+2026-12-15,removed (homes 0),166 Hancock Avenue,2205-15,homes,13,0
+2026-12-15,removed (homes 0),"199 Summit Ave, 62-64 Storms Ave",15201-1,homes,92,0
+2026-12-15,removed (homes 0),22-24 Bergen Avenue,24902-2;24902-3,homes,16,0
+2026-12-15,removed (homes 0),225 Dwight Street,4702-22,homes,50,0
+2026-12-15,removed (homes 0),249 Bergen Avenue,24101-10,homes,4,0
+2026-12-15,removed (homes 0),294-296 Union Street,10303-55.01;10303-57.01,homes,18,0
+2026-12-15,removed (homes 0),306 Johnston Avenue,1704-16,homes,8,0
+2026-12-15,removed (homes 0),319 FOURTH ST.,11101-10.01,homes,8,0
+2026-12-15,removed (homes 0),352 Luis Munoz Marin Blvd,11509-3,homes,32,0
+2026-12-15,removed (homes 0),37 - 43 Wayne St,7302-12906,homes,5,0
+2026-12-15,removed (homes 0),3716-3718 JFK Boulevard,501-1,homes,16,0
+2026-12-15,removed (homes 0),39 Van Wagenen Avenue,12002-5,homes,9,0
+2026-12-15,homes,107 MORGAN ST.,11612-1,homes,633,613
+2026-12-15,homes,"200 Greene Street (185,195,215 Hudson Street)",11603-28;11603-30;11603-31.03;11603-31.04;11603-31.05,homes,1606,1537
+2026-12-15,homes,212-230 Culver Ave (TAY Investments),21701-18;21701-19.01,homes,365,338
+2026-12-15,homes,3000 Kennedy blvd,6502-13.02,homes,1483,1454
+2026-12-15,homes,8-16 Lott Street & 625-639 Newark Avenue,8001-16;8001-17;8001-18;8001-19;8001-20;8001-21;8001-22;8001-23,homes,1049,1141
+2026-12-15,status,1 Journal Square Plaza aka 2965 Kennedy Boulevard,9403-14,status,heard (decision unknown),approved
+2026-12-15,status,10 BLEECKER ST.,1507-25,status,approved,under construction
+2026-12-15,status,"100 Water Street 151 Yale Avenue, also known as 135 Yale Avenue, and 165 Yale Av",20704-1;20704-2,status,approved,under construction
+2026-12-15,status,101 STORMS AVE.,15003-17,status,approved,under construction
+2026-12-15,status,"103, 105 & 107 Monticello Avenue",17906-25;17906-26;17906-27,status,heard (decision unknown),approved
+2026-12-15,status,107 Magnolia Avenue,9604-6,status,heard (decision unknown),approved
+2026-12-15,status,109 Beacon Ave.,5704-3;5704-4,status,heard (decision unknown),approved
+2026-12-15,status,114 Lincoln Street,2605-40,status,heard (decision unknown),approved
+2026-12-15,status,115 Giles Ave,9203-1;9203-2;9203-4,status,heard (decision unknown),approved
+2026-12-15,status,119 Storms,15003-9,status,heard (decision unknown),approved
+2026-12-15,status,122 ST. PAULS AVE.,6602-19,status,approved,under construction
+2026-12-15,status,130 Central Ave,4902-1,status,heard (decision unknown),approved
+2026-12-15,status,135 Garfield Avenue,30003-28,status,heard (decision unknown),approved
+2026-12-15,status,146 Academy Street,12303-7,status,heard (decision unknown),approved
+2026-12-15,status,155 Newark Avenue,11405-6,status,approved,under construction
+2026-12-15,status,165 VAN HORNE ST.,20101-63,status,approved,under construction
+2026-12-15,status,166 HANCOCK AVE.,2205-15,status,approved,under construction
+2026-12-15,status,167-169 Newark Ave,12704-14,status,heard (decision unknown),approved
+2026-12-15,status,1727-1733 John F Kennedy Boulevard,28001-18;28001-19;28001-20,status,heard (decision unknown),approved
+2026-12-15,status,183 Bayview Ave,24001-2,status,heard (decision unknown),approved
+2026-12-15,status,186 Terrace Avenue,2003-29,status,heard (decision unknown),approved
+2026-12-15,status,194 & 196 Culver Avenue,22101-29;22101-30,status,heard (decision unknown),under construction
+2026-12-15,status,197 Webster Ave,2904-18,status,heard (decision unknown),approved
+2026-12-15,status,198 Webster Ave,2904-17,status,heard (decision unknown),approved
+2026-12-15,status,200 Chapel Avenue,27503-15,status,heard (decision unknown),approved
+2026-12-15,status,202 Plainfield Ave,14602-30,status,heard (decision unknown),approved
+2026-12-15,status,203 STEVENS AVE.,26302-4,status,approved,under construction
+2026-12-15,status,208 Thorne Street,2001-2,status,heard (decision unknown),approved
+2026-12-15,status,209 HALLADAY ST.,20102-67;20102-68,status,approved,under construction
+2026-12-15,status,219 Freeman Ave,14601-7.01,status,heard (decision unknown),approved
+2026-12-15,status,219 Sip Avenue,12003-2,status,heard (decision unknown),approved
+2026-12-15,status,221 – 223 Nunda Ave,14701-5,status,heard (decision unknown),approved
+2026-12-15,status,221 – 223 Nunda Ave,14701-5,status,heard (decision unknown),under construction
+2026-12-15,status,225 Montgomery Street,14101-12,status,heard (decision unknown),under construction
+2026-12-15,status,23 Marion Place,10404-4.01,status,heard (decision unknown),approved
+2026-12-15,status,23 Marion Place,10404-4.01,status,heard (decision unknown),under construction
+2026-12-15,status,236 ACADEMY ST.,12204-23;12204-23.01;12204-24,status,approved,under construction
+2026-12-15,status,238-240 7th St.,10005-24,status,heard (decision unknown),approved
+2026-12-15,status,240 Terrace Ave,1202-15,status,heard (decision unknown),approved
+2026-12-15,status,240 Terrace Ave,1202-15,status,heard (decision unknown),under construction
+2026-12-15,status,26 Beacon Ave,5903-28,status,heard (decision unknown),approved
+2026-12-15,status,27-29 Fayette Ave,9202-4.01,status,approved,under construction
+2026-12-15,status,278 Pine Street,19003-18,status,approved,under construction
+2026-12-15,status,28-30 Winfield Ave,29502-39,status,heard (decision unknown),approved
+2026-12-15,status,285 LIBERTY AVENUE,3304-46,status,approved,under construction
+2026-12-15,status,292 Arlington Ave,19801-13.01,status,heard (decision unknown),approved
+2026-12-15,status,294 Grand Street,14105-2,status,heard (decision unknown),approved
+2026-12-15,status,29A MONITOR ST.,20302-17,status,approved,under construction
+2026-12-15,status,3 Orchard St,15201-48,status,heard (decision unknown),approved
+2026-12-15,status,30-32 Central Avenue,5701-2,status,heard (decision unknown),approved
+2026-12-15,status,300 3rd Street,11102-13,status,heard (decision unknown),approved
+2026-12-15,status,300 Communipaw Avenue,15802-25.01,status,heard (decision unknown),approved
+2026-12-15,status,305 Third St,11106-7,status,heard (decision unknown),approved
+2026-12-15,status,305 Third St,11106-7,status,heard (decision unknown),under construction
+2026-12-15,status,3089 KENNEDY BLVD.,6304-4.01;6304-4.02,status,approved,under construction
+2026-12-15,status,31 MONITOR ST.,20302-16,status,approved,under construction
+2026-12-15,status,311 Third St,11106-4,status,heard (decision unknown),approved
+2026-12-15,status,319-321 Fourth Street,11101-10;11101-11,status,approved,under construction
+2026-12-15,status,34 Laidlaw Ave,5902-39,status,heard (decision unknown),approved
+2026-12-15,status,341 Johnston Avenue,17403-1;17403-2;19001-3;19001-4;19001-5,status,approved,under construction
+2026-12-15,status,3438 John F Kennedy Boulevard,2605-1,status,heard (decision unknown),approved
+2026-12-15,status,3447 Kennedy Blvd.,2602-19,status,heard (decision unknown),approved
+2026-12-15,status,3447 Kennedy Blvd.,2602-19,status,heard (decision unknown),under construction
+2026-12-15,status,349 ARLINGTON AVE.,19603-7,status,approved,under construction
+2026-12-15,status,37 - 43 Wayne St,7302-12906,status,heard (decision unknown),approved
+2026-12-15,status,3716-3718 JFK Boulevard,501-1,status,heard (decision unknown),under construction
+2026-12-15,status,373 Communipaw Avenue,20102-40.01,status,heard (decision unknown),approved
+2026-12-15,status,391 Fairmount Ave,16301-34,status,heard (decision unknown),approved
+2026-12-15,status,421 CENTRAL AVE.,2805-29;2805-30,status,approved,under construction
+2026-12-15,status,421 New York Ave,1705-8,status,heard (decision unknown),approved
+2026-12-15,status,427 Bergen Ave,19401-19.05,status,heard (decision unknown),under construction
+2026-12-15,status,44 Coles St,11108-41,status,heard (decision unknown),approved
+2026-12-15,status,443 MERCER ST.,12406-11,status,approved,under construction
+2026-12-15,status,457 Ogden Ave,1703-35,status,approved,under construction
+2026-12-15,status,468-480 Manila Avenue,10103-1;10103-10;10103-2;10103-3;10103-4;10103-5;10103-6;10103-7;10103-8;10103-9,status,heard (decision unknown),approved
+2026-12-15,status,480 Washington Blvd.,7302-52;7302-54;7302-56,status,heard (decision unknown),approved
+2026-12-15,status,480 Washington Blvd.,7302-52;7302-54;7302-56,status,heard (decision unknown),under construction
+2026-12-15,status,49-51 Morton Place,20902-85,status,approved,under construction
+2026-12-15,status,53 Beacon Avenue,5905-14,status,heard (decision unknown),approved
+2026-12-15,status,565 Communipaw Ave,18603-17.01,status,approved,heard (decision unknown)
+2026-12-15,status,569 Palisade Avenue,2304-25,status,heard (decision unknown),approved
+2026-12-15,status,577 JACKSON AVE.,17902-15.01,status,approved,under construction
+2026-12-15,status,59 Montrose,4301-16,status,heard (decision unknown),approved
+2026-12-15,status,591 Montgomery Street,13601-1,status,approved,under construction
+2026-12-15,status,619 GROVE ST.,7102-7,status,approved,under construction
+2026-12-15,status,62 BERGEN AVE,24904-2,status,approved,under construction
+2026-12-15,status,626 Communipaw,17905-10;17905-13;17905-14;17905-15,status,heard (decision unknown),approved
+2026-12-15,status,626 Palisade Ave,1703-52,status,heard (decision unknown),approved
+2026-12-15,status,659 Grove Street,6002-8,status,approved,under construction
+2026-12-15,status,66 Wayne St,12901-28,status,heard (decision unknown),approved
+2026-12-15,status,660 Grove St,6102-1,status,heard (decision unknown),approved
+2026-12-15,status,676 Summit Avenue,6601-36,status,heard (decision unknown),approved
+2026-12-15,status,68 JORDAN AVE.,12201-3,status,approved,under construction
+2026-12-15,status,68 Wayne St,12901-29,status,heard (decision unknown),approved
+2026-12-15,status,69 Lake Street,4701-46,status,heard (decision unknown),approved
+2026-12-15,status,7 Orchard St,15201-47,status,heard (decision unknown),approved
+2026-12-15,status,723 Grand St,17202-1.01,status,heard (decision unknown),approved
+2026-12-15,status,74 Tonnele Avenue,10601-21,status,heard (decision unknown),approved
+2026-12-15,status,78 STORMS AVE.,15201-24,status,approved,under construction
+2026-12-15,status,792 Communipaw Ave,18301-67,status,heard (decision unknown),approved
+2026-12-15,status,829 Bergen Ave,13302-22,status,approved,under construction
+2026-12-15,status,83 - 89 Morris Street,14403-1;14403-5,status,heard (decision unknown),approved
+2026-12-15,status,83 - 89 Morris Street,14403-1;14403-5,status,heard (decision unknown),under construction
+2026-12-15,status,83 HUTTON ST.,4404-22,status,approved,under construction
+2026-12-15,status,850 West Side Avenue,13204-69,status,heard (decision unknown),approved
+2026-12-15,status,850 West Side Avenue,13204-69,status,heard (decision unknown),under construction
+2026-12-15,status,866 Newark Avenue,7806-23,status,approved,under construction
+2026-12-15,status,88 HIGHLAND AVE.,13203-34,status,approved,under construction
+2026-12-15,status,88 ROMAINE AVE.,10503-30,status,approved,under construction
+2026-12-15,status,89 Ocean Avenue,29301-22;29301-23;29301-24;29301-25,status,heard (decision unknown),approved
+2026-12-15,status,916A & 918 West Side Avenue,12001-34;12001-35,status,heard (decision unknown),approved
+2026-12-15,status,982 Summit Avenue,2802-2,status,approved,under construction
+2026-12-15,status,99-101 Graham St.,1402-3;1402-4,status,heard (decision unknown),approved
+2026-12-15,lots,155 Newark Avenue,11405-6,block_lots,11405-6;9806-3,11405-6
+2026-12-15,lots,400-420 Marin Boulevard,11603-3.03;11603-47.02,block_lots,11603-3.02;11603-3.03;11603-47.02;11603-47.03;11603-47.04;11603-50.01;11603-51.01;11603-51.02;11603-51.03,11603-3.03;11603-47.02
+2026-12-15,lots,46 Van Reipen Ave tower (Namdar),7903-40,block_lots,7903-47,7903-40
+2026-12-15,lots,64 HARMON ST.,18702-16.02,block_lots,18702-16;18702-16.02,18702-16.02
+2026-12-15,lots,"Canal Crossing Phase 1 (900 Garfield Ave, Boraie)",21501-20.01;21501-19.01,block_lots,21501.02-1.01;21501-20.01;21501-19.01,21501-20.01;21501-19.01
+2026-12-15,dates,10 BLEECKER ST.,1507-25,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2027
+2026-12-15,dates,"100 Water Street 151 Yale Avenue, also known as 135 Yale Avenue, and 165 Yale Av",20704-1;20704-2,dates (earliest/expected/latest),2028/2030/2034,2027/2027/2027
+2026-12-15,dates,101 STORMS AVE.,15003-17,dates (earliest/expected/latest),2027/2028/2032,2026/2026/2026
+2026-12-15,dates,107 MORGAN ST.,11612-1,dates (earliest/expected/latest),2028/2029/2030,2028/2028/2029
+2026-12-15,dates,122 ST. PAULS AVE.,6602-19,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,155 Newark Avenue,11405-6,dates (earliest/expected/latest),2028/2029/2033,2027/2027/2028
+2026-12-15,dates,165 VAN HORNE ST.,20101-63,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,166 HANCOCK AVE.,2205-15,dates (earliest/expected/latest),2027/2028/2032,2026/2026/2026
+2026-12-15,dates,194 & 196 Culver Avenue,22101-29;22101-30,dates (earliest/expected/latest),2028/2029/2035,2027/2028/2028
+2026-12-15,dates,20 COLUMBUS DR.,11603-29,dates (earliest/expected/latest),2028/2029/2030,2028/2028/2029
+2026-12-15,dates,"200 Greene Street (185,195,215 Hudson Street)",11603-28;11603-30;11603-31.03;11603-31.04;11603-31.05,dates (earliest/expected/latest),2029/2030/2031,back to the schedule's dates
+2026-12-15,dates,201 SUMMIT AVE.,15201-64.01,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,203 STEVENS AVE.,26302-4,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2027
+2026-12-15,dates,209 HALLADAY ST.,20102-67;20102-68,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,221 – 223 Nunda Ave,14701-5,dates (earliest/expected/latest),2028/2029/2035,2027/2027/2028
+2026-12-15,dates,225 Montgomery Street,14101-12,dates (earliest/expected/latest),2028/2031/2035,2027/2027/2027
+2026-12-15,dates,23 Marion Place,10404-4.01,dates (earliest/expected/latest),2028/2029/2035,2027/2027/2028
+2026-12-15,dates,236 ACADEMY ST.,12204-23;12204-23.01;12204-24,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2027
+2026-12-15,dates,240 Terrace Ave,1202-15,dates (earliest/expected/latest),2028/2029/2035,2028/2028/2029
+2026-12-15,dates,27-29 Fayette Ave,9202-4.01,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,278 Pine Street,19003-18,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2027
+2026-12-15,dates,285 LIBERTY AVENUE,3304-46,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,290 COLES ST.,6003-1.01;6003-2.03,dates (earliest/expected/latest),2027/2028/2029,2027/2027/2027
+2026-12-15,dates,29A MONITOR ST.,20302-17,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,305 Third St,11106-7,dates (earliest/expected/latest),2028/2029/2035,2028/2028/2029
+2026-12-15,dates,3089 KENNEDY BLVD.,6304-4.01;6304-4.02,dates (earliest/expected/latest),2028/2028/2030,2027/2027/2027
+2026-12-15,dates,31 MONITOR ST.,20302-16,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,319-321 Fourth Street,11101-10;11101-11,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,341 Johnston Avenue,17403-1;17403-2;19001-3;19001-4;19001-5,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,3447 Kennedy Blvd.,2602-19,dates (earliest/expected/latest),2028/2029/2035,2027/2027/2027
+2026-12-15,dates,349 ARLINGTON AVE.,19603-7,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2027
+2026-12-15,dates,3716-3718 JFK Boulevard,501-1,dates (earliest/expected/latest),2028/2031/2035,2027/2027/2027
+2026-12-15,dates,421 CENTRAL AVE.,2805-29;2805-30,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,427 Bergen Ave,19401-19.05,dates (earliest/expected/latest),2029/2030/2036,2028/2028/2029
+2026-12-15,dates,443 MERCER ST.,12406-11,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,457 Ogden Ave,1703-35,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2027
+2026-12-15,dates,480 Washington Blvd.,7302-52;7302-54;7302-56,dates (earliest/expected/latest),2029/2031/2037,2027/2028/2028
+2026-12-15,dates,49-51 Morton Place,20902-85,dates (earliest/expected/latest),2027/2029/2033,2028/2028/2028
+2026-12-15,dates,50 HUDSON ST.,14502-13,dates (earliest/expected/latest),2028/2029/2031,2027/2027/2027
+2026-12-15,dates,577 JACKSON AVE.,17902-15.01,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,591 Montgomery Street,13601-1,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2027
+2026-12-15,dates,619 GROVE ST.,7102-7,dates (earliest/expected/latest),2028/2029/2030,2027/2028/2028
+2026-12-15,dates,62 BERGEN AVE,24904-2,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,659 Grove Street,6002-8,dates (earliest/expected/latest),2027/2029/2033,2027/2028/2028
+2026-12-15,dates,68 JORDAN AVE.,12201-3,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2027
+2026-12-15,dates,78 STORMS AVE.,15201-24,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,829 Bergen Ave,13302-22,dates (earliest/expected/latest),2028/2029/2030,2027/2028/2028
+2026-12-15,dates,83 - 89 Morris Street,14403-1;14403-5,dates (earliest/expected/latest),2028/2029/2035,2028/2028/2029
+2026-12-15,dates,83 HUTTON ST.,4404-22,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2027
+2026-12-15,dates,850 West Side Avenue,13204-69,dates (earliest/expected/latest),2028/2029/2035,2027/2027/2028
+2026-12-15,dates,866 Newark Avenue,7806-23,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2027
+2026-12-15,dates,88 HIGHLAND AVE.,13203-34,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,dates,88 ROMAINE AVE.,10503-30,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2027
+2026-12-15,dates,982 Summit Avenue,2802-2,dates (earliest/expected/latest),2027/2028/2032,2027/2027/2028
+2026-12-15,stories,201 Hudson by Urby (200 Greene phase 2),,stories,,69
+2026-12-15,stories,Harborside 8 (7 Waterfront Way),,stories,,65
+2026-12-15,stories,"Holland Gardens (235 16th St, JCHA / WinnDevelopment)",7101-1,stories,,24
+2026-12-15,removed (homes 0),101 Tuers Ave,13402-23,homes (tax list),79,0
+2026-12-15,year built,399 Halladay St,15603-7,year built (tax list),2022,2026
+2026-12-15,year built,72 Jewett Ave,16801-45.01,homes and year built (tax list),"36 homes, 2025","38 homes, 2026"
+2026-12-15,year built,326 Pacific Ave,20005-25.01,year built (tax list),2022,2023
+2026-12-15,added (tax list),126 DeKalb Ave,12007-24.02,homes (tax list),0,"3, 2026"
+2026-12-15,added (tax list),187 Columbia Ave,1203-50,homes (tax list),0,"2, 2026"
+2026-12-15,added (tax list),33 Bleecker St,1508-4,homes (tax list),0,"4, 2026"
+2026-12-15,added (tax list),336 Randolph Ave,19703-24,homes (tax list),0,"3, 2026"
+2026-12-15,added (tax list),389 Virginia Ave,20402-19,homes (tax list),0,"3, 2026"
+2026-12-15,added (tax list),250 Sherman Ave,2302-11,homes (tax list),0,"2, 2026"
+2026-12-15,added (tax list),40 Lewis Ave,6202-25,homes (tax list),1,2 (1 added 2025)
+2026-12-15,lots,400-420 Marin Boulevard,11603-51.01,block_lots,11603-3.03;11603-47.02,11603-51.01
+2026-12-15,vacant since 2020,157 registered vacant buildings (list in config/vacant_buildings.csv),various,occupancy,occupied at 2020 rates,vacant from first EnerGov vacant-property record (2020-2026)

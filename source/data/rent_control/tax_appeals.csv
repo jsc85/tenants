@@ -1,0 +1,1244 @@
+Docket Number,block_lot,Property Address,Assessment Year,original_assessment,judgment_assessment,reduction_pct,Judgment Disposition,judgment_date,class,homes_tax_list,year_built,redevelopment_plan,on_city_rent_control_list_inferred,rent_control_status,rent_control_onset_year,appeal_year_after_onset
+2018009229,10104-13,205 EIGHTH ST.,2018,1638400,1548400,0.055,Settle - Reg Assess w/Figures,2023-04-29,4C,9.0,1887.0,,yes,controlled throughout appeal years (on city list),,False
+2019008004,10104-13,205 EIGHTH ST.,2019,1638400,0,,Complaint Withdrawn,2021-10-06,4C,9.0,1887.0,,yes,controlled throughout appeal years (on city list),,False
+2019007330,10104-13,205 Eighth St.,2019,1638400,1450000,0.115,Settle - Reg Assess w/Figures,2021-09-29,4C,9.0,1887.0,,yes,controlled throughout appeal years (on city list),,False
+2021004330,10104-13,205 Eighth St.,2021,1638400,1300000,0.207,Settle - Reg Assess w/Figures,2021-09-29,4C,9.0,1887.0,,yes,controlled throughout appeal years (on city list),,False
+2023009507,10603-8,55 Tonnele Ave,2023,3300000,0,,Complaint Withdrawn,2025-08-19,4C,32.0,1932.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018013760,10704-15,389 Summit Ave,2018,718900,0,,Complaint Withdrawn,2022-05-16,4C,6.0,1900.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019010457,10704-15,389 Summit Ave,2019,718900,0,,Complaint Withdrawn,2022-05-16,4C,6.0,1900.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2020006700,10704-21,2 Jones St.,2020,2737400,1237800,0.548,Settle - Reg Assess w/Figures,2021-08-27,4A,13.0,1919.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2020006700,10704-21,2 Jones St.,2020,2737400,1237800,0.548,Settle - Reg Assess w/Figures,2021-08-27,4A,13.0,1919.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2020006700,10704-21,2 Jones St.,2020,2737400,1237800,0.548,Settle - Reg Assess w/Figures,2021-08-27,4A,13.0,1919.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2021002046,10704-21,2 Jones Street,2021,2737400,1063000,0.612,Settle - Reg Assess w/Figures,2021-08-27,4A,13.0,1919.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2021002046,10704-21,2 Jones Street,2021,2737400,1063000,0.612,Settle - Reg Assess w/Figures,2021-08-27,4A,13.0,1919.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2021002046,10704-21,2 Jones Street,2021,2737400,1063000,0.612,Settle - Reg Assess w/Figures,2021-08-27,4A,13.0,1919.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018008841,10801-21,163 Baldwin Avenue,2018,1472900,1372900,0.068,Settle - Reg Assess w/Figures,2024-12-09,4C,9.0,1918.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019000960,10801-21,163 Baldwin Avenue,2019,1472900,1322900,0.102,Settle - Reg Assess w/Figures,2024-12-31,4C,9.0,1918.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019000960,10801-21,163 Baldwin Avenue,2019,1472900,1322900,0.102,Settle - Reg Assess w/Figures,2024-12-31,4C,9.0,1918.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2020000257,10801-21,163 Baldwin Avenue,2020,1472900,1322900,0.102,Settle - Reg Assess w/Figures & Freeze Act,2024-12-09,4C,9.0,1918.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2021000656,10801-21,163 Baldwin Avenue,2021,1472900,0,,Settle - Comp Dismiss W/O Figures,2024-12-09,4C,9.0,1918.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2022004794,10801-21,163 Baldwin Avenue,2022,1472900,0,,Settle - Comp Dismiss W/O Figures,2024-12-09,4C,9.0,1918.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018013935,11009-12,125 Brunswick Street,2018,1075200,779500,0.275,Settle - Reg Assess w/Figures,2021-07-13,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2019003233,11009-12,125 Brunswick Street,2019,1075200,685300,0.363,Settle - Reg Assess w/Figures,2021-07-13,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2020004359,11009-12,125 Brunswick Street,2020,1075200,650000,0.395,Settle - Reg Assess w/Figures,2021-07-13,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2021007956,11104-17,581 Jersey Ave.,2021,1294800,0,,Complaint Withdrawn,2025-04-04,4A,6.0,1880.0,,yes,controlled throughout appeal years (on city list),,False
+2022001652,11104-17,581 Jersey Ave.,2022,1294800,0,,Complaint Withdrawn,2025-04-04,4A,6.0,1880.0,,yes,controlled throughout appeal years (on city list),,False
+2023001286,11104-17,581 Jersey Ave.,2023,1294800,0,,Complaint Withdrawn,2025-04-04,4A,6.0,1880.0,,yes,controlled throughout appeal years (on city list),,False
+2018008570,11402-12,233-235 Second Street,2018,2560100,2560100,,Settle - Reg Assess w/Figures,2022-06-27,4C,14.0,1870.0,,yes,controlled throughout appeal years (on city list),,False
+2019002380,11402-12,233-235 SECOND STREET,2019,2560100,2000000,0.219,Settle - Reg Assess w/Figures,2022-06-27,4C,14.0,1870.0,,yes,controlled throughout appeal years (on city list),,False
+2020003885,11402-12,233-235 Second Street,2020,2560100,1800000,0.297,Settle - Reg Assess w/Figures,2022-06-27,4C,14.0,1870.0,,yes,controlled throughout appeal years (on city list),,False
+2021003099,11402-12,233-235 Second Street,2021,2560100,1750000,0.316,Settle - Reg Assess w/Figures,2022-03-17,4C,14.0,1870.0,,yes,controlled throughout appeal years (on city list),,False
+2018009065,11603-4,475 WASHINGTON BLVD.,2018,79523500,0,,Settle - Comp Dismiss W/O Figures,2023-07-14,4A,524.0,,Harsimus Cove Station,yes,"uncertain (inferred on list, likely A(3) exempt)",,False
+2018009067,11603-4,465 WASHINGTON BLVD.,2018,79691400,0,,Settle - Comp Dismiss W/O Figures,2023-07-14,4A,524.0,,Harsimus Cove Station,yes,"uncertain (inferred on list, likely A(3) exempt)",,False
+2019006684,11603-4,475 WASHINGTON BLVD.,2019,79523500,0,,Settle - Comp Dismiss W/O Figures,2023-07-14,4A,524.0,,Harsimus Cove Station,yes,"uncertain (inferred on list, likely A(3) exempt)",,False
+2019006693,11603-4,465 WASHINGTON BLVD.,2019,79691400,0,,Settle - Comp Dismiss W/O Figures,2023-07-14,4A,524.0,,Harsimus Cove Station,yes,"uncertain (inferred on list, likely A(3) exempt)",,False
+2020004357,11603-4,475 WASHINGTON BLVD.,2020,79523500,0,,Settle - Comp Dismiss W/O Figures,2023-07-14,4A,524.0,,Harsimus Cove Station,yes,"uncertain (inferred on list, likely A(3) exempt)",,False
+2020004461,11603-4,465 WASHINGTON BLVD.,2020,79691400,0,,Settle - Comp Dismiss W/O Figures,2023-07-14,4A,524.0,,Harsimus Cove Station,yes,"uncertain (inferred on list, likely A(3) exempt)",,False
+2021007184,11603-4,465 WASHINGTON BLVD.,2021,79691400,0,,Settle - Comp Dismiss W/O Figures,2023-07-14,4A,524.0,,Harsimus Cove Station,yes,"uncertain (inferred on list, likely A(3) exempt)",,False
+2021007186,11603-4,475 WASHINGTON BLVD.,2021,79523500,0,,Settle - Comp Dismiss W/O Figures,2023-07-14,4A,524.0,,Harsimus Cove Station,yes,"uncertain (inferred on list, likely A(3) exempt)",,False
+2022005916,12202-28,91 JOrdan Ave.,2022,3436800,0,,Dismissed without prejudice,2026-06-29,4C,21.0,,,yes,controlled throughout appeal years (on city list),,False
+2022005916,12202-28,91 JOrdan Ave.,2022,3436800,0,,Dismissed without prejudice,2026-06-29,4C,21.0,,,yes,controlled throughout appeal years (on city list),,False
+2020012691,12301-3,25 Rock Street,2020,760000,688000,0.095,Settle - Reg Assess w/Figures,2023-05-01,4C,7.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019000725,12306-11,102 Baldwin Ave.,2019,2887400,2500000,0.134,Settle - Reg Assess w/Figures & Freeze Act,2024-12-03,4C,13.0,1912.0,,yes,controlled throughout appeal years (on city list),,False
+2021004435,12306-11,102 Baldwin Ave.,2021,2887400,2100000,0.273,Settle - Reg Assess w/Figures & Freeze Act,2024-12-03,4C,13.0,1912.0,,yes,controlled throughout appeal years (on city list),,False
+2018008496,12706-16,507 JERSEY AVE.,2018,1228800,0,,Settle - Comp Dismiss W/O Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2019001892,12706-16,507 JERSEY AVE.,2019,1228800,0,,Settle - Comp Dismiss W/O Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2020001192,12706-16,507 JERSEY AVE,2020,1228800,1080200,0.121,Settle - Reg Assess w/Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2021003420,12706-16,507 JERSEY AVE,2021,1228800,1055300,0.141,Settle - Reg Assess w/Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2022000794,12706-16,507 JERSEY AVE,2022,1228800,1073600,0.126,Settle - Reg Assess w/Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2023002092,12706-16,507 JERSEY AVE.,2023,1228800,1018800,0.171,Settle - Reg Assess w/Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2018008496,12706-17,505 JERSEY AVE.,2018,1024000,0,,Settle - Comp Dismiss W/O Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2019001892,12706-17,505 JERSEY AVE.,2019,1024000,0,,Settle - Comp Dismiss W/O Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2020001192,12706-17,505 JERSEY AVE,2020,1024000,900200,0.121,Settle - Reg Assess w/Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2021003420,12706-17,505 JERSEY AVE,2021,1024000,879400,0.141,Settle - Reg Assess w/Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2022000794,12706-17,505 JERSEY AVE,2022,1024000,894700,0.126,Settle - Reg Assess w/Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2023002092,12706-17,505 JERSEY AVE.,2023,1024000,849000,0.171,Settle - Reg Assess w/Figures,2023-04-06,4C,8.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2019000192,12706-18,503JERSEYAVE&108 WAYNE ST,2018,111500,0,,Complaint Withdrawn,2024-05-07,4A,6.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2018008496,12706-18,503 JERSEY AVE & 108 WAYNE ST.,2018,1325100,0,,Settle - Comp Dismiss W/O Figures,2023-04-06,4A,6.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2019001892,12706-18,503 JERSEY AVE,2019,1325100,0,,Settle - Comp Dismiss W/O Figures,2023-04-06,4A,6.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2020001192,12706-18,503 JERSEY AVE,2020,1325100,1262900,0.047,Settle - Reg Assess w/Figures,2023-04-06,4A,6.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2021003420,12706-18,503 JERSEY AVE,2021,1436600,1233800,0.141,Settle - Reg Assess w/Figures,2023-04-06,4A,6.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2022000794,12706-18,503 JERSEY AVE,2022,1436600,1255200,0.126,Settle - Reg Assess w/Figures,2023-04-06,4A,6.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2023002092,12706-18,503 JERSEY AVE.,2023,1436600,1191100,0.171,Settle - Reg Assess w/Figures,2023-04-06,4A,6.0,1878.0,,yes,controlled throughout appeal years (on city list),,False
+2018008496,12802-19,501 JERSEY AV & 107 WAYNE S,2018,1658000,0,,Settle - Comp Dismiss W/O Figures,2023-04-06,4A,6.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2019001892,12802-19,501 JERSEY AV & 107 WAYNE S,2019,1658000,0,,Settle - Comp Dismiss W/O Figures,2023-04-06,4A,6.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2020001192,12802-19,501 JERSEY AV & 107 WAYNE S,2020,1658000,1457500,0.121,Settle - Reg Assess w/Figures,2023-04-06,4A,6.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2021003420,12802-19,501 JERSEY AV&107 WAYNE S,2021,1658000,1423900,0.141,Settle - Reg Assess w/Figures,2023-04-06,4A,6.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2022000794,12802-19,501 JERSEY AVE&107 WAYNE S,2022,1658000,1448600,0.126,Settle - Reg Assess w/Figures,2023-04-06,4A,6.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2023002092,12802-19,501 JERSEY AV & 107 WAYNE S,2023,1658000,1374600,0.171,Settle - Reg Assess w/Figures,2023-04-06,4A,6.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2018008905,13002-23,136 Steuben St.,2018,1228800,1228800,,Settle - Reg Assess w/Figures,2021-09-29,4C,6.0,1880.0,,yes,controlled throughout appeal years (on city list),,False
+2019000049,13002-23,136 Steuben St.,2019,1228800,900000,0.268,Settle - Reg Assess w/Figures,2021-09-29,4C,6.0,1880.0,,yes,controlled throughout appeal years (on city list),,False
+2020005017,13002-23,136 Steuben St.,2020,1228800,800000,0.349,Settle - Reg Assess w/Figures,2021-09-29,4C,6.0,1880.0,,yes,controlled throughout appeal years (on city list),,False
+2021004335,13002-23,136 Steuben St.,2021,1228800,800000,0.349,Settle - Reg Assess w/Figures,2021-09-29,4C,6.0,1880.0,,yes,controlled throughout appeal years (on city list),,False
+2018013927,13203-35,86 Highland Avenue,2018,1943100,0,,Complaint Withdrawn,2022-09-21,4C,18.0,,,yes,controlled throughout appeal years (on city list),,False
+2019003229,13203-35,86 Highland Avenue,2019,1943100,0,,Complaint Withdrawn,2022-09-21,4C,18.0,,,yes,controlled throughout appeal years (on city list),,False
+2020004459,13203-35,86 Highland Avenue,2020,1943100,0,,Complaint Withdrawn,2022-09-21,4C,18.0,,,yes,controlled throughout appeal years (on city list),,False
+2018013917,13203-57,158 Highland Avenue,2018,647600,0,,Complaint Withdrawn,2022-09-23,4C,6.0,1912.0,,yes,controlled throughout appeal years (on city list),,False
+2019009447,13203-57,158 Highland Avenue,2019,647600,0,,Complaint Withdrawn,2022-09-23,4C,6.0,1912.0,,yes,controlled throughout appeal years (on city list),,False
+2021012355,13203-57,158 Highland Avenue,2021,748800,0,,Complaint Withdrawn,2022-09-23,4C,6.0,1912.0,,yes,controlled throughout appeal years (on city list),,False
+2023010049,14402-28,206 Washington St.,2023,500000,0,,Settle - Comp Dismiss W/O Figures,2026-08-18,2,6.0,1870.0,,yes,controlled throughout appeal years (on city list),,False
+2023010050,14402-28,206 Washington St.,2023,500000,0,,Complaint Withdrawn,2024-12-19,2,6.0,1870.0,,yes,controlled throughout appeal years (on city list),,False
+2024009665,14402-28,206 Washington St.,2024,500000,0,,Settle - Comp Dismiss W/O Figures,2026-08-18,2,6.0,1870.0,,yes,controlled throughout appeal years (on city list),,False
+2025010319,14402-28,206 Washington St.,2025,500000,426600,0.147,Settle - Reg Assess w/Figures,2026-08-18,2,6.0,1870.0,,yes,controlled throughout appeal years (on city list),,False
+2020013431,14402-29,208 WASHINGTON ST.,2020,685600,0,,Complaint Withdrawn,2024-12-19,2,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2021012394,14402-29,208 Washington Street,2021,685600,0,,Complaint Withdrawn,2024-12-19,2,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2022009378,14402-29,208 Washington Street,2022,685600,0,,Complaint Withdrawn,2024-12-19,2,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2023010054,14402-29,208 Washington St.,2023,685600,0,,Complaint Withdrawn,2024-12-19,2,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2018008951,14403-10,39 Greene St.,2018,27338500,0,,Complaint Withdrawn,2023-05-09,4C,70.0,2005.0,Colgate,yes,"uncertain (inferred on list, likely A(3) exempt)",2006.0,True
+2019004563,14403-10,39 Greene St.,2019,27338500,0,,Complaint Withdrawn,2023-05-09,4C,70.0,2005.0,Colgate,yes,"uncertain (inferred on list, likely A(3) exempt)",2006.0,True
+2020003140,14403-10,39 Greene St.,2020,27338500,0,,Complaint Withdrawn,2023-05-09,4C,70.0,2005.0,Colgate,yes,"uncertain (inferred on list, likely A(3) exempt)",2006.0,True
+2021005499,14403-10,39 Greene St.,2021,27338500,0,,Complaint Withdrawn,2023-05-09,4C,70.0,2005.0,Colgate,yes,"uncertain (inferred on list, likely A(3) exempt)",2006.0,True
+2022003089,14403-10,39 Greene St.,2022,27338500,0,,Complaint Withdrawn,2023-05-09,4C,70.0,2005.0,Colgate,yes,"uncertain (inferred on list, likely A(3) exempt)",2006.0,True
+2018013709,14704-15,193 Delaware Avenue,2018,706500,0,,Complaint Withdrawn,2022-01-26,4C,6.0,1910.0,,yes,controlled throughout appeal years (on city list),,False
+2019009691,14704-15,193 Delaware Avenue,2019,706500,0,,Complaint Withdrawn,2022-01-26,4C,6.0,1910.0,,yes,controlled throughout appeal years (on city list),,False
+2023010125,15103-34,246 SUMMIT AVENUE,2023,4395500,0,,Complaint Withdrawn,2026-04-09,4C,50.0,1925.0,,yes,controlled throughout appeal years (on city list),,False
+2018008489,15902-1,100 WARREN ST.,2018,13439900,13439900,,Settle - Reg Assess w/Figures,2022-03-17,4A,527.0,1992.0,Tidewater,yes,controlled from 2025 at earliest,2025.0,False
+2019003003,15902-1,100 Warren Street,2019,13439900,13439900,,Settle - Reg Assess w/Figures,2022-03-17,4A,527.0,1992.0,Tidewater,yes,controlled from 2025 at earliest,2025.0,False
+2020004462,15902-1,100 Warren St.,2020,13439900,11500000,0.144,Settle - Reg Assess w/Figures,2022-03-17,4A,527.0,1992.0,Tidewater,yes,controlled from 2025 at earliest,2025.0,False
+2021005709,15902-1,100 Warren Street,2021,13439900,11500000,0.144,Settle - Reg Assess w/Figures & Freeze Act,2022-03-17,4A,527.0,1992.0,Tidewater,yes,controlled from 2025 at earliest,2025.0,False
+2018009033,16202-20,182 Kensington Ave,2018,1236400,1236400,,Settle - Reg Assess w/Figures,2024-01-10,4A,0.0,1915.0,,yes,controlled throughout appeal years (on city list),,False
+2019009703,16202-20,182 Kensington Avenue,2019,1236400,1236400,,Settle - Reg Assess w/Figures,2024-01-10,4A,0.0,1915.0,,yes,controlled throughout appeal years (on city list),,False
+2019002184,16202-20,182 KENSINGTON AVE,2019,1236400,0,,Complaint Withdrawn,2021-12-13,4A,0.0,1915.0,,yes,controlled throughout appeal years (on city list),,False
+2020002035,16202-20,182 Kensington Ave,2020,1236400,1236400,,Settle - Reg Assess w/Figures,2024-01-10,4A,0.0,1915.0,,yes,controlled throughout appeal years (on city list),,False
+2020000951,16202-20,182 KENSINGTON AVE.,2020,1236400,0,,Complaint Withdrawn,2021-12-13,4A,0.0,1915.0,,yes,controlled throughout appeal years (on city list),,False
+2021003693,16202-20,182 Kensington Ave,2021,1236400,1236400,,Settle - Reg Assess w/Figures,2025-02-24,4A,0.0,1915.0,,yes,controlled throughout appeal years (on city list),,False
+2021000908,16202-20,182 KENSINGTON AVE.,2021,1236400,0,,Complaint Withdrawn,2022-08-23,4A,0.0,1915.0,,yes,controlled throughout appeal years (on city list),,False
+2022004956,16202-20,182 Kensington Ave.,2022,1116200,1080200,0.032,Settle - Reg Assess w/Figures,2025-02-24,4A,0.0,1915.0,,yes,controlled throughout appeal years (on city list),,False
+2023006207,16202-20,182 KENSINGTON AVE.,2023,1116200,1080200,0.032,Settle - Reg Assess w/Figures & Freeze Act,2025-02-24,4A,0.0,1915.0,,yes,controlled throughout appeal years (on city list),,False
+2020012140,16301-16,425 Fairmount Ave,2020,824300,0,,Complaint Withdrawn,2024-01-10,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2021012529,16301-16,425 Fairmount Ave,2021,824300,0,,Complaint Withdrawn,2024-01-10,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2018008928,18505-1,446 Bergen Ave,2018,1106400,542000,0.51,Settle - Reg Assess w/Figures,2021-10-06,4A,5.0,1905.0,,yes,controlled throughout appeal years (on city list),,False
+2019000095,18505-1,446 Bergen Ave.,2019,1106400,353300,0.681,Settle - Reg Assess w/Figures,2021-10-06,4A,5.0,1905.0,,yes,controlled throughout appeal years (on city list),,False
+2020007582,18505-1,446 Bergen Ave.,2020,1106400,315000,0.715,Settle - Reg Assess w/Figures,2021-10-21,4A,5.0,1905.0,,yes,controlled throughout appeal years (on city list),,False
+2021004439,18505-1,446 Bergen Ave.,2021,1106400,315000,0.715,Settle - Reg Assess w/Figures,2021-10-06,4A,5.0,1905.0,,yes,controlled throughout appeal years (on city list),,False
+2018008164,20601-4,317 Union Street,2018,2649600,1630000,0.385,Settle - Reg Assess w/Figures,2023-01-12,4C,21.0,1930.0,,yes,controlled throughout appeal years (on city list),,False
+2022006267,2304-27,561 PALISADE AVE.,2022,1500000,0,,Dismissed without prejudice,,4A,15.0,,,yes,controlled throughout appeal years (on city list),,False
+2018009027,23402-22,207-209 M.L. King Drive,2018,1550500,1550500,,Settle - Reg Assess w/Figures,2023-08-22,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2019009702,23402-22,207-209 M.L. King Drive,2019,1550500,1550500,,Settle - Reg Assess w/Figures,2023-08-22,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2019002182,23402-22,207-209 M.L. KING DRIVE,2019,1550500,0,,Complaint Withdrawn,2021-12-13,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2019002182,23402-22,207-209 M.L. KING DR.,2019,420900,0,,Complaint Withdrawn,2021-12-13,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2020002037,23402-22,207-209 M.L. King Drive,2020,1550500,1550500,,Settle - Reg Assess w/Figures,2023-08-22,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2020002352,23402-22,207-209 M.L. KING DRIVE,2020,1550500,0,,Complaint Withdrawn,2021-12-13,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2020002352,23402-22,207-209 M.L. KING DR.,2020,420900,0,,Complaint Withdrawn,2021-12-13,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2021003541,23402-22,207-209 M.L. King Drive,2021,1550500,0,,Complaint Withdrawn,2023-07-14,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2021012499,23402-22,207-209 M.L. KING DRIVE,2021,1550500,1431900,0.076,Settle - Reg Assess w/Figures,2023-08-29,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2021000907,23402-22,207-209 M.L. KING DRIVE,2021,1550500,0,,Complaint Withdrawn,2022-08-23,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2021000907,23402-22,207-209 M.L. KING DR.,2021,420900,0,,Complaint Withdrawn,2022-08-23,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2022005021,23402-22,207-209 M.L. King Drive,2022,1550500,1431900,0.076,Settle - Reg Assess w/Figures & Freeze Act,2023-08-25,4A,0.0,1914.0,Jackson Hill,yes,controlled throughout appeal years (on city list),,False
+2020006047,2401-18,544 PALISADE AVE,2020,2106500,0,,Complaint Withdrawn,2022-12-06,4C,12.0,,,yes,controlled throughout appeal years (on city list),,False
+2021007952,2401-18,544 PALISADE AVE,2021,2106500,0,,Complaint Withdrawn,2022-12-06,4C,12.0,,,yes,controlled throughout appeal years (on city list),,False
+2016012632,2701-28,945 SUMMIT AVE.,2016,155000,0,,Complaint Withdrawn,2021-12-31,4A,5.0,,,yes,controlled throughout appeal years (on city list),,False
+2021006705,2804-8,1024 Summit Avenue,2021,1929600,0,,Complaint Withdrawn,2022-08-16,4A,11.0,,,yes,controlled throughout appeal years (on city list),,False
+2022001891,2804-8,1024 Summit Avenue,2022,1929600,1800000,0.067,Settle - Reg Assess w/Figures,2023-08-15,4A,11.0,,,yes,controlled throughout appeal years (on city list),,False
+2018009206,2805-34,411 CENTRAL AVE.,2018,2055700,1700000,0.173,Settle - Reg Assess w/Figures,2021-12-08,4A,12.0,,,yes,controlled throughout appeal years (on city list),,False
+2019005411,2805-34,411 CENTRAL AVE.,2019,2055700,1600000,0.222,Settle - Reg Assess w/Figures,2021-12-08,4A,12.0,,,yes,controlled throughout appeal years (on city list),,False
+2020006621,2805-34,411 CENTRAL AVE.,2020,2055700,1500000,0.27,Settle - Reg Assess w/Figures,2021-12-08,4A,12.0,,,yes,controlled throughout appeal years (on city list),,False
+2018008095,28702-11,169-175-177 OCEAN AVENUE,2018,3586200,3250000,0.094,Settle - Reg Assess w/Figures,2022-08-26,4A,40.0,,Ocean Avenue South,yes,controlled throughout appeal years (on city list),,False
+2019011951,29801-92,1526 KENNEDY BLVD,2019,876000,780500,0.109,Settle - Reg Assess w/Figures,2025-03-06,4C,6.0,1922.0,,yes,controlled throughout appeal years (on city list),,False
+2020010436,3403-9,119 LINCOLN ST.,2020,850000,0,,Dismissed without prejudice,2024-10-15,4C,7.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2021012255,3403-9,119 LINCOLN ST.,2021,850000,0,,Dismissed without prejudice,2024-10-15,4C,7.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2022009128,3403-9,119 LINCOLN ST.,2022,850000,0,,Dismissed without prejudice,2024-10-15,4C,7.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2023008428,3403-9,119 LINCOLN ST.,2023,850000,0,,Dismissed without prejudice,2024-10-15,4C,7.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2018013968,3406-35,272 HUTTON ST.,2018,4909800,0,,Complaint Withdrawn,2021-06-02,4C,35.0,,,yes,controlled throughout appeal years (on city list),,False
+2018013468,3601-25,85 ZABRISKIE ST.,2018,1122200,0,,Complaint Withdrawn,2021-06-02,4C,8.0,,,yes,controlled throughout appeal years (on city list),,False
+2018009231,3801-28,306 CENTRAL AVE.,2018,1809300,0,,Complaint Withdrawn,2023-06-06,4A,11.0,1937.0,,yes,controlled throughout appeal years (on city list),,False
+2019007999,3801-28,306 CENTRAL AVE.,2019,1809300,0,,Complaint Withdrawn,2023-06-06,4A,11.0,1937.0,,yes,controlled throughout appeal years (on city list),,False
+2020013426,401-1,190 Nelson Ave,2020,587400,0,,Complaint Withdrawn,2025-02-06,4C,0.0,,,yes,controlled throughout appeal years (on city list),,False
+2020008727,4204-24,146 CARLTON AVE.,2020,1253700,0,,Dismissed without prejudice,2024-10-15,4C,6.0,1925.0,,yes,controlled throughout appeal years (on city list),,False
+2021004930,4204-24,146 CARLTON AVE.,2021,1253700,0,,Dismissed without prejudice,2024-10-15,4C,6.0,1925.0,,yes,controlled throughout appeal years (on city list),,False
+2022001670,4204-24,146 CARLTON AVE.,2022,1253700,0,,Dismissed without prejudice,2024-10-15,4C,6.0,1925.0,,yes,controlled throughout appeal years (on city list),,False
+2023001043,4204-24,146 CARLTON AVE.,2023,1253700,0,,Dismissed without prejudice,2024-10-15,4C,6.0,1925.0,,yes,controlled throughout appeal years (on city list),,False
+2018009008,4405-22,39 Hancock Ave,2018,1122200,1000000,0.109,Settle - Reg Assess w/Figures,2024-11-27,4C,5.0,,,yes,controlled throughout appeal years (on city list),,False
+2019000092,4405-22,39 Hancock Ave,2019,1122200,1000000,0.109,Settle - Reg Assess w/Figures,2024-11-27,4C,5.0,,,yes,controlled throughout appeal years (on city list),,False
+2021004500,4405-22,39 Hancock Ave,2021,1122200,900000,0.198,Settle - Reg Assess w/Figures,2024-11-27,4C,5.0,,,yes,controlled throughout appeal years (on city list),,False
+2022002051,4405-22,39 Hancock Ave,2022,1122200,875000,0.22,Settle - Reg Assess w/Figures,2024-11-27,4C,5.0,,,yes,controlled throughout appeal years (on city list),,False
+2022010542,4405-22,39 Hancock Ave,2023,1122200,875000,0.22,Settle - Reg Assess w/Figures,2024-11-27,4C,5.0,,,yes,controlled throughout appeal years (on city list),,False
+2018013766,504-28,20 Grace St,2018,841600,0,,Complaint Withdrawn,2022-06-30,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2019010454,504-28,20 Grace St,2019,841600,0,,Complaint Withdrawn,2022-06-30,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2018009010,5201-14,308 Palisade Ave.,2018,1122200,1060000,0.055,Settle - Reg Assess w/Figures,2021-09-29,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2019000075,5201-14,308 Palisade Ave.,2019,1122200,1060000,0.055,Settle - Reg Assess w/Figures,2021-09-29,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2020007643,5201-14,308 Palisade Ave.,2020,1122200,932000,0.169,Settle - Reg Assess w/Figures,2021-09-29,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2021012513,5801-27,36 Prospect St,2021,710000,0,,Complaint Withdrawn,2022-08-05,4C,6.0,1923.0,,yes,controlled throughout appeal years (on city list),,False
+2020008724,5801-28,38 PROSPECT ST.,2020,1239100,0,,Order,2024-10-21,4C,10.0,1923.0,,yes,controlled throughout appeal years (on city list),,False
+2021004929,5801-28,38 PROSPECT ST.,2021,1239100,0,,Dismissed without prejudice,2024-10-21,4C,10.0,1923.0,,yes,controlled throughout appeal years (on city list),,False
+2022001671,5801-28,38 PROSPECT ST.,2022,1239100,0,,Dismissed without prejudice,2024-10-21,4C,10.0,1923.0,,yes,controlled throughout appeal years (on city list),,False
+2023001042,5801-28,38 PROSPECT ST.,2023,1239100,0,,Dismissed without prejudice,2024-10-21,4C,10.0,1923.0,,yes,controlled throughout appeal years (on city list),,False
+2018013980,5803-34,28 JEFFERSON AVE.,2018,1239100,1000000,0.193,Settle - Reg Assess w/Figures,2023-01-12,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2019008002,5803-34,28 JEFFERSON AVE.,2019,1239100,1000000,0.193,Settle - Reg Assess w/Figures & Freeze Act,2023-01-12,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2018013981,5803-35,30 JEFFERSON AVE.,2018,1239100,1100000,0.112,Settle - Reg Assess w/Figures,2023-01-12,4C,0.0,,,yes,controlled throughout appeal years (on city list),,False
+2019008003,5803-35,30 JEFFERSON AVE.,2019,1239100,1100000,0.112,Settle - Reg Assess w/Figures & Freeze Act,2023-01-12,4C,0.0,,,yes,controlled throughout appeal years (on city list),,False
+2020010437,6001-23,252 PALISADE AVE.,2020,750000,0,,Dismissed without prejudice,2024-10-21,4A,5.0,1900.0,,yes,controlled throughout appeal years (on city list),,False
+2021012256,6001-23,252 PALISADE AVE.,2021,750000,0,,Dismissed without prejudice,2024-10-21,4A,5.0,1900.0,,yes,controlled throughout appeal years (on city list),,False
+2022009129,6001-23,252 PALISADE AVE.,2022,750000,0,,Dismissed without prejudice,2024-10-21,4A,5.0,1900.0,,yes,controlled throughout appeal years (on city list),,False
+2023008429,6001-23,252 PALISADE AVE.,2023,750000,0,,Dismissed without prejudice,2024-10-21,4A,5.0,1900.0,,yes,controlled throughout appeal years (on city list),,False
+2023008429,6001-23,252 PALISADE AVE.,2023,750000,0,,Dismissed without prejudice,2024-10-21,4A,5.0,1900.0,,yes,controlled throughout appeal years (on city list),,False
+2020010438,6603-16,139 ST. PAULS AVE.,2020,647000,0,,Dismissed without prejudice,2024-10-21,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2021012257,6603-16,139 ST. PAULS AVE.,2021,647000,0,,Dismissed without prejudice,2024-10-21,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2018009016,6807-16,391 Baldwin Ave,2018,1028700,945000,0.081,Settle - Reg Assess w/Figures,2022-04-05,4C,7.0,,,yes,controlled throughout appeal years (on city list),,False
+2019000080,6807-16,391 Baldwin Ave,2019,1028700,945000,0.081,Settle - Reg Assess w/Figures,2022-04-05,4C,7.0,,,yes,controlled throughout appeal years (on city list),,False
+2020007581,6807-16,391 Baldwin Ave,2020,1028700,831600,0.192,Settle - Reg Assess w/Figures & Freeze Act,2022-04-05,4C,7.0,,,yes,controlled throughout appeal years (on city list),,False
+2020007581,6807-16,391 Baldwin Ave,2020,1028700,831600,0.192,Settle - Reg Assess w/Figures,2022-04-05,4C,7.0,,,yes,controlled throughout appeal years (on city list),,False
+2021004503,6807-16,391 Baldwin Ave,2021,1028700,0,,Complaint Withdrawn,2024-12-19,4C,7.0,,,yes,controlled throughout appeal years (on city list),,False
+2022002042,6807-16,391 Baldwin Ave,2022,1028700,0,,Complaint Withdrawn,2024-12-19,4C,7.0,,,yes,controlled throughout appeal years (on city list),,False
+2023000559,6807-16,391 Baldwin Ave,2023,1028700,831600,0.192,Settle - Reg Assess w/Figures,2025-05-29,4C,7.0,,,yes,controlled throughout appeal years (on city list),,False
+2024009575,6807-16,391 Baldwin Ave,2024,1028700,831600,0.192,Settle - Reg Assess w/Figures & Freeze Act,2025-05-29,4C,7.0,,,yes,controlled throughout appeal years (on city list),,False
+2018013438,7902-38,16-18 Cotttage Street,2018,154200,0,,Complaint Dismissed,2021-11-22,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018013438,7902-38,16-18 Cottage Street,2018,154200,0,,Complaint Dismissed,2021-11-22,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018013438,7902-38,16-18 Cottage Street,2018,154200,0,,Complaint Dismissed,2021-11-22,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018013438,7902-38,16-18 Cottage Street,2018,122600,0,,Complaint Dismissed,2021-11-22,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018013438,7902-38,16-18 Cottage Street,2018,122600,0,,Complaint Dismissed,2021-11-22,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018013438,7902-38,16-18 Cottage Street,2018,122600,0,,Complaint Dismissed,2021-11-22,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018013438,7902-38,16-18 Cottage Street,2018,122600,0,,Complaint Dismissed,2021-11-22,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018013438,7902-38,16-18 Cottage Street,2018,118700,0,,Complaint Dismissed,2021-11-22,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019011873,7902-38,16-18 Cotttage Street,2019,154200,0,,Dismissed with prejudice,2021-11-19,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019011873,7902-38,16-18 Cottage Street,2019,154200,0,,Dismissed with prejudice,2021-11-19,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019011873,7902-38,16-18 Cottage Street,2019,154200,0,,Dismissed with prejudice,2021-11-19,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019011873,7902-38,16-18 Cottage Street,2019,122600,0,,Dismissed with prejudice,2021-11-19,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019011873,7902-38,16-18 Cottage Street,2019,122600,0,,Dismissed with prejudice,2021-11-19,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019011873,7902-38,16-18 Cottage Street,2019,122600,0,,Dismissed with prejudice,2021-11-19,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019011873,7902-38,16-18 Cottage Street,2019,122600,0,,Dismissed with prejudice,2021-11-19,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019011873,7902-38,16-18 Cottage Street,2019,118700,0,,Dismissed with prejudice,2021-11-19,2,20.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019007957,8202-20,321-323 BALDWIN AVE.,2019,1083300,963500,0.111,Settle - Reg Assess w/Figures,2024-12-13,4C,8.0,,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018009025,9603-17,4 East St.,2018,1262500,1262500,,Settle - Reg Assess w/Figures,2022-10-24,4C,6.0,1909.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2019000152,9603-17,4 East St,2019,1262500,1150000,0.089,Settle - Reg Assess w/Figures & Freeze Act,2022-10-24,4C,6.0,1909.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2021004423,9603-17,4 East St,2021,1262500,1050000,0.168,Settle - Reg Assess w/Figures,2022-10-24,4C,6.0,1909.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2022002058,9603-17,4 East St.,2022,1262500,1050000,0.168,Settle - Reg Assess w/Figures,2022-10-24,4C,6.0,1909.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2023004177,9605-1,125 MAGNOLIA AVE,2023,21000000,0,,Complaint Withdrawn,2023-03-27,4A,94.0,1929.0,Journal Square 2060,yes,controlled throughout appeal years (on city list),,False
+2018013770,9705-19,451 Pavonia Ave,2018,981900,0,,Complaint Withdrawn,2022-06-30,4C,6.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2019010458,9705-19,451 Pavonia Ave,2019,981900,0,,Complaint Withdrawn,2022-06-30,4C,6.0,1890.0,,yes,controlled throughout appeal years (on city list),,False
+2023009492,9903-14,344 FOURTH ST,2023,796000,0,,Dismissed without prejudice,2026-01-12,4C,6.0,,,yes,controlled throughout appeal years (on city list),,False
+2023009098,10004-1,25 Mc Williams Place,2023,11546900,0,,Settle - Comp Dismiss W/O Figures,2026-09-04,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009470,10004-1,25 Mc Williams Place,2024,11546900,0,,Settle - Comp Dismiss W/O Figures,2026-09-04,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009470,10004-1,25 Mc Williams Place,2024,11546900,0,,Settle - Comp Dismiss W/O Figures,2026-09-04,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,609300,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,385700,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,433500,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,396000,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,433500,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,685000,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,740400,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,565700,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,707500,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,1371200,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,605600,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,407500,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,1474500,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,396000,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2024009485,10004-1,232 Pavonia Avenue,2024,601100,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009796,10004-1,25 McWilliams Place,2025,11606500,8243300,0.29,Settle - Reg Assess w/Figures,2026-09-03,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009796,10004-1,25 McWilliams Place,2025,11606500,8243300,0.29,Settle - Reg Assess w/Figures,2026-09-03,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,601100,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,396000,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,433500,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,685000,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,740400,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,433500,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,707500,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,1371200,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,565700,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,605600,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,609300,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,396000,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,1474500,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,385700,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2025009798,10004-1,232 Pavonia Avenue,2025,407500,0,,Complaint Withdrawn,2026-10-15,1,0.0,,Hamilton Square,no,not on city list,,False
+2020004234,10006-27,653 Jersey Ave,2020,1493600,1357800,0.091,Settle - Reg Assess w/Figures,2022-09-23,2,3.0,1905.0,,no,not on city list,,False
+2021004412,10006-27,653 Jersey Ave,2021,1493600,1357800,0.091,Settle - Reg Assess w/Figures,2022-09-23,2,3.0,1905.0,,no,not on city list,,False
+2022000824,10006-27,653 Jersey Ave.,2022,1493600,1357800,0.091,Settle - Reg Assess w/Figures,2022-09-23,2,3.0,1905.0,,no,not on city list,,False
+2020007399,10006-41,288 Seventh St.,2020,1361000,0,,Complaint Withdrawn,2023-09-22,2,4.0,1915.0,,no,not on city list,,False
+2021001570,10006-41,288 Seventh St,2021,1361000,0,,Complaint Withdrawn,2023-09-22,2,4.0,1915.0,,no,not on city list,,False
+2022001751,10006-41,288 Seventh St,2022,1361000,0,,Complaint Withdrawn,2023-09-22,2,4.0,1915.0,,no,not on city list,,False
+2019007901,10007-10,325 EIGHTH ST,2019,1065900,0,,Complaint Withdrawn,2023-11-17,2,1.0,1867.0,,no,not on city list,,False
+2020008178,10007-9,325.5 EIGHTH STREET,2020,1131100,0,,Complaint Withdrawn,2024-10-28,2,2.0,1867.0,,no,not on city list,,False
+2020003406,10008-17,141 Coles Street,2020,1400000,980400,0.3,Settle - Reg Assess w/Figures,2022-05-19,2,1.0,1905.0,,no,not on city list,,False
+2021004519,10008-17,141 Coles Street,2021,1400000,980400,0.3,Settle - Reg Assess w/Figures & Freeze Act,2022-05-19,2,1.0,1905.0,,no,not on city list,,False
+2022001022,10008-17,141 Coles Street,2022,1400000,0,,Complaint Withdrawn,2022-05-19,2,1.0,1905.0,,no,not on city list,,False
+2020000907,10008-28,299 PAVONIA AVE.,2020,1612300,1250000,0.225,Settle - Reg Assess w/Figures,2022-04-05,2,33.0,,,no,not on city list,,False
+2021001571,10101-5,203 Ninth St,2021,1110900,0,,Dismissed without prejudice,2025-06-17,2,1.0,1987.0,Grove Street N.D.P.,no,not on city list,,False
+2019012402,10102-1.02,485 Marin Blvd,2019,149195000,0,,Complaint Withdrawn,2022-10-19,1,0.0,2018.0,Block 10102,no,not on city list,,False
+2020013156,10102-1.02,485 Marin Blvd,2020,149195000,0,,Complaint Withdrawn,2022-10-19,1,0.0,2018.0,Block 10102,no,not on city list,,False
+2021000685,10102-1.02,485 Marin Blvd,2021,149195000,0,,Complaint Withdrawn,2022-10-19,1,0.0,2018.0,Block 10102,no,not on city list,,False
+2020005160,10105-19,202 Eighth St.,2020,1408400,1331600,0.055,Settle - Reg Assess w/Figures,2021-07-13,2,2.0,1976.0,Grove Street N.D.P.,no,not on city list,,False
+2021007927,10105-19,202 Eighth St.,2021,1408400,1331600,0.055,Settle - Reg Assess w/Figures,2021-07-13,2,2.0,1976.0,Grove Street N.D.P.,no,not on city list,,False
+2020000714,10105-25,214 EIGHTH,2020,1378200,0,,Complaint Withdrawn,2024-04-15,2,2.0,1877.0,,no,not on city list,,False
+2021002211,10105-25,214 EIGHTH,2021,1378200,0,,Complaint Withdrawn,2024-04-15,2,2.0,1877.0,,no,not on city list,,False
+2022000696,10105-25,214 EIGHTH ST.,2022,1378200,0,,Complaint Withdrawn,2024-04-15,2,2.0,1877.0,,no,not on city list,,False
+2023000401,10105-25,214 EIGHTH ST.	,2023,1378200,0,,Complaint Withdrawn,2024-04-15,2,2.0,1877.0,,no,not on city list,,False
+2021012526,10203-53,55 Wallis Ave,2021,675800,653400,0.033,Settle - Reg Assess w/Figures,2024-05-09,2,3.0,1900.0,,no,not on city list,,False
+2022008184,10203-53,55 Wallis Ave,2022,675800,653400,0.033,Settle - Reg Assess w/Figures & Freeze Act,2024-05-09,2,3.0,1900.0,,no,not on city list,,False
+2018013914,10303-14,56 Wales Avenue,2018,708000,0,,Complaint Withdrawn,2022-04-25,2,2.0,2008.0,,no,not on city list,,False
+2019011008,10303-14,56 Wales Avenue,2019,688000,0,,Complaint Withdrawn,2022-04-26,2,2.0,2008.0,,no,not on city list,,False
+2018013878,10401-6,48 BRYANT AVE.,2018,684700,0,,Settle - Comp Dismiss W/O Figures,2023-08-22,2,2.0,2006.0,,no,not on city list,,False
+2019010801,10401-6,48 BRYANT AVE.,2019,684700,0,,Settle - Comp Dismiss W/O Figures,2023-08-22,2,2.0,2006.0,,no,not on city list,,False
+2020010443,10401-6,48 BRYANT AVE.,2020,684700,0,,Settle - Comp Dismiss W/O Figures,2023-08-22,2,2.0,2006.0,,no,not on city list,,False
+2021011009,10401-6,48 BRYANT AVE.,2021,684700,634000,0.074,Settle - Reg Assess w/Figures,2023-08-22,2,2.0,2006.0,,no,not on city list,,False
+2022009133,10401-6,48 BRYANT AVE.,2022,684700,634000,0.074,Settle - Reg Assess w/Figures,2023-08-15,2,2.0,2006.0,,no,not on city list,,False
+2016012578,10502-12,80.5 CORBIN AVENUE,2016,122900,121500,0.011,Settle - Reg Assess w/Figures & Freeze Act,2023-01-30,4A,0.0,,,no,not on city list,,False
+2020013322,10803-45,18 PERRINE AVE,2020,411000,0,,Complaint Withdrawn,2024-10-29,2,1.0,,Journal Square 2060,no,not on city list,,False
+2022009776,10803-45,18 PERRINE AVE.,2022,411000,0,,Complaint Withdrawn,2024-10-29,2,1.0,,Journal Square 2060,no,not on city list,,False
+2023008588,10803-45,18 PERRINE AVE,2023,411000,0,,Complaint Withdrawn,2024-10-29,2,1.0,,Journal Square 2060,no,not on city list,,False
+2018012725,11004-15,370 SECOND ST,2018,713800,0,,Settle - Comp Dismiss W/O Figures,2023-07-12,2,2.0,1925.0,,no,not on city list,,False
+2019010309,11004-15,370 SECOND ST,2019,713800,627500,0.121,Settle - Reg Assess w/Figures,2023-07-12,2,2.0,1925.0,,no,not on city list,,False
+2020011895,11004-15,370 Second St,2020,713800,613000,0.141,Settle - Reg Assess w/Figures,2023-07-12,2,2.0,1925.0,,no,not on city list,,False
+2021011384,11004-15,370 SECOND ST,2021,713800,623600,0.126,Settle - Reg Assess w/Figures,2023-07-12,2,2.0,1925.0,,no,not on city list,,False
+2022009785,11004-15,370 SECOND ST.,2022,713800,623600,0.126,Settle - Reg Assess w/Figures & Freeze Act,2023-07-12,2,2.0,1925.0,,no,not on city list,,False
+2023008999,11004-15,370 SECOND ST,2023,713800,0,,Complaint Withdrawn,2026-06-08,2,2.0,1925.0,,no,not on city list,,False
+2023008999,11004-15,370 SECOND ST,2023,713800,0,,Complaint Withdrawn,2026-06-08,2,2.0,1925.0,,no,not on city list,,False
+2019000696,11004-5,347 THIRD ST.,2018,133700,0,,Complaint Withdrawn,2023-07-25,2,13.0,2013.0,,no,not on city list,,False
+2021011592,11004-8,281 NEWARK AVE,2021,1676700,0,,Dismissed without prejudice,2023-12-08,4A,6.0,1890.0,,no,not on city list,,False
+2023000549,11004-8,281 NEWARK AVE,2023,1676700,0,,Dismissed with prejudice,2023-12-08,4A,6.0,1890.0,,no,not on city list,,False
+2023000551,11004-8,281 NEWARK AVE,2023,1676700,0,,Dismissed with prejudice,2023-12-08,4A,6.0,1890.0,,no,not on city list,,False
+2021012525,11004-9,279 Newark Ave,2021,766400,0,,Dismissed without prejudice,2024-07-08,4A,2.0,,,no,not on city list,,False
+2020013305,11005-1,118 Brunswick St,2020,369300,349300,0.054,Settle - Reg Assess w/Figures,2026-01-30,2,7.0,,,no,not on city list,,False
+2018008910,11005-12,363 Second Street,2018,1180100,0,,Complaint Withdrawn,2022-12-13,4A,3.0,,,no,not on city list,,False
+2019000507,11005-12,363 Second Street,2019,1180100,0,,Complaint Withdrawn,2022-12-13,4A,3.0,,,no,not on city list,,False
+2020000766,11005-12,363 Second Street,2020,1180100,0,,Complaint Withdrawn,2022-12-13,4A,3.0,,,no,not on city list,,False
+2019000972,11005-21,340 FIRST STREET,2019,1103500,0,,Complaint Withdrawn,2023-12-07,2,2.0,1983.0,Village,no,not on city list,,False
+2020000677,11005-21,340 FIRST STREET,2020,1103500,0,,Complaint Withdrawn,2023-12-07,2,2.0,1983.0,Village,no,not on city list,,False
+2021002212,11005-21,340 FIRST STREET,2021,1103500,0,,Complaint Withdrawn,2023-12-07,2,2.0,1983.0,Village,no,not on city list,,False
+2022000697,11005-21,340 FIRST STREET,2022,1103500,0,,Complaint Withdrawn,2023-12-07,2,2.0,1983.0,Village,no,not on city list,,False
+2023000402,11005-21,340 FIRST STREET	,2023,1103500,0,,Complaint Withdrawn,2023-12-07,2,2.0,1983.0,Village,no,not on city list,,False
+2018012722,11006-3,419 SECOND ST,2018,666000,575000,0.137,Settle - Reg Assess w/Figures,2023-07-17,2,1.0,1884.0,,no,not on city list,,False
+2019010311,11006-3,419 SECOND ST,2019,666000,575000,0.137,Settle - Reg Assess w/Figures,2023-07-17,2,1.0,1884.0,,no,not on city list,,False
+2020011894,11006-3,419 SECOND STREET,2020,666000,575000,0.137,Settle - Reg Assess w/Figures,2023-07-12,2,1.0,1884.0,,no,not on city list,,False
+2021011386,11006-3,419 SECOND ST,2021,666000,575000,0.137,Settle - Reg Assess w/Figures,2023-07-12,2,1.0,1884.0,,no,not on city list,,False
+2022009746,11006-3,419 SECOND ST,2022,666000,575000,0.137,Settle - Reg Assess w/Figures & Freeze Act,2023-07-12,2,1.0,1884.0,,no,not on city list,,False
+2023008591,11006-3,419 SECOND ST,2023,666000,0,,Complaint Withdrawn,2026-06-08,2,1.0,1884.0,,no,not on city list,,False
+2023008591,11006-3,419 SECOND ST,2023,666000,0,,Complaint Withdrawn,2026-06-08,2,1.0,1884.0,,no,not on city list,,False
+2018013102,11006-7,411 SECOND ST,2018,881700,840000,0.047,Settle - Reg Assess w/Figures,2023-12-29,2,2.0,1884.0,,no,not on city list,,False
+2019010162,11006-7,411 SECOND ST,2019,881700,840000,0.047,Settle - Reg Assess w/Figures,2023-12-29,2,2.0,1884.0,,no,not on city list,,False
+2020011243,11006-7,411 SECOND ST,2020,881700,760000,0.138,Settle - Reg Assess w/Figures & Freeze Act,2024-01-22,2,2.0,1884.0,,no,not on city list,,False
+2021009945,11006-7,411 SECOND ST,2021,881700,0,,Complaint Withdrawn,2024-07-12,2,2.0,1884.0,,no,not on city list,,False
+2022009552,11006-7,411 SECOND ST,2022,881700,0,,Complaint Withdrawn,2024-07-12,2,2.0,1884.0,,no,not on city list,,False
+2019006868,11009-22,412 Second Street,2019,1072900,0,,Complaint Withdrawn,2022-04-22,2,3.0,1898.0,,no,not on city list,,False
+2019007466,11102-3,320 Third St.,2019,1675900,1675900,,Settle - Reg Assess w/Figures,2021-04-06,2,4.0,1905.0,,no,not on city list,,False
+2020001131,11102-3,320 Third St.,2020,1675900,1150000,0.314,Settle - Reg Assess w/Figures,2021-04-06,2,4.0,1905.0,,no,not on city list,,False
+2018013372,11102-8,310 Third Street,2018,1678400,1500000,0.106,Settle - Reg Assess w/Figures,2023-12-04,2,4.0,1873.0,,no,not on city list,,False
+2019004171,11102-8,310 Third Street,2019,1678400,1500000,0.106,Settle - Reg Assess w/Figures,2023-12-04,2,4.0,1873.0,,no,not on city list,,False
+2020000651,11102-8,310 Third Street,2020,1678400,1500000,0.106,Settle - Reg Assess w/Figures,2023-12-04,2,4.0,1873.0,,no,not on city list,,False
+2021003864,11102-8,310 Third Street,2021,1678400,0,,Complaint Withdrawn,2023-12-04,2,4.0,1873.0,,no,not on city list,,False
+2022000105,11102-8,310 Third Street,2022,1678400,0,,Complaint Withdrawn,2023-12-04,2,4.0,1873.0,,no,not on city list,,False
+2021007964,11104-8,276 Third St.,2021,1633300,1400000,0.143,Settle - Reg Assess w/Figures,2026-06-15,2,4.0,1873.0,,no,not on city list,,False
+2021007964,11104-8,276 Third St.,2021,1633300,1400000,0.143,Settle - Reg Assess w/Figures,2026-06-15,2,4.0,1873.0,,no,not on city list,,False
+2018008926,11104-9,274 Third Street,2018,1170200,0,,Complaint Withdrawn,2024-06-06,2,3.0,1873.0,,no,not on city list,,False
+2019000167,11104-9,274 Third Street,2019,1170200,0,,Complaint Withdrawn,2024-06-06,2,3.0,1873.0,,no,not on city list,,False
+2020000442,11104-9,274 Third Street,2020,1170200,0,,Complaint Withdrawn,2024-06-06,2,3.0,1873.0,,no,not on city list,,False
+2021002835,11104-9,274 Third Street,2021,1170200,0,,Complaint Withdrawn,2024-06-06,2,3.0,1873.0,,no,not on city list,,False
+2022000096,11104-9,274 Third Street,2022,1170200,0,,Complaint Withdrawn,2024-06-06,2,3.0,1873.0,,no,not on city list,,False
+2023004751,11104-9,274 Third Street,2023,1170200,0,,Complaint Withdrawn,2024-06-06,2,3.0,1873.0,,no,not on city list,,False
+2024001236,11104-9,274 Third Street,2024,1170200,0,,Complaint Withdrawn,2024-09-04,2,3.0,1873.0,,no,not on city list,,False
+2023010116,11105-27,238 THIRD STREET,2023,1600000,0,,Complaint Withdrawn,2025-03-31,2,4.0,1887.0,,no,not on city list,,False
+2019012834,11106-2,315 THIRD ST.,2019,1329200,0,,Complaint Withdrawn,2023-03-31,2,3.0,1895.0,,no,not on city list,,False
+2020006272,11106-2,315 THIRD ST,2020,1329200,0,,Complaint Withdrawn,2023-03-31,2,3.0,1895.0,,no,not on city list,,False
+2020008894,11107-15,39 COLES ST,2020,2000000,0,,Dismissed without prejudice,2026-01-12,2,2.0,1925.0,,no,not on city list,,False
+2021006955,11108-21,573 JERSEY AVE.,2021,1587500,0,,Settle - Comp/Counterclaim Dism W/O Fig,2023-12-04,2,1.0,1962.0,,no,not on city list,,False
+2022000743,11108-21,573 JERSEY AVE.	,2022,1587500,0,,Settle - Comp/Counterclaim Dism W/O Fig,2023-12-04,2,1.0,1962.0,,no,not on city list,,False
+2023000405,11108-21,573 JERSEY AVE.	,2023,1587500,1380500,0.13,Settle - Reg Assess w/Figures & Freeze Act,2023-12-04,2,1.0,1962.0,,no,not on city list,,False
+2020003326,11108-23,569 JERSEY AVE,2020,1631100,1402400,0.14,Settle - Reg Assess w/Figures,2023-07-12,2,4.0,1868.0,,no,not on city list,,False
+2021002469,11108-23,569 JERSEY AVE.,2021,1631100,1425100,0.126,Settle - Reg Assess w/Figures,2023-07-12,2,4.0,1868.0,,no,not on city list,,False
+2022000792,11108-23,569 JERSEY AVE,2022,1631100,1425100,0.126,Settle - Reg Assess w/Figures & Freeze Act,2023-07-12,2,4.0,1868.0,,no,not on city list,,False
+2023001695,11108-23,569 JERSEY AVE,2023,1631100,0,,Complaint Withdrawn,2026-06-05,2,4.0,1868.0,,no,not on city list,,False
+2023001695,11108-23,569 JERSEY AVE,2023,1631100,0,,Complaint Withdrawn,2026-06-05,2,4.0,1868.0,,no,not on city list,,False
+2019006409,11108-42,46 Coles Street,2019,1329600,1329600,,Settle - Reg Assess w/Figures,2023-05-18,2,3.0,1905.0,,no,not on city list,,False
+2020002363,11108-42,46 Coles Street,2020,1329600,1035200,0.221,Settle - Reg Assess w/Figures,2023-05-18,2,3.0,1905.0,,no,not on city list,,False
+2021003995,11108-42,46 Coles Street,2021,1329600,1035200,0.221,Settle - Reg Assess w/Figures,2023-05-17,2,3.0,1905.0,,no,not on city list,,False
+2022002193,11108-42,46 Coles Street,2022,1329600,995800,0.251,Settle - Reg Assess w/Figures,2023-05-17,2,3.0,1905.0,,no,not on city list,,False
+2023000745,11108-42,46 Coles Street,2023,1329600,995800,0.251,Settle - Reg Assess w/Figures,2023-05-17,2,3.0,1905.0,,no,not on city list,,False
+2021005660,11114-29,264 FIRST ST.,2021,1700000,1650000,0.029,Settle - Reg Assess w/Figures,2022-09-21,2,3.0,1878.0,,no,not on city list,,False
+2022000167,11114-29,264 FIRST ST.,2022,1700000,1600000,0.059,Settle - Reg Assess w/Figures,2022-09-21,2,3.0,1878.0,,no,not on city list,,False
+2019006975,11202-26,266 Sixth Street,2019,1220600,1220600,,Settle - Reg Assess w/Figures,2023-05-18,2,3.0,1870.0,,no,not on city list,,False
+2020002368,11202-26,266 Sixth Street,2020,1220600,1051200,0.139,Settle - Reg Assess w/Figures,2023-05-18,2,3.0,1870.0,,no,not on city list,,False
+2021001945,11202-26,266 Sixth Street,2021,1220600,1051200,0.139,Settle - Reg Assess w/Figures,2023-05-17,2,3.0,1870.0,,no,not on city list,,False
+2022002112,11202-26,266 Sixth Street,2022,1220600,1006100,0.176,Settle - Reg Assess w/Figures,2023-05-17,2,3.0,1870.0,,no,not on city list,,False
+2023002842,11202-26,266 Sixth Street,2023,1220600,1006100,0.176,Settle - Reg Assess w/Figures,2023-05-17,2,3.0,1870.0,,no,not on city list,,False
+2018009005,11202-43,120 Coles St,2018,1117500,1117500,,Settle - Reg Assess w/Figures,2021-09-29,4A,3.0,,,no,not on city list,,False
+2019000048,11202-43,120 Coles St,2019,1117500,800000,0.284,Settle - Reg Assess w/Figures & Freeze Act,2021-09-29,4A,3.0,,,no,not on city list,,False
+2019000048,11202-43,120 Coles St,2019,1117500,800000,0.284,Settle - Reg Assess w/figures & Freeze Act,2021-09-21,4A,3.0,,,no,not on city list,,False
+2021004331,11202-43,120 Coles St,2021,1117500,600000,0.463,Settle - Reg Assess w/Figures,2021-09-29,4A,3.0,,,no,not on city list,,False
+2021002639,11202-9,275 Seventh St,2021,1456100,0,,Complaint Withdrawn,2025-03-25,2,4.0,1860.0,,no,not on city list,,False
+2022001753,11202-9,275 Seventh St,2022,1456100,0,,Complaint Withdrawn,2025-03-25,2,4.0,1860.0,,no,not on city list,,False
+2023002440,11202-9,275 Seventh St,2023,1456100,0,,Complaint Withdrawn,2025-03-25,2,4.0,1860.0,,no,not on city list,,False
+2024004460,11202-9,275 Seventh St,2024,1456100,0,,Complaint Withdrawn,2025-03-26,2,4.0,1860.0,,no,not on city list,,False
+2020013154,11203-26,234 Sixth Street,2020,513300,390000,0.24,Settle - Reg Assess w/Figures,2022-03-17,2,20.0,,,no,not on city list,,False
+2021011485,11203-26,234 Sixth Street,2021,513300,390000,0.24,Settle - Reg Assess w/Figures,2022-03-17,2,20.0,,,no,not on city list,,False
+2022010334,11205-43,598 Jersey Avenue,2022,3615900,0,,Settle - Comp Dismiss W/O Figures,2024-01-10,4A,0.0,,,no,not on city list,,False
+2022010334,11205-43,598 Jersey Avenue,2022,3615900,0,,Settle - Comp Dismiss W/O Figures,2024-01-10,4A,0.0,,,no,not on city list,,False
+2023010096,11205-43,598 Jersey Avenue,2023,3615900,2800000,0.226,Settle - Reg Assess w/Figures,2024-01-05,4A,0.0,,,no,not on city list,,False
+2018008454,11205-8,251 Fifth Street,2018,1906200,0,,Settle - Comp Dismiss W/O Figures,2023-11-29,2,4.0,1870.0,,no,not on city list,,False
+2019000249,11205-8,251 Fifth Street,2019,1906200,1850000,0.029,Settle - Reg Assess w/Figures,2023-11-29,2,4.0,1870.0,,no,not on city list,,False
+2020000333,11205-8,251 Fifth Street,2020,1906200,1650000,0.134,Settle - Reg Assess w/Figures,2023-11-29,2,4.0,1870.0,,no,not on city list,,False
+2018013378,11206-17,601 Jersey Avenue,2018,1142600,0,,Complaint Withdrawn,2022-12-06,2,2.0,1910.0,,no,not on city list,,False
+2019000281,11206-17,601 Jersey Avenue,2019,1142600,0,,Complaint Withdrawn,2022-12-06,2,2.0,1910.0,,no,not on city list,,False
+2020000684,11206-17,601 Jersey Avenue,2020,1142600,0,,Complaint Withdrawn,2022-12-06,2,2.0,1910.0,,no,not on city list,,False
+2021003863,11206-17,601 Jersey Avenue,2021,1142600,0,,Complaint Withdrawn,2022-12-06,2,2.0,1910.0,,no,not on city list,,False
+2022000104,11206-17,601 Jersey Avenue,2022,1142600,0,,Complaint Withdrawn,2022-12-06,2,2.0,1910.0,,no,not on city list,,False
+2020007400,11206-4,292 Fourth St,2020,1397400,0,,Dismissed without prejudice,2024-01-24,2,3.0,1915.0,,no,not on city list,,False
+2021001575,11206-4,292 Fourth St,2021,1397400,0,,Dismissed without prejudice,2024-01-24,2,3.0,1915.0,,no,not on city list,,False
+2022001757,11206-4,292 Fourth St,2022,1397400,0,,Dismissed without prejudice,2024-01-24,2,3.0,1915.0,,no,not on city list,,False
+2023002444,11206-4,292 Fourth St,2023,1397400,0,,Dismissed without prejudice,2024-01-24,2,3.0,1915.0,,no,not on city list,,False
+2021001574,11209-20,310 Fifth St,2021,1221600,0,,Complaint Withdrawn,2023-03-31,2,2.0,,,no,not on city list,,False
+2022001756,11209-20,310 Fifth St,2022,1221600,0,,Complaint Withdrawn,2023-03-31,2,2.0,,,no,not on city list,,False
+2023002443,11209-20,310 Fifth St,2023,1221600,0,,Complaint Withdrawn,2023-03-31,2,2.0,,,no,not on city list,,False
+2019008050,11212-15,282 FIFTH ST.,2019,1174900,0,,Complaint Withdrawn,2023-11-28,2,3.0,1905.0,,no,not on city list,,False
+2018008453,11212-24,611 Jersey Avenue,2018,1520200,0,,Settle - Comp Dismiss W/O Figures,2023-12-07,4A,4.0,,,no,not on city list,,False
+2019003839,11212-24,611 Jersey Avenue,2019,1520200,1400000,0.079,Settle - Reg Assess w/Figures,2023-12-07,4A,4.0,,,no,not on city list,,False
+2020000336,11212-24,611 Jersey Avenue,2020,1520200,1300000,0.145,Settle - Reg Assess w/Figures,2023-12-07,4A,4.0,,,no,not on city list,,False
+2018013454,11304-5,202 Fifth Street,2018,1469600,0,,Complaint Withdrawn,2023-03-16,2,3.0,1940.0,,no,not on city list,,False
+2019004699,11304-5,202 Fifth Street,2019,1469600,0,,Complaint Withdrawn,2023-03-16,2,3.0,1940.0,,no,not on city list,,False
+2021006306,11305-31,212 SIXTH ST,2021,1121300,0,,Dismissed without prejudice,2026-02-10,2,2.0,,Grove Street N.D.P.,no,not on city list,,False
+2023006312,11305-31,212 SIXTH ST.,2023,1121300,0,,Dismissed without prejudice,2026-02-10,2,2.0,,Grove Street N.D.P.,no,not on city list,,False
+2018008094,11305-33,214 SIXTH STREET,2018,1286700,1286700,,Settle - Reg Assess w/Figures,2024-08-15,2,3.0,1870.0,Grove Street N.D.P.,no,not on city list,,False
+2019005496,11305-33,214 SIXTH STREET,2019,1286700,1286700,,Settle - Reg Assess w/Figures,2024-08-15,2,3.0,1870.0,Grove Street N.D.P.,no,not on city list,,False
+2020004303,11305-33,214 SIXTH STREET,2020,1286700,1286700,,Settle - Reg Assess w/Figures,2024-08-15,2,3.0,1870.0,Grove Street N.D.P.,no,not on city list,,False
+2021005389,11305-33,214 SIXTH STREET,2021,1286700,1286700,,Settle - Reg Assess w/Figures,2024-08-16,2,3.0,1870.0,Grove Street N.D.P.,no,not on city list,,False
+2022004791,11305-33,214 SIXTH STREET,2022,1286700,1100000,0.145,Settle - Reg Assess w/Figures,2024-08-16,2,3.0,1870.0,Grove Street N.D.P.,no,not on city list,,False
+2023004389,11305-33,214 SIXTH STREET,2023,1100000,1100000,,Settle - Reg Assess w/Figures,2024-08-16,2,3.0,1870.0,Grove Street N.D.P.,no,not on city list,,False
+2017011633,11305-34,216 Sixth Street,2017,215000,0,,Complaint Withdrawn,2022-11-28,2,3.0,1880.0,Grove Street N.D.P.,no,not on city list,,False
+2018008096,11305-34,216 SIXTH STREET,2018,1332200,0,,Complaint Withdrawn,2022-11-28,2,3.0,1880.0,Grove Street N.D.P.,no,not on city list,,False
+2019005498,11305-34,216 SIXTH STREET,2019,1332200,0,,Complaint Withdrawn,2022-11-28,2,3.0,1880.0,Grove Street N.D.P.,no,not on city list,,False
+2020004304,11305-34,216 SIXTH STREET,2020,1332200,0,,Complaint Withdrawn,2022-11-28,2,3.0,1880.0,Grove Street N.D.P.,no,not on city list,,False
+2021005385,11305-34,216 SIXTH STREET,2021,1332200,0,,Complaint Withdrawn,2022-11-28,2,3.0,1880.0,Grove Street N.D.P.,no,not on city list,,False
+2022004777,11305-34,216 SIXTH STREET,2022,1332200,0,,Complaint Withdrawn,2022-11-28,2,3.0,1880.0,Grove Street N.D.P.,no,not on city list,,False
+2020008568,11305-36,218 Sixth Street,2020,1304200,0,,Dismissed without prejudice,2024-12-09,2,3.0,1880.0,Grove Street N.D.P.,no,not on city list,,False
+2021001576,11305-36,218 Sixth Street,2021,1304200,0,,Dismissed without prejudice,2024-12-09,2,3.0,1880.0,Grove Street N.D.P.,no,not on city list,,False
+2022001758,11305-36,218 Sixth Street,2022,1304200,0,,Dismissed without prejudice,2024-12-09,2,3.0,1880.0,Grove Street N.D.P.,no,not on city list,,False
+2023002445,11305-36,218 Sixth Street,2023,1304200,0,,Dismissed without prejudice,2024-12-09,2,3.0,1880.0,Grove Street N.D.P.,no,not on city list,,False
+2018009238,11401-11,255 First Street,2018,1456500,0,,Dismissed without prejudice,2026-01-20,2,2.0,1993.0,,no,not on city list,,False
+2018013648,11401-11,255 First Street,2018,1456500,0,,Dismissed without prejudice,2026-01-30,2,2.0,1993.0,,no,not on city list,,False
+2019000317,11401-11,255 First Street,2019,1456500,0,,Dismissed without prejudice,2026-01-20,2,2.0,1993.0,,no,not on city list,,False
+2020000441,11401-11,255 First Street,2020,1456500,0,,Dismissed without prejudice,2026-01-20,2,2.0,1993.0,,no,not on city list,,False
+2021004977,11401-11,255 First Street,2021,1456500,0,,Dismissed without prejudice,2026-01-20,2,2.0,1993.0,,no,not on city list,,False
+2022000107,11401-11,255 First Street,2022,1456500,0,,Dismissed without prejudice,2026-01-20,2,2.0,1993.0,,no,not on city list,,False
+2023004730,11401-11,255 First Street,2023,1456500,0,,Dismissed without prejudice,2026-01-20,2,2.0,1993.0,,no,not on city list,,False
+2024001234,11401-11,255 First Street,2024,1456500,0,,Dismissed without prejudice,2026-01-20,2,2.0,1993.0,,no,not on city list,,False
+2025001747,11401-11,255 First Street,2025,1456500,0,,Dismissed without prejudice,2026-01-20,2,2.0,1993.0,,no,not on city list,,False
+2021006404,11402-10,239 Second St,2021,1268500,0,,Dismissed without prejudice,2025-07-14,2,3.0,1910.0,,no,not on city list,,False
+2022001765,11402-10,239 Second St,2022,1268500,0,,Dismissed without prejudice,2025-07-14,2,3.0,1910.0,,no,not on city list,,False
+2023002451,11402-10,239 Second St,2023,1268500,0,,Dismissed without prejudice,2025-07-14,2,3.0,1910.0,,no,not on city list,,False
+2024004466,11402-10,239 Second St,2024,1268500,0,,Dismissed without prejudice,2025-07-14,2,3.0,1910.0,,no,not on city list,,False
+2019000977,11402-17,373 MANILA AVE,2019,1245700,0,,Motion - Dismiss Non-Appear Lack of Prosec,2023-11-28,2,3.0,1976.0,Henderson Street South,no,not on city list,,False
+2020000711,11402-17,373 MANILA AVE,2020,1245700,0,,Motion - Dismiss Non-Appear Lack of Prosec,2023-11-28,2,3.0,1976.0,Henderson Street South,no,not on city list,,False
+2021002282,11402-17,373 MANILA AVE,2021,1245700,0,,Motion - Dismiss Non-Appear Lack of Prosec,2023-11-28,2,3.0,1976.0,Henderson Street South,no,not on city list,,False
+2022000746,11402-17,373 MANILA AVE	,2022,1245700,0,,Motion - Dismiss Non-Appear Lack of Prosec,2023-11-28,2,3.0,1976.0,Henderson Street South,no,not on city list,,False
+2023000406,11402-17,373 MANILA AVE	,2023,1245700,0,,Motion - Dismiss Non-Appear Lack of Prosec,2023-11-28,2,3.0,1976.0,Henderson Street South,no,not on city list,,False
+2019006678,11402-20,216 First St,2019,1387200,0,,Settle - Comp Dismiss W/O Figures,2023-06-07,2,3.0,1890.0,,no,not on city list,,False
+2020003645,11402-20,216 First St,2020,1387200,1191000,0.141,Settle - Reg Assess w/Figures,2023-06-07,2,3.0,1890.0,,no,not on city list,,False
+2021001565,11402-20,216 First St,2021,1387200,1191000,0.141,Settle - Reg Assess w/Figures,2023-06-08,2,3.0,1890.0,,no,not on city list,,False
+2022001748,11402-20,216 First St,2022,1387200,1191000,0.141,Settle - Reg Assess w/Figures,2023-06-12,2,3.0,1890.0,,no,not on city list,,False
+2023002437,11402-20,216 First St,2023,1387200,0,,Complaint Withdrawn,2024-12-09,2,3.0,1890.0,,no,not on city list,,False
+2021005921,11402-27,232 First St,2021,1349900,0,,Dismissed without prejudice,2025-07-14,2,4.0,1897.0,,no,not on city list,,False
+2022001762,11402-27,232 First St,2022,1349900,0,,Dismissed without prejudice,2025-07-14,2,4.0,1897.0,,no,not on city list,,False
+2023002449,11402-27,232 First St,2023,1349900,0,,Dismissed without prejudice,2025-07-14,2,4.0,1897.0,,no,not on city list,,False
+2023006612,11402-27,232 FIRST ST.,2023,1349900,0,,Complaint dismissed failure to pay filing fee,2023-04-21,2,4.0,1897.0,,no,not on city list,,False
+2024004465,11402-27,232 First St,2024,1349900,0,,Dismissed without prejudice,2025-07-14,2,4.0,1897.0,,no,not on city list,,False
+2020001409,11403-12,215 First St,2020,2141200,0,,Complaint Withdrawn,2022-05-24,2,4.0,1895.0,,no,not on city list,,False
+2021001564,11403-12,215 First St,2021,2141200,0,,Complaint Withdrawn,2022-05-24,2,4.0,1895.0,,no,not on city list,,False
+2021001572,11403-9,221 First St,2021,1981500,1647600,0.169,Settle - Reg Assess w/Figures,2023-06-08,2,4.0,1897.0,,no,not on city list,,False
+2022001754,11403-9,221 First St,2022,1981500,1647600,0.169,Settle - Reg Assess w/Figures,2023-06-08,2,4.0,1897.0,,no,not on city list,,False
+2023002441,11403-9,221 First St,2023,1981500,0,,Complaint Withdrawn,2023-10-12,2,4.0,1897.0,,no,not on city list,,False
+2022004099,11405-14,135 NEWARK AVE.,2022,2363100,0,,Complaint Withdrawn,2023-09-22,4A,0.0,1875.0,Newark Ave RDP,no,not on city list,,False
+2023000407,11405-14,135 NEWARK AVE.	,2023,2363100,0,,Complaint Withdrawn,2023-09-22,4A,0.0,1875.0,Newark Ave RDP,no,not on city list,,False
+2018008486,11503-1,133 SECOND ST.,2018,40444400,40444400,,Settle - Reg Assess w/Figures,2022-12-15,4B,0.0,,Powerhouse,no,not on city list,,False
+2019002999,11503-1,133 SECOND ST.,2019,40444400,40444400,,Settle - Reg Assess w/Figures,2022-12-15,4B,0.0,,Powerhouse,no,not on city list,,False
+2020004388,11503-1,133 Second St.,2020,40444400,34000000,0.159,Settle - Reg Assess w/Figures,2022-12-15,4B,0.0,,Powerhouse,no,not on city list,,False
+2021006972,11503-1,133 Second Street,2021,40444400,34000000,0.159,Settle - Reg Assess w/Figures & Freeze Act,2022-12-19,4B,0.0,,Powerhouse,no,not on city list,,False
+2022006246,11505-1,10 PROVOST ST.,2022,1209000,0,,Dismissed without prejudice,2026-04-06,2,242.0,2018.0,Powerhouse,no,not on city list,,False
+2022006247,11505-1,10 PROVOST ST.,2022,1185000,0,,Dismissed without prejudice,2026-04-06,2,242.0,2018.0,Powerhouse,no,not on city list,,False
+2022006275,11505-1,10 PROVOST ST.,2022,1028000,0,,Dismissed without prejudice,2026-04-14,2,242.0,2018.0,Powerhouse,no,not on city list,,False
+2022006279,11505-1,10 PROVOST ST.,2022,1323000,0,,Dismissed without prejudice,2026-04-14,2,242.0,2018.0,Powerhouse,no,not on city list,,False
+2022006249,11505-1,10 PROVOST ST.,2022,1130000,0,,Complaint Withdrawn,2025-09-04,2,242.0,2018.0,Powerhouse,no,not on city list,,False
+2023006301,11505-1,10 PROVOST ST.,2023,1028000,0,,Dismissed without prejudice,2026-04-14,2,242.0,2018.0,Powerhouse,no,not on city list,,False
+2023006311,11505-1,10 PROVOST ST.,2023,1250000,0,,Complaint Withdrawn,2025-07-15,2,242.0,2018.0,Powerhouse,no,not on city list,,False
+2025010409,11508-17,354 GROVE STREET,2026,516600,0,,Transfer Matter to CBT,2025-11-20,2,6.0,,,no,not on city list,,False
+2023010056,11603-30,185 HudsonSt.,2023,264510000,211510400,0.2,Settle - Reg Assess w/Figures,2025-08-11,4A,0.0,,Exchange Place North,no,not on city list,,False
+2018014050,11603-33,45 Second Street,2017,12000000,4729300,0.606,Settle - Reg Assess w/Figures,2022-11-17,4A,0.0,2001.0,Harsimus Cove Station,no,not on city list,,False
+2019002107,11603-33,45 SECOND ST.,2019,68297000,65000000,0.048,Settle - Reg Assess w/Figures,2022-11-17,4A,0.0,2001.0,Harsimus Cove Station,no,not on city list,,False
+2020002390,11603-33,45 SECOND ST.,2020,68297000,57141500,0.163,Settle - Reg Assess w/Figures,2022-11-17,4A,0.0,2001.0,Harsimus Cove Station,no,not on city list,,False
+2021003177,11603-33,45 SECOND ST.,2021,68297000,54104400,0.208,Settle - Reg Assess w/Figures,2022-11-17,4A,0.0,2001.0,Harsimus Cove Station,no,not on city list,,False
+2020009658,11603-39,389 WASHINGTON ST,2020,1025700,0,,Complaint Withdrawn,2025-01-17,2,5.0,,Harsimus Cove Station,no,not on city list,,False
+2022006277,11603-39,389 WASHINGTON ST.,2022,1090000,0,,Dismissed without prejudice,2026-04-20,2,5.0,,Harsimus Cove Station,no,not on city list,,False
+2018008999,11706-8,400 DUNCAN AVE.,2018,4413200,0,,Complaint Withdrawn,2022-02-28,4B,0.0,,Hackensack River Edge RDP,no,not on city list,,False
+2019001599,11706-8,400 DUNCAN AVE.,2019,4413200,0,,Complaint Withdrawn,2022-02-28,4B,0.0,,Hackensack River Edge RDP,no,not on city list,,False
+2020001641,11706-8,400 DUNCAN AVE.,2020,4413200,0,,Complaint Withdrawn,2021-01-12,4B,0.0,,Hackensack River Edge RDP,no,not on city list,,False
+2023009523,12002-53,38 CORBIN AVE,2023,379200,0,,Dismissed without prejudice,2024-01-18,2,3.0,1910.0,,no,not on city list,,False
+2021011398,12003-4,215 SIP AVE,2021,737000,0,,Complaint Withdrawn,2025-03-26,2,1.0,2005.0,,no,not on city list,,False
+2022009751,12003-4,215 SIP AVE,2022,737000,0,,Complaint Withdrawn,2025-03-26,2,1.0,2005.0,,no,not on city list,,False
+2023008997,12003-4,215 SIP AVE,2023,737000,0,,Complaint Withdrawn,2025-03-26,2,1.0,2005.0,,no,not on city list,,False
+2018013865,12005-1,2787 KENNEDY BLVD.,2018,598500,0,,Settle - Comp Dismiss W/O Figures,2023-03-20,2,77.0,,Journal Square 2060,no,not on city list,,False
+2018013867,12005-1,2787 KENNEDY BLVD.,2018,498700,0,,Settle - Comp Dismiss W/O Figures,2023-03-20,2,77.0,,Journal Square 2060,no,not on city list,,False
+2019010787,12005-1,2787 KENNEDY BLVD.,2019,598500,0,,Settle - Comp Dismiss W/O Figures,2023-03-20,2,77.0,,Journal Square 2060,no,not on city list,,False
+2019010789,12005-1,2787 KENNEDY BLVD.,2019,498700,0,,Settle - Comp Dismiss W/O Figures,2023-03-20,2,77.0,,Journal Square 2060,no,not on city list,,False
+2020010429,12005-1,2787 KENNEDY BLVD.,2020,598500,0,,Settle - Comp Dismiss W/O Figures,2023-03-20,2,77.0,,Journal Square 2060,no,not on city list,,False
+2020010433,12005-1,2787 KENNEDY BLVD.,2020,498700,0,,Settle - Comp Dismiss W/O Figures,2023-03-20,2,77.0,,Journal Square 2060,no,not on city list,,False
+2021010994,12005-1,2787 KENNEDY BLVD.,2021,598500,306500,0.488,Settle - Reg Assess w/Figures,2023-03-20,2,77.0,,Journal Square 2060,no,not on city list,,False
+2021010995,12005-1,2787 KENNEDY BLVD.,2021,498700,255400,0.488,Settle - Reg Assess w/Figures,2023-03-20,2,77.0,,Journal Square 2060,no,not on city list,,False
+2021010996,12005-1,2787 KENNEDY BLVD.,2021,358000,338300,0.055,Settle - Reg Assess w/Figures,2023-05-23,2,77.0,,Journal Square 2060,no,not on city list,,False
+2022009115,12005-1,2787 KENNEDY BLVD.,2022,598500,311800,0.479,Settle - Reg Assess w/Figures,2023-03-31,2,77.0,,Journal Square 2060,no,not on city list,,False
+2022009118,12005-1,2787 KENNEDY BLVD.,2022,498700,259800,0.479,Settle - Reg Assess w/Figures,2023-03-21,2,77.0,,Journal Square 2060,no,not on city list,,False
+2022009117,12005-1,2787 KENNEDY BLVD.,2022,358000,338300,0.055,Settle - Reg Assess w/Figures,2023-05-23,2,77.0,,Journal Square 2060,no,not on city list,,False
+2018013974,1201-31,233 TERRACE AVE.,2018,742200,714000,0.038,Settle - Reg Assess w/Figures,2022-06-20,2,2.0,1998.0,,no,not on city list,,False
+2018008903,1201-8,728 Tonnele Ave,2018,1838300,1625000,0.116,Settle - Reg Assess w/Figures,2023-01-13,4A,0.0,,,no,not on city list,,False
+2019000611,1201-8,728 Tonnele Ave,2019,1838300,1450000,0.211,Settle - Reg Assess w/Figures & Freeze Act,2023-01-13,4A,0.0,,,no,not on city list,,False
+2018008840,12301-1,364-366 Summit Avenue,2018,5379600,3761000,0.301,Settle - Reg Assess w/Figures,2022-12-13,4A,29.0,1910.0,Journal Square 2060,no,not on city list,,False
+2019000961,12301-1,364-366 Summit Avenue,2019,5379600,3761000,0.301,Settle - Reg Assess w/Figures,2022-12-13,4A,29.0,1910.0,Journal Square 2060,no,not on city list,,False
+2020000258,12301-1,364-366 Summit Avenue,2020,5379600,3429000,0.363,Settle - Reg Assess w/Figures,2022-12-13,4A,29.0,1910.0,Journal Square 2060,no,not on city list,,False
+2021000655,12301-1,364-366 Summit Avenue,2021,5379600,3264000,0.393,Settle - Reg Assess w/Figures,2022-12-19,4A,29.0,1910.0,Journal Square 2060,no,not on city list,,False
+2022004788,12301-1,364-366 Summit Avenue,2022,5379600,3264000,0.393,Settle - Reg Assess w/Figures,2022-12-19,4A,29.0,1910.0,Journal Square 2060,no,not on city list,,False
+2022002833,12605-1,414 Grand Street,2022,32506200,27000000,0.169,Settle - Reg Assess w/Figures,2022-12-08,4A,0.0,,Montgomery Gateway,no,not on city list,,False
+2021011361,12608-5,341 MONMOUTH ST,2021,561400,0,,Settle - Comp Dismiss W/O Figures,2026-06-30,2,108.0,,Dixon Crucible,no,not on city list,,False
+2021011361,12608-5,341 MONMOUTH ST,2021,561400,0,,Settle - Comp Dismiss W/O Figures,2026-06-30,2,108.0,,Dixon Crucible,no,not on city list,,False
+2022009784,12608-5,341 MONMOUTH ST.,2022,561400,0,,Settle - Comp Dismiss W/O Figures,2026-06-30,2,108.0,,Dixon Crucible,no,not on city list,,False
+2022009784,12608-5,341 MONMOUTH ST.,2022,561400,0,,Settle - Comp Dismiss W/O Figures,2026-06-30,2,108.0,,Dixon Crucible,no,not on city list,,False
+2023008364,12608-5,341 MONMOUTH ST,2023,561400,426200,0.241,Settle - Reg Assess w/Figures & Freeze Act,2026-06-30,2,108.0,,Dixon Crucible,no,not on city list,,False
+2023008364,12608-5,341 MONMOUTH ST,2023,561400,426200,0.241,Settle - Reg Assess w/Figures & Freeze Act,2026-06-30,2,108.0,,Dixon Crucible,no,not on city list,,False
+2023008364,12608-5,341 MONMOUTH ST,2023,561400,426200,0.241,Settle - Reg Assess w/Figures & Freeze Act,,2,108.0,,Dixon Crucible,no,not on city list,,False
+2022010147,12608-6,187 WAYNE ST.,2022,426000,0,,Complaint Withdrawn,2025-09-04,2,69.0,,Dixon Crucible,no,not on city list,,False
+2019006685,12701-26,230 Columbus Dr,2019,1010800,0,,Settle - Comp Dismiss W/O Figures,2023-06-07,2,2.0,1984.0,Village,no,not on city list,,False
+2020003651,12701-26,230 Columbus Dr,2020,1010800,861100,0.148,Settle - Reg Assess w/Figures,2023-06-07,2,2.0,1984.0,Village,no,not on city list,,False
+2021001573,12701-26,230 Columbus Dr,2021,1010800,861100,0.148,Settle - Reg Assess w/Figures,2023-06-08,2,2.0,1984.0,Village,no,not on city list,,False
+2022001755,12701-26,230 Columbus Dr,2022,1010800,861100,0.148,Settle - Reg Assess w/Figures,2023-06-08,2,2.0,1984.0,Village,no,not on city list,,False
+2023002442,12701-26,230 Columbus Dr,2023,1010800,0,,Complaint Withdrawn,2023-10-12,2,2.0,1984.0,Village,no,not on city list,,False
+2020001410,12705-22,94 Wayne St,2020,2323400,0,,Complaint Withdrawn,2023-09-22,2,3.0,1885.0,,no,not on city list,,False
+2021001568,12705-22,94 Wayne St,2021,2323400,0,,Complaint Withdrawn,2023-09-22,2,3.0,1885.0,,no,not on city list,,False
+2024009479,12706-37,354 VARICK ST.,2024,1454300,0,,Complaint Withdrawn,2026-10-05,2,4.0,1878.0,,no,not on city list,,False
+2025000621,12706-37,354 VARICK ST.,2025,1454300,0,,Complaint Withdrawn,2026-10-05,2,4.0,1878.0,,no,not on city list,,False
+2018008881,12801-9,150 Mercer Street,2018,1468500,0,,Complaint Withdrawn,2024-10-11,2,3.0,1890.0,,no,not on city list,,False
+2019000226,12801-9,150 Mercer Street,2019,1468500,0,,Complaint Withdrawn,2024-10-11,2,3.0,1890.0,,no,not on city list,,False
+2020000943,12801-9,150 Mercer Street,2020,1468500,0,,Complaint Withdrawn,2024-10-11,2,3.0,1890.0,,no,not on city list,,False
+2022005888,12802-14.02,115 Wayne St.,2022,1748700,1500000,0.142,Settle - Reg Assess w/Figures,2022-08-30,2,2.0,1880.0,,no,not on city list,,False
+2018013793,12802-16,11 Wayne St.,2018,1443800,1243800,0.139,Settle - Reg Assess w/Figures,2022-08-25,2,2.0,1900.0,Wayne Street,no,not on city list,,False
+2018008496,12802-18,109 WAYNE ST.,2018,1677000,0,,Settle - Comp Dismiss W/O Figures,2023-04-06,2,4.0,1890.0,,no,not on city list,,False
+2019001892,12802-18,109 WAYNE ST.,2019,1677000,0,,Settle - Comp Dismiss W/O Figures,2023-04-06,2,4.0,1890.0,,no,not on city list,,False
+2020001192,12802-18,109 WAYNE ST,2020,1677000,1474300,0.121,Settle - Reg Assess w/Figures,2023-04-06,2,4.0,1890.0,,no,not on city list,,False
+2021003420,12802-18,109 WAYNE ST,2021,1677000,1440200,0.141,Settle - Reg Assess w/Figures,2023-04-06,2,4.0,1890.0,,no,not on city list,,False
+2021003420,12802-18,109 WAYNE ST,2021,1677000,1440200,0.141,Settle - Reg Assess w/Figures,2023-04-06,2,4.0,1890.0,,no,not on city list,,False
+2022000794,12802-18,109 WAYNE ST,2022,1677000,1465200,0.126,Settle - Reg Assess w/Figures,2023-04-06,2,4.0,1890.0,,no,not on city list,,False
+2023002092,12802-18,109 WAYNE ST.,2023,1677000,1390400,0.171,Settle - Reg Assess w/Figures,2023-04-06,2,4.0,1890.0,,no,not on city list,,False
+2021005812,12802-27,116 Mercer Street,2020,1362900,0,,Dismissed with prejudice,2022-04-07,2,2.0,1890.0,,no,not on city list,,False
+2022000022,12806-24,336 York St,2021,536200,0,,Settle - Omitted Added Assess,2023-08-15,2,2.0,1877.0,,no,not on city list,,False
+2022001337,12806-24,336 York St,2022,1932300,0,,Complaint Withdrawn,2022-12-06,2,2.0,1877.0,,no,not on city list,,False
+2018013821,12807-11,287 Varick Street,2018,1570000,0,,Settle - Comp Dismiss W/O Figures,2021-12-22,2,4.0,1886.0,,no,not on city list,,False
+2019002842,12807-11,287 Varick Street,2019,1570000,1470000,0.064,Settle - Reg Assess w/Figures,2021-12-22,2,4.0,1886.0,,no,not on city list,,False
+2020001329,12807-11,287 Varick Street,2020,1570000,1470000,0.064,Settle - Reg Assess w/Figures,2021-12-22,2,4.0,1886.0,,no,not on city list,,False
+2018008791,12808-6,321 Varick Street,2018,1376400,0,,Complaint Withdrawn,2022-04-22,2,2.0,1915.0,,no,not on city list,,False
+2019005744,12808-6,321 Varick Street,2019,1376400,0,,Complaint Withdrawn,2022-04-22,2,2.0,1915.0,,no,not on city list,,False
+2019003066,12808-8,317 Varick St,2019,1542600,0,,Complaint Withdrawn,2021-04-21,2,2.0,1890.0,,no,not on city list,,False
+2020002413,12808-8,317 Varick St,2020,1542600,0,,Complaint Withdrawn,2021-04-21,2,2.0,1890.0,,no,not on city list,,False
+2021004334,12808-8,317 Varick St,2021,1542600,0,,Complaint Withdrawn,2021-04-21,2,2.0,1890.0,,no,not on city list,,False
+2020009065,12809-21,477 Jersey Avenue,2020,1999400,0,,Dismissed without prejudice,2024-12-09,2,4.0,1880.0,,no,not on city list,,False
+2021001563,12809-21,477 Jersey Avenue,2021,1999400,0,,Dismissed without prejudice,2024-12-09,2,4.0,1880.0,,no,not on city list,,False
+2022001745,12809-21,477 Jersey Avenue,2022,1999400,0,,Dismissed without prejudice,2024-12-09,2,4.0,1880.0,,no,not on city list,,False
+2023002435,12809-21,477 Jersey Avenue,2023,1999400,0,,Dismissed without prejudice,2024-12-09,2,4.0,1880.0,,no,not on city list,,False
+2024004458,12809-21,477 Jersey Avenue,2024,1999400,0,,Complaint Withdrawn,2025-05-21,2,4.0,1880.0,,no,not on city list,,False
+2020013392,12809-28,316 Montgomery St.,2020,2500000,0,,Complaint Withdrawn,2021-10-07,2,2.0,1890.0,,no,not on city list,,False
+2021003215,12809-28,316 Montgomery st.,2021,2500000,0,,Complaint Withdrawn,2021-10-07,2,2.0,1890.0,,no,not on city list,,False
+2020000900,12809-29,318 MONTGOMERY ST,2020,1497400,0,,Complaint Withdrawn,2024-04-16,2,2.0,1900.0,,no,not on city list,,False
+2021002258,12809-29,318 MONTGOMERY ST,2021,1497400,0,,Complaint Withdrawn,2024-04-16,2,2.0,1900.0,,no,not on city list,,False
+2022000775,12809-29,318 MONTGOMERY ST.	,2022,1497400,0,,Complaint Withdrawn,2024-04-16,2,2.0,1900.0,,no,not on city list,,False
+2023000411,12809-29,318 MONTGOMERY ST.	,2023,1497400,0,,Complaint Withdrawn,2024-04-15,2,2.0,1900.0,,no,not on city list,,False
+2016006676,12901-5,115 Columbus Dr,2016,1775000,0,,Settle - Comp Dismiss W/O Figures,2022-05-25,4A,0.0,,,no,not on city list,,False
+2017005840,12901-5,115 Columbus Dr,2017,1775000,0,,Settle - Comp Dismiss W/O Figures,2022-05-25,4A,0.0,,,no,not on city list,,False
+2018008002,12901-5,115 Columbus Dr,2018,8488700,8000000,0.058,Settle - Reg Assess w/Figures,2022-05-25,4A,0.0,,,no,not on city list,,False
+2019007137,12901-5,115 Columbus Dr,2019,8488700,8000000,0.058,Settle - Reg Assess w/Figures,2022-05-25,4A,0.0,,,no,not on city list,,False
+2020000249,12901-5,115 Columbus Dr,2019,465200,0,,Settle - Comp Dismiss W/O Figures,2022-05-25,4A,0.0,,,no,not on city list,,False
+2020000250,12901-5,115 Columbus Dr,2019,465200,0,,Settle - Comp Dismiss W/O Figures,2022-05-25,4A,0.0,,,no,not on city list,,False
+2022006197,12901-5,115 Columbus Dr.,2022,465200,0,,Complaint Withdrawn,2022-08-03,4A,0.0,,,no,not on city list,,False
+2022006197,12901-5,115 Columbus Dr.,2022,8488700,0,,Complaint Withdrawn,2022-08-03,4A,0.0,,,no,not on city list,,False
+2020006416,12906-24,293.5 GROVE STREET,2020,1036000,0,,Complaint Withdrawn,2024-09-19,4A,2.0,,Grove and Mercer,no,not on city list,,False
+2023005273,12906-31,48 Mercer Street,2023,1644300,0,,Settle - Comp Dismiss W/O Figures,2026-03-27,2,3.0,1900.0,,no,not on city list,,False
+2024005947,12906-31,48 Mercer Street,2024,1644300,0,,Settle - Comp Dismiss W/O Figures,2026-03-27,2,3.0,1900.0,,no,not on city list,,False
+2025006974,12906-31,48 Mercer Street,2025,1644300,1250000,0.24,Settle - Reg Assess w/Figures,2026-03-27,2,3.0,1900.0,,no,not on city list,,False
+2026003602,12906-31,48 Mercer Street,2026,1644300,1250000,0.24,Settle - Reg Assess w/Figures,2026-03-27,2,3.0,1900.0,,no,not on city list,,False
+2018013915,12906-39,64 Mercer Street,2018,551600,480000,0.13,Settle - Reg Assess w/Figures,2021-01-05,2,10.0,,,no,not on city list,,False
+2018013916,12906-39,64 Mercer Street,2018,547600,480000,0.123,Settle - Reg Assess w/Figures,2021-01-12,2,10.0,,,no,not on city list,,False
+2018013929,12906-39,64 Mercer Street,2018,547600,480000,0.123,Settle - Reg Assess w/Figures,2021-01-29,2,10.0,,,no,not on city list,,False
+2019009445,12906-39,64 Mercer Street,2019,551600,480000,0.13,Settle - Reg Assess w/Figures,2021-01-05,2,10.0,,,no,not on city list,,False
+2019009446,12906-39,64 Mercer Street,2019,547600,480000,0.123,Settle - Reg Assess w/Figures,2021-01-12,2,10.0,,,no,not on city list,,False
+2019009455,12906-39,64 Mercer Street,2019,547600,480000,0.123,Settle - Reg Assess w/Figures,2021-01-29,2,10.0,,,no,not on city list,,False
+2021010705,12906-39,64 Mercer Street,2021,541600,493000,0.09,Settle - Reg Assess w/Figures,2025-02-25,2,10.0,,,no,not on city list,,False
+2021010706,12906-39,64 Mercer Street,2021,548600,503300,0.083,Settle - Reg Assess w/Figures,2025-02-25,2,10.0,,,no,not on city list,,False
+2021010707,12906-39,64 Mercer Street,2021,551600,501400,0.091,Settle - Reg Assess w/Figures,2025-02-25,2,10.0,,,no,not on city list,,False
+2022009375,12906-39,64 Mercer Street,2022,541600,493000,0.09,Settle - Reg Assess w/Figures,2025-02-25,2,10.0,,,no,not on city list,,False
+2022009376,12906-39,64 Mercer Street,2022,548600,503300,0.083,Settle - Reg Assess w/Figures,2025-02-25,2,10.0,,,no,not on city list,,False
+2022009377,12906-39,64 Mercer Street,2022,551600,501400,0.091,Settle - Reg Assess w/Figures,2025-02-28,2,10.0,,,no,not on city list,,False
+2022004232,12906-8,59 WAYNE ST,2022,1600000,0,,Settle - Comp Dismiss W/O Figures,2026-09-14,2,4.0,1887.0,,no,not on city list,,False
+2023000564,12906-8,59 WAYNE ST,2023,1600000,1520000,0.05,Settle - Reg Assess w/Figures,2026-09-15,2,4.0,1887.0,,no,not on city list,,False
+2024009585,12906-8,59 WAYNE ST,2024,1600000,0,,Settle - Comp Dismiss W/O Figures,2026-09-15,2,4.0,1887.0,,no,not on city list,,False
+2025002318,12906-8,59 WAYNE ST,2025,1600000,1500000,0.062,Settle - Reg Assess w/Figures & Freeze Act,2026-09-15,2,4.0,1887.0,,no,not on city list,,False
+2018013368,13002-14,143 Morgan Street,2018,745600,589600,0.209,Settle - Reg Assess w/Figures,2024-05-23,2,40.0,,,no,not on city list,,False
+2020013202,13002-14,143 Morgan St.,2020,566300,513700,0.093,Settle - Reg Assess w/Figures,2022-01-20,2,40.0,,,no,not on city list,,False
+2020013204,13002-14,143 Morgan St.,2020,693300,623300,0.101,Settle - Reg Assess w/Figures,2022-01-20,2,40.0,,,no,not on city list,,False
+2020010955,13002-14,143 MORGAN STREET,2020,566300,0,,Complaint Withdrawn,2021-06-14,2,40.0,,,no,not on city list,,False
+2020003389,13102-1.05,100 Montgomery St,2020,27151800,0,,Complaint Withdrawn,2022-04-08,4C,308.0,1973.0,Block 13102,no,not on city list,,False
+2022000772,13102-1.05,100 Montgomery St,2022,27151800,0,,Complaint Withdrawn,2022-04-08,4C,308.0,1973.0,Block 13102,no,not on city list,,False
+2024009503,13103-2,135 MONTGOMERY STREET,2024,47106100,0,,Complaint Withdrawn,2025-08-20,4C,200.0,1967.0,Gregory Park,no,not on city list,,False
+2019012845,13402-8,12 SMITH ST.,2019,398600,0,,Complaint Withdrawn,2023-11-28,2,1.0,1890.0,Journal Square 2060,no,not on city list,,False
+2020013549,13402-8,12 SMITH ST,2020,398600,0,,Complaint Withdrawn,2023-11-28,2,1.0,1890.0,Journal Square 2060,no,not on city list,,False
+2021011612,13402-8,12 SMITH ST,2021,398600,0,,Complaint Withdrawn,2023-11-28,2,1.0,1890.0,Journal Square 2060,no,not on city list,,False
+2018013969,13502-10,475 MERCER ST.,2018,510000,502000,0.016,Settle - Reg Assess w/Figures,2023-11-28,2,3.0,1900.0,,no,not on city list,,False
+2018008918,13502-22,642 Montgomery St,2018,1014200,0,,Settle - Comp Dismiss W/O Figures,2022-03-17,4A,2.0,1900.0,,no,not on city list,,False
+2019000145,13502-22,642 Montgomery St.,2019,1014200,0,,Settle - Comp Dismiss W/O Figures,2022-03-17,4A,2.0,1900.0,,no,not on city list,,False
+2021004337,13502-22,642 Montgomery St.,2021,1014200,925000,0.088,Settle - Reg Assess w/Figures,2022-03-17,4A,2.0,1900.0,,no,not on city list,,False
+2018008228,13605-2,55 Amity Street,2018,6506900,5100000,0.216,Settle - Reg Assess w/Figures,2020-01-20,4A,0.0,,Montgomery Street,no,not on city list,,False
+2019002711,13605-2,55 Amity Street,2019,6506900,5100000,0.216,Settle - Reg Assess w/Figures,2021-01-20,4A,0.0,,Montgomery Street,no,not on city list,,False
+2020000470,13605-2,55 Amity Street,2020,6506900,5100000,0.216,Settle - Reg Assess w/Figures,2021-01-20,4A,0.0,,Montgomery Street,no,not on city list,,False
+2021002638,13902-12,321 York Street,2021,1506000,0,,Complaint Withdrawn,2023-04-10,2,1.0,1890.0,,no,not on city list,,False
+2022001774,13902-12,321 York Street,2022,1506000,0,,Complaint Withdrawn,2023-04-10,2,1.0,1890.0,,no,not on city list,,False
+2018008825,13902-19,453 Jersey Avenue,2018,1502000,0,,Complaint Withdrawn,2022-04-22,2,2.0,1890.0,,no,not on city list,,False
+2019006689,13902-27,92 Bright St,2019,2313900,0,,Complaint Withdrawn,2023-04-18,2,4.0,1890.0,,no,not on city list,,False
+2020003653,13902-27,92 Bright St,2020,2313900,0,,Complaint Withdrawn,2023-04-18,2,4.0,1890.0,,no,not on city list,,False
+2021001577,13902-27,92 Bright St,2021,2313900,0,,Complaint Withdrawn,2023-04-18,2,4.0,1890.0,,no,not on city list,,False
+2022001761,13902-27,92 Bright St,2022,2313900,0,,Complaint Withdrawn,2023-04-18,2,4.0,1890.0,,no,not on city list,,False
+2023002448,13902-27,92 Bright St,2023,2313900,0,,Complaint Withdrawn,2023-04-18,2,4.0,1890.0,,no,not on city list,,False
+2023006209,13904-23,320 GRAND ST.,2023,1141500,0,,Complaint Withdrawn,2023-04-03,2,8.0,2025.0,,no,not on city list,,False
+2023008523,1405-19.01,82 Paterson Street,2023,1310600,0,,Order granting motion,2024-10-18,2,2.0,2022.0,,no,not on city list,,False
+2019000969,14101-21,263 GROVE ST.,2019,1150400,0,,Complaint Withdrawn,2023-11-14,2,4.0,1900.0,,no,not on city list,,False
+2020000713,14101-21,263 GROVE ST.,2020,1150400,0,,Complaint Withdrawn,2023-11-14,2,4.0,1900.0,,no,not on city list,,False
+2021002291,14101-21,263 GROVE ST.,2021,1150400,0,,Complaint Withdrawn,2023-11-19,2,4.0,1900.0,,no,not on city list,,False
+2022000777,14101-21,263 GROVE ST.	,2022,1150400,0,,Complaint Withdrawn,2023-11-14,2,4.0,1900.0,,no,not on city list,,False
+2023000413,14101-21,263 GROVE ST.	,2023,1150400,0,,Complaint Withdrawn,2023-11-14,2,4.0,1900.0,,no,not on city list,,False
+2020001827,14101-5,241 MONTGOMERY ST,2020,1467400,0,,Complaint Withdrawn,2024-01-23,2,4.0,1857.0,,no,not on city list,,False
+2021002219,14101-5,241 MONTGOMERY ST,2021,1467400,0,,Complaint Withdrawn,2024-01-23,2,4.0,1857.0,,no,not on city list,,False
+2022000778,14101-5,241 MONTGOMERY ST.	,2022,1467400,0,,Complaint Withdrawn,2024-01-23,2,4.0,1857.0,,no,not on city list,,False
+2023000414,14101-5,241 MONTGOMERY ST.	,2023,1467400,0,,Complaint Withdrawn,2024-01-23,2,4.0,1857.0,,no,not on city list,,False
+2024009481,14102-1.01,201 Montgomery Street,2024,29672800,0,,Settle - Comp Dismiss W/O Figures,2026-06-30,4A,99.0,2015.0,Majestic Theater II,no,not on city list,,False
+2024009481,14102-1.01,201 Montgomery Street,2024,29672800,0,,Settle - Comp Dismiss W/O Figures,2026-06-30,4A,99.0,2015.0,Majestic Theater II,no,not on city list,,False
+2020012234,14102-6,185 Montgomery St,2020,1462400,1250000,0.145,Settle - Reg Assess w/Figures,2021-12-06,2,4.0,1852.0,,no,not on city list,,False
+2018013813,14103-24,241 Marin Boulevard,2018,1379500,0,,Complaint Withdrawn,2022-01-05,2,4.0,1890.0,,no,not on city list,,False
+2019001002,14103-24,241 Marin Boulevard,2019,1379500,0,,Complaint Withdrawn,2022-01-05,2,4.0,1890.0,,no,not on city list,,False
+2020001498,14103-24,241 Marin Boulevard,2020,1379500,0,,Complaint Withdrawn,2022-01-05,2,4.0,1890.0,,no,not on city list,,False
+2021004597,14103-24,241 Marin Boulevard,2021,1379500,0,,Complaint Withdrawn,2022-01-05,2,4.0,1890.0,,no,not on city list,,False
+2021001580,14103-3,221.5 York Street,2021,1226000,1051000,0.143,Settle - Reg Assess w/Figures,2023-06-08,2,3.0,1842.0,,no,not on city list,,False
+2022001768,14103-3,221.5 York Street,2022,1226000,1051000,0.143,Settle - Reg Assess w/Figures,2023-06-08,2,3.0,1842.0,,no,not on city list,,False
+2023002453,14103-3,221.5 York Street,2023,1226000,0,,Complaint Withdrawn,2023-10-12,2,3.0,1842.0,,no,not on city list,,False
+2021002610,14103-34,214 GRAND ST.,2021,1526100,1300000,0.148,Settle - Reg Assess w/Figures,2022-06-02,2,4.0,1864.0,Grand Street,no,not on city list,,False
+2022000543,14103-34,214 GRAND ST.,2022,1526100,1300000,0.148,Settle - Reg Assess w/Figures,2022-06-02,2,4.0,1864.0,Grand Street,no,not on city list,,False
+2020006191,14103-52,244 GROVE ST,2020,1520200,0,,Complaint Withdrawn,,2,4.0,1862.0,,no,not on city list,,False
+2022006265,14103-52,244 GROVE ST,2022,1520200,0,,Complaint Withdrawn,,2,4.0,1862.0,,no,not on city list,,False
+2023006299,14103-52,244 GROVE ST.,2023,1520200,0,,Complaint Withdrawn,,2,4.0,1862.0,,no,not on city list,,False
+2018013392,14103-53,246 Grove St,2018,1509800,0,,Complaint Withdrawn,2023-03-29,2,4.0,1857.0,,no,not on city list,,False
+2019002241,14103-53,246 GRove Street,2019,1509800,0,,Complaint Withdrawn,2023-03-29,2,4.0,1857.0,,no,not on city list,,False
+2020002824,14103-53,246 GRove Street,2020,1509800,0,,Complaint Withdrawn,2023-03-29,2,4.0,1857.0,,no,not on city list,,False
+2021003247,14103-53,246 GRove Street,2021,1509800,0,,Complaint Withdrawn,2023-03-29,2,4.0,1857.0,,no,not on city list,,False
+2022001654,14103-53,246 GRove Street,2022,1509800,0,,Complaint Withdrawn,2023-03-29,2,4.0,1857.0,,no,not on city list,,False
+2021002640,14103-55,250 Grove Street,2021,1862100,0,,Complaint Withdrawn,2021-11-17,2,4.0,1872.0,,no,not on city list,,False
+2020000767,14202-5,151 Grand Street,2020,1482700,0,,Complaint Withdrawn,2024-06-25,2,4.0,1890.0,,no,not on city list,,False
+2021004976,14202-5,151 Grand Street,2021,1482700,0,,Complaint Withdrawn,2024-07-30,2,4.0,1890.0,,no,not on city list,,False
+2022000586,14202-5,151 Grand St,2022,1482700,0,,Complaint Withdrawn,2024-06-25,2,4.0,1890.0,,no,not on city list,,False
+2023004771,14202-5,151 Grand Street,2023,1482700,0,,Complaint Withdrawn,2024-06-25,2,4.0,1890.0,,no,not on city list,,False
+2024001235,14202-5,151 Grand Street,2024,1482700,0,,Complaint Withdrawn,2024-09-04,2,4.0,1890.0,,no,not on city list,,False
+2020004062,14202-8,145 GRAND ST,2020,2061500,1406200,0.318,Settle - Reg Assess w/Figures,2021-03-03,2,4.0,1890.0,,no,not on city list,,False
+2021006130,14203-19,205 WARREN ST,2021,1493000,0,,Dismissed without prejudice,2026-02-10,2,1.0,1877.0,,no,not on city list,,False
+2019006354,14204-11,134 Essex St,2019,1546800,0,,Complaint Withdrawn,2023-05-03,2,2.0,1993.0,Tidewater,no,not on city list,,False
+2020003657,14204-11,134 Essex St,2020,1546800,0,,Complaint Withdrawn,2023-05-03,2,2.0,1993.0,Tidewater,no,not on city list,,False
+2021001581,14204-11,134 Essex Street,2021,1546800,0,,Complaint Withdrawn,2023-05-03,2,2.0,1993.0,Tidewater,no,not on city list,,False
+2020007905,14301-10,249 WASHINGTON ST.,2020,1235700,1052500,0.148,Settle - Reg Assess w/Figures,2024-07-16,2,3.0,,,no,not on city list,,False
+2021007024,14301-10,249 WASHINGTON ST.,2021,1235700,1052500,0.148,Settle - Reg Assess w/Figures,2024-07-16,2,3.0,,,no,not on city list,,False
+2021003687,14301-17,75 Montgomery Street,2021,8861800,0,,Settle - Comp Dismiss W/O Figures,2023-08-07,4A,3.0,1880.0,,no,not on city list,,False
+2020013160,14301-5,83 Montgomery St,2020,1407900,1053500,0.252,Settle - Reg Assess w/Figures,2021-12-22,2,13.0,1860.0,,no,not on city list,,False
+2020013158,14301-5,83 Montgomery St,2020,624100,532800,0.146,Settle - Reg Assess w/Figures,2022-03-17,2,13.0,1860.0,,no,not on city list,,False
+2021000701,14301-5,83 Montgomery St,2021,1407900,1053500,0.252,Settle - Reg Assess w/Figures,2021-12-22,2,13.0,1860.0,,no,not on city list,,False
+2019007349,14301-7,75 Montgomery Street,2019,8861800,0,,Settle - Comp Dismiss W/O Figures,2023-08-07,4A,0.0,1906.0,,no,not on city list,,False
+2020004198,14301-7,75 Montgomery Street,2020,8861800,0,,Settle - Comp Dismiss W/O Figures,2023-08-07,4A,0.0,1906.0,,no,not on city list,,False
+2022003415,14301-7,75 Montgomery Street,2022,8861800,6500000,0.267,Settle - Reg Assess w/Figures,2023-08-07,4A,0.0,1906.0,,no,not on city list,,False
+2018013466,14304-17,86 Sussex Steet,2018,2055800,2055800,,Settle - Reg Assess w/Figures,2023-08-02,2,3.0,1900.0,,no,not on city list,,False
+2019004709,14304-17,86 Sussex Steet,2019,2055800,2055800,,Settle - Reg Assess w/Figures,2023-08-02,2,3.0,1900.0,,no,not on city list,,False
+2020002835,14304-17,86 Sussex St.,2020,2055800,1750000,0.149,Settle - Reg Assess w/Figures,2023-08-02,2,3.0,1900.0,,no,not on city list,,False
+2021003274,14304-17,86 sussex St.,2021,2055800,1750000,0.149,Settle - Reg Assess w/Figures,2023-08-02,2,3.0,1900.0,,no,not on city list,,False
+2022001657,14304-17,86 sussex St.,2022,2055800,1750000,0.149,Settle - Reg Assess w/Figures,2023-08-02,2,3.0,1900.0,,no,not on city list,,False
+2023001292,14304-17,86 sussex St.,2023,2055800,1750000,0.149,Settle - Reg Assess w/Figures,2023-08-02,2,3.0,1900.0,,no,not on city list,,False
+2021005969,14304-7,64 Sussex St.,2021,1833600,1833600,,Settle - Reg Assess w/Figures,2026-04-09,2,2.0,1890.0,,no,not on city list,,False
+2022000641,14304-7,64 Sussex St.,2022,1833600,1833600,,Settle - Reg Assess w/Figures,2026-04-09,2,2.0,1890.0,,no,not on city list,,False
+2023001386,14304-7,64 Sussex St.,2023,1833600,1818600,0.008,Settle - Reg Assess w/Figures,2026-04-09,2,2.0,1890.0,,no,not on city list,,False
+2024000874,14304-7,64 Sussex St.,2024,1833600,1818600,0.008,Settle - Reg Assess w/Figures,2026-04-09,2,2.0,1890.0,,no,not on city list,,False
+2025002603,14304-7,64 Sussex St.,2025,1833600,1672000,0.088,Settle - Reg Assess w/Figures,2026-04-09,2,2.0,1890.0,,no,not on city list,,False
+2026001724,14304-7,64 Sussex St.,2026,1833600,1672000,0.088,Settle - Reg Assess w/Figures,2026-04-09,2,2.0,1890.0,,no,not on city list,,False
+2018013450,14401-16,203 Washington Street,2018,3068900,3068900,,Settle - Reg Assess w/Figures,2023-06-07,2,4.0,1900.0,,no,not on city list,,False
+2019004713,14401-16,203 Washington Street,2019,3068900,3068900,,Settle - Reg Assess w/Figures,2023-06-07,2,4.0,1900.0,,no,not on city list,,False
+2020002838,14401-16,203 Washington St.,2020,3068900,2750000,0.104,Settle - Reg Assess w/Figures,2023-06-07,2,4.0,1900.0,,no,not on city list,,False
+2021003246,14401-16,203 Washington St.,2021,3068900,2750000,0.104,Settle - Reg Assess w/Figures,2023-06-08,2,4.0,1900.0,,no,not on city list,,False
+2022000640,14401-16,203 Washington St.,2022,3068900,2750000,0.104,Settle - Reg Assess w/Figures & Freeze Act,2023-06-08,2,4.0,1900.0,,no,not on city list,,False
+2023001291,14401-16,203 Washington St.,2023,3068900,2750000,0.104,Settle - Reg Assess w/Figures,2024-06-19,2,4.0,1900.0,,no,not on city list,,False
+2019007896,14401-22,108 MORRIS ST.,2019,1200000,0,,Complaint Withdrawn,2024-12-09,2,4.0,1900.0,,no,not on city list,,False
+2021008313,14401-22,108 MORRIS ST,2021,1300000,0,,Complaint Withdrawn,2026-01-23,2,4.0,1900.0,,no,not on city list,,False
+2020007573,14401-26,116 MORRIS ST.,2020,1801100,0,,Complaint Withdrawn,2024-01-10,2,4.0,1900.0,,no,not on city list,,False
+2021002215,14401-26,116 MORRIS ST.,2021,1801100,0,,Complaint Withdrawn,2024-01-10,2,4.0,1900.0,,no,not on city list,,False
+2018012957,14401-32,212 WARREN ST,2018,874700,745000,0.148,Settle - Reg Assess w/Figures,2023-07-17,2,4.0,,,no,not on city list,,False
+2019010312,14401-32,212 WARREN ST,2019,852000,745000,0.126,Settle - Reg Assess w/Figures,2023-07-17,2,4.0,,,no,not on city list,,False
+2018008946,14402-17,72 Morris St.,2018,2489000,2237500,0.101,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2019004559,14402-17,72 Morris St.,2019,2489000,2237500,0.101,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2020003144,14402-17,72 Morris St.,2020,2489000,1967000,0.21,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2021005483,14402-17,72 Morris St.,2021,2489000,1921600,0.228,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2022003084,14402-17,72 Morris St.,2022,2489000,1921600,0.228,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2023003713,14402-17,72 Morris Street,2023,2489000,1921600,0.228,Settle - Reg Assess w/Figures,2023-08-04,2,4.0,2001.0,,no,not on city list,,False
+2018008947,14402-18,74 Morris St.,2018,2366200,2366200,,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2019004561,14402-18,74 Morris St.,2019,2366200,2366200,,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2020003146,14402-18,74 Morris St.,2020,2366200,2081000,0.121,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2021005485,14402-18,74 Morris St.,2021,2366200,2032100,0.141,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2022003088,14402-18,74 Morris St.,2022,2366200,2032100,0.141,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2023003712,14402-18,74 Morris Street,2023,2366200,2032100,0.141,Settle - Reg Assess w/Figures,2023-08-04,2,4.0,2001.0,,no,not on city list,,False
+2018008948,14402-19,74.5 Morris St.,2018,2417100,1967000,0.186,Settle - Reg Assess w/Figures,2023-05-09,2,3.0,2001.0,,no,not on city list,,False
+2019004562,14402-19,74.5 Morris St.,2019,2417100,1967000,0.186,Settle - Reg Assess w/Figures,2023-05-09,2,3.0,2001.0,,no,not on city list,,False
+2020003147,14402-19,74.5 Morris St.,2020,2417100,1840000,0.239,Settle - Reg Assess w/Figures,2023-05-09,2,3.0,2001.0,,no,not on city list,,False
+2021005488,14402-19,74.5 Morris St.,2021,2417100,1840000,0.239,Settle - Reg Assess w/Figures,2023-05-09,2,3.0,2001.0,,no,not on city list,,False
+2022003087,14402-19,74.5 Morris St.,2022,2417100,1840000,0.239,Settle - Reg Assess w/Figures,2023-05-09,2,3.0,2001.0,,no,not on city list,,False
+2023003711,14402-19,74.5 Morris Street,2023,2417100,1750000,0.276,Settle - Reg Assess w/Figures,2023-05-09,2,3.0,2001.0,,no,not on city list,,False
+2018008950,14402-20,76 Morris St.,2018,2366200,2366200,,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2019004558,14402-20,76 Morris St.,2019,2366200,2366200,,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2020003143,14402-20,76 Morris St.,2020,2366200,2081000,0.121,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2021005495,14402-20,76 Morris St.,2021,2366200,2032100,0.141,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2022003085,14402-20,76 Morris St.,2022,2366200,2032100,0.141,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2023003720,14402-20,76 Morris Street,2023,2366200,2032100,0.141,Settle - Reg Assess w/Figures,2023-08-04,2,4.0,2001.0,,no,not on city list,,False
+2018008949,14402-21,78 Morris St.,2018,2489000,2237500,0.101,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2019004560,14402-21,78 Morris St.,2019,2489000,2237500,0.101,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2020003145,14402-21,78 Morris St.,2020,2489000,1967000,0.21,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2021005498,14402-21,78 Morris St.,2021,2489000,1921600,0.228,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2022003086,14402-21,78 Morris St.,2022,2489000,1921600,0.228,Settle - Reg Assess w/Figures,2023-04-24,2,4.0,2001.0,,no,not on city list,,False
+2023003723,14402-21,78 Morris Street,2023,2489000,1921600,0.228,Settle - Reg Assess w/Figures,2023-08-04,2,4.0,2001.0,,no,not on city list,,False
+2019007518,14403-1,85 MORRIS ST,2019,1276900,1805000,,Settle - Reg Assess w/Figures,2023-07-14,,,2025.0,,no,not on city list,,False
+2020001194,14403-1,85 MORRIS ST,2020,1276900,1586800,,Settle - Reg Assess w/Figures,2023-07-14,,,2025.0,,no,not on city list,,False
+2021003423,14403-1,85 MORRIS ST,2021,1276900,1550100,,Settle - Reg Assess w/Figures,2023-07-14,,,2025.0,,no,not on city list,,False
+2022000827,14403-1,85 MORRIS ST,2022,1276900,1577000,,Settle - Reg Assess w/Figures,2023-07-14,,,2025.0,,no,not on city list,,False
+2023000824,14403-1,85 MORRIS ST.,2023,1276900,1496500,,Settle - Reg Assess w/Figures,2023-07-17,,,2025.0,,no,not on city list,,False
+2021006858,14403-20,180 Washington St.,2021,1292800,0,,Complaint Withdrawn,2025-03-26,2,14.0,,,no,not on city list,,False
+2022001767,14403-20,180 Washington St.,2022,1292800,0,,Complaint Withdrawn,2025-03-26,2,14.0,,,no,not on city list,,False
+2023004514,14403-20,180 Washington St.,2023,1292800,0,,Complaint Withdrawn,2025-03-26,2,14.0,,,no,not on city list,,False
+2019007518,14403-5,83 MORRIS ST,2019,1683000,445000,0.736,Settle - Reg Assess w/Figures,2023-07-14,,,,,no,not on city list,,False
+2020001194,14403-5,83 MORRIS ST,2020,1683000,391200,0.768,Settle - Reg Assess w/Figures,2023-07-14,,,,,no,not on city list,,False
+2021003423,14403-5,83 MORRIS ST.,2021,1683000,382200,0.773,Settle - Reg Assess w/Figures,2023-07-14,,,,,no,not on city list,,False
+2022000827,14403-5,83 MORRIS ST,2022,1683000,388800,0.769,Settle - Reg Assess w/Figures,2023-07-14,,,,,no,not on city list,,False
+2023000824,14403-5,83 MORRIS ST,2023,1683000,368900,0.781,Settle - Reg Assess w/Figures,2023-07-17,,,,,no,not on city list,,False
+2018013467,14403-8,77 Morris Street,2018,1919700,0,,Complaint Withdrawn,2023-06-08,2,1.0,1887.0,,no,not on city list,,False
+2019004423,14403-8,77 Morris Street,2019,1919700,0,,Complaint Withdrawn,2023-06-08,2,1.0,1887.0,,no,not on city list,,False
+2020002830,14403-8,77 Morris St.,2020,1919700,0,,Complaint Withdrawn,2023-06-08,2,1.0,1887.0,,no,not on city list,,False
+2021003275,14403-8,77 Morris St,2021,1919700,0,,Complaint Withdrawn,2023-06-08,2,1.0,1887.0,,no,not on city list,,False
+2022001656,14403-8,77 Morris St,2022,1919700,0,,Complaint Withdrawn,2023-06-08,2,1.0,1887.0,,no,not on city list,,False
+2020013430,14504-1.01,33 Hudson Street,2020,290317300,0,,Settle - Comp Dismiss W/O Figures,2023-08-15,4C,648.0,2002.0,Colgate,no,not on city list,,False
+2021012380,14504-1.01,33 Hudson Street,2021,290317300,250000000,0.139,Settle - Reg Assess w/Figures,2023-08-22,4C,648.0,2002.0,Colgate,no,not on city list,,False
+2022003834,14504-1.01,33 Hudson Street,2022,290317300,250000000,0.139,Settle - Reg Assess w/Figures,2023-08-15,4C,648.0,2002.0,Colgate,no,not on city list,,False
+2022009967,14507-1,99 Hudson St.,2022,1010800,0,,Order,2023-09-11,2,781.0,2020.0,Colgate,no,not on city list,,False
+2022009965,14507-1,99 Hudson St.,2022,839500,934400,,Settle - Reg Assess w/Figures,2023-04-06,2,781.0,2020.0,Colgate,no,not on city list,,False
+2022009966,14507-1,99 Hudson St.,2022,713100,937500,,Settle - Reg Assess w/Figures,2023-06-19,2,781.0,2020.0,Colgate,no,not on city list,,False
+2020013329,14704-27,192 OLEAN AVE.,2020,215000,0,,Complaint Withdrawn,2024-09-06,2,2.0,1916.0,,no,not on city list,,False
+2021011383,14704-27,192 OLEAN AVE,2021,337400,0,,Complaint Withdrawn,2024-09-06,2,2.0,1916.0,,no,not on city list,,False
+2022009773,14704-27,192 OLEAN AVE.,2022,337400,0,,Complaint Withdrawn,2024-09-06,2,2.0,1916.0,,no,not on city list,,False
+2023008595,14704-27,192 OLEAN AVE.,2023,337400,0,,Complaint Withdrawn,2026-06-03,2,2.0,1916.0,,no,not on city list,,False
+2023008595,14704-27,192 OLEAN AVE.,2023,337400,0,,Complaint Withdrawn,2026-06-03,2,2.0,1916.0,,no,not on city list,,False
+2021012528,15001-1,666 Bergen Ave,2021,849400,0,,Complaint Withdrawn,2024-10-09,4A,0.0,1895.0,,no,not on city list,,False
+2021011003,15001-19,223 MONTICELLO AVE.,2021,315800,0,,Dismissed without prejudice,2026-10-26,4A,1.0,,Jackson Hill,no,not on city list,,False
+2022009123,15001-19,223 MONTICELLO AVE.,2022,315800,0,,Dismissed without prejudice,2026-10-26,4A,1.0,,Jackson Hill,no,not on city list,,False
+2023008422,15001-19,223 MONTICELLO AVE.,2023,315800,0,,Dismissed without prejudice,2026-10-26,4A,1.0,,Jackson Hill,no,not on city list,,False
+2018013670,15002-7,704 Bergen Avenue,2018,599300,0,,Complaint Withdrawn,2022-03-15,4A,2.0,1907.0,,no,not on city list,,False
+2019009601,15002-7,704 Bergen Avenue,2019,599300,0,,Complaint Withdrawn,2022-03-15,4A,2.0,1907.0,,no,not on city list,,False
+2020011236,15002-7,704 Bergen Avenue,2020,599300,0,,Complaint Withdrawn,2022-03-15,4A,2.0,1907.0,,no,not on city list,,False
+2021011179,15002-7,704 Bergen Avenue,2021,599300,0,,Complaint Withdrawn,2022-03-15,4A,2.0,1907.0,,no,not on city list,,False
+2019008206,1504-30,485 Central Avenue,2019,1010800,0,,Dismissed without prejudice,2022-04-29,4A,4.0,1890.0,,no,not on city list,,False
+2023010070,1505-55,54 GRAHAM STREET,2023,3526000,0,,Complaint Withdrawn,2025-08-06,4C,12.0,2019.0,,no,not on city list,,False
+2022009993,15203-4,87 Storms Ave.,2022,567300,769000,,Tried - Regular Assessment,2023-07-17,4C,23.0,1907.0,,no,not on city list,,False
+2019006836,15403-29,46 STATE ST.,2019,1453000,1250000,0.14,Settle - Reg Assess w/Figures,2021-02-11,4B,0.0,1918.0,Morris Canal,no,not on city list,,False
+2020001189,15403-29,46 STATE ST,2020,1453000,1125000,0.226,Settle - Reg Assess w/Figures,2021-02-11,4B,0.0,1918.0,Morris Canal,no,not on city list,,False
+2022006312,15403-29,46 STATE ST,2022,1125000,0,,Complaint Withdrawn,2025-07-25,4B,0.0,1918.0,Morris Canal,no,not on city list,,False
+2018012716,15403-5,57 BISHOP ST,2018,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2019010321,15403-5,57 BISHOP ST,2019,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2020011485,15403-5,57 Bishop st,2020,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2021011388,15403-5,57 BISHOP ST,2021,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-10,4A,0.0,,Morris Canal,no,not on city list,,False
+2022009864,15403-5,57 BISHOP ST.,2022,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-10,4A,0.0,,Morris Canal,no,not on city list,,False
+2023008932,15403-5,57 BISHOP ST.,2023,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-12,4A,0.0,,Morris Canal,no,not on city list,,False
+2018012716,15403-6,55 BISHOP ST,2018,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2019010321,15403-6,55 BISHOP ST,2019,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2020011485,15403-6,55 Bishop St,2020,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2021011388,15403-6,55 BISHOP ST,2021,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-10,4A,0.0,,Morris Canal,no,not on city list,,False
+2022009864,15403-6,55 BISHOP ST.,2022,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-10,4A,0.0,,Morris Canal,no,not on city list,,False
+2023008932,15403-6,55 BISHOP ST.,2023,81300,70000,0.139,Settle - Reg Assess w/Figures,2024-04-12,4A,0.0,,Morris Canal,no,not on city list,,False
+2018012716,15403-7,49 BISHOP ST,2018,264700,264700,,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2019010321,15403-7,49 BISHOP ST,2019,264700,264700,,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2020011485,15403-7,49 Bishop St,2020,264700,264700,,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2021011388,15403-7,49 BISHOP ST,2021,264700,264700,,Settle - Reg Assess w/Figures,2024-04-10,4A,0.0,,Morris Canal,no,not on city list,,False
+2022009864,15403-7,49 BISHOP ST.,2022,264700,264700,,Settle - Reg Assess w/Figures,2024-04-10,4A,0.0,,Morris Canal,no,not on city list,,False
+2023008932,15403-7,49 BISHOP ST.,2023,264700,264700,,Settle - Reg Assess w/Figures,2024-04-12,4A,0.0,,Morris Canal,no,not on city list,,False
+2018012716,15403-8,43 BISHOP ST,2018,242000,242000,,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2019010321,15403-8,43 BISHOP ST,2019,242000,242000,,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2020011485,15403-8,43 Bishop St,2020,242000,242000,,Settle - Reg Assess w/Figures,2024-04-15,4A,0.0,,Morris Canal,no,not on city list,,False
+2022009864,15403-8,43 BISHOP ST.,2022,242000,242000,,Settle - Reg Assess w/Figures,2024-04-10,4A,0.0,,Morris Canal,no,not on city list,,False
+2023008932,15403-8,43 BISHOP ST.,2023,242000,242000,,Settle - Reg Assess w/Figures,2024-04-12,4A,0.0,,Morris Canal,no,not on city list,,False
+2019000958,15901-23,15 Warren Street,2019,1030400,1030400,,Settle - Reg Assess w/Figures,2022-08-26,1,0.0,,Tidewater,no,not on city list,,False
+2020001238,15901-23,15 Warren Street,2020,1030400,935100,0.092,Settle - Reg Assess w/Figures,2022-08-26,1,0.0,,Tidewater,no,not on city list,,False
+2018013811,15901-24,15 Warren Street,2018,1030400,1030400,,Settle - Reg Assess w/Figures,2022-08-26,2,105.0,,Tidewater,no,not on city list,,False
+2018013665,15901-24,15 Warren Street,2018,622800,0,,Complaint Withdrawn,2022-02-23,2,105.0,,Tidewater,no,not on city list,,False
+2020011460,15901-24,15 Warren Street,2020,622800,0,,Complaint Withdrawn,2022-02-23,2,105.0,,Tidewater,no,not on city list,,False
+2021003667,15901-24,15 Warren Street,2021,1030400,935100,0.092,Settle - Reg Assess w/Figures,2022-08-26,2,105.0,,Tidewater,no,not on city list,,False
+2021011172,15901-24,15 Warren Street,2021,622800,0,,Complaint Withdrawn,2022-02-23,2,105.0,,Tidewater,no,not on city list,,False
+2021011362,16601-32,150JEWETT AVE,2021,658700,0,,Complaint Withdrawn,2025-03-26,2,2.0,1907.0,,no,not on city list,,False
+2020012806,16603-42,188 Belmont Ave,2020,1472000,0,,Complaint Withdrawn,2021-06-23,4A,0.0,1933.0,,no,not on city list,,False
+2021000708,16603-42,188 Belmont Ave,2021,1472000,0,,Complaint Withdrawn,2021-06-23,4A,0.0,1933.0,,no,not on city list,,False
+2024008063,16703-4,650 BERGEN AVE,2024,818200,600000,0.267,Settle - Reg Assess w/Figures,2025-01-09,4A,2.0,1910.0,,no,not on city list,,False
+2020013324,16801-6,9 FAIRVIEW AVE,2020,336100,0,,Complaint Withdrawn,2024-10-03,2,1.0,1900.0,,no,not on city list,,False
+2022009775,16801-6,9 FAIRVIEW AVE.,2022,336100,0,,Complaint Withdrawn,2024-10-03,2,1.0,1900.0,,no,not on city list,,False
+2023008587,16801-6,9 FAIRVIEW AVE,2023,336100,0,,Complaint Withdrawn,2024-10-03,2,1.0,1900.0,,no,not on city list,,False
+2020013323,16801-7,7 FAIRVIEW AVE,2020,389100,0,,Complaint Withdrawn,2024-09-25,2,1.0,1890.0,,no,not on city list,,False
+2021011689,16801-7,7 FAIRVIEW AVE.,2021,389100,0,,Complaint Withdrawn,2024-09-25,2,1.0,1890.0,,no,not on city list,,False
+2022009774,16801-7,7 FAIRVIEW AVE,2022,389100,0,,Complaint Withdrawn,2024-09-25,2,1.0,1890.0,,no,not on city list,,False
+2023008598,16801-7,7 FAIRVIEW AVE,2023,389100,0,,Complaint Withdrawn,2024-09-25,2,1.0,1890.0,,no,not on city list,,False
+2018012723,16902-27,77 CRESCENT AVE,2018,166800,0,,Complaint Withdrawn,2023-01-24,2,9.0,,,no,not on city list,,False
+2019010313,16902-27,77 CRESCENT AVE,2019,166800,0,,Complaint Withdrawn,2023-01-24,2,9.0,,,no,not on city list,,False
+2020011646,16902-27,77 crescent ave,2020,166800,0,,Complaint Withdrawn,2023-01-24,2,9.0,,,no,not on city list,,False
+2021011681,16902-27,77 CRESCENT AVE,2021,166800,0,,Complaint Withdrawn,2023-01-24,2,9.0,,,no,not on city list,,False
+2020013337,17001-44,35 ASTOR PL.,2020,685600,600000,0.125,Settle - Reg Assess w/Figures & Freeze Act,2025-05-12,2,3.0,1905.0,,no,not on city list,,False
+2022009859,17001-44,35 ASTOR PL.,2022,685600,600000,0.125,Settle - Reg Assess w/Figures,2025-05-12,2,3.0,1905.0,,no,not on city list,,False
+2023008594,17001-44,35 ASTOR PL,2023,685600,600000,0.125,Settle - Reg Assess w/Figures & Freeze Act,2025-05-12,2,3.0,1905.0,,no,not on city list,,False
+2020008892,1703-25,294 PATERSON PLANK RD,2020,2350000,0,,Complaint Withdrawn,2024-12-12,2,2.0,1935.0,,no,not on city list,,False
+2025002351,1703-41,602 PALISADE AVE,2025,1102800,0,,Complaint Withdrawn,2025-03-25,4A,0.0,1865.0,,no,not on city list,,False
+2020013603,1703-9,336 PATERSON PLANK RD.,2020,700200,0,,Complaint Withdrawn,2025-04-10,2,2.0,,,no,not on city list,,False
+2021011704,1703-9,336 PATERSON PLANK RD,2021,700200,0,,Complaint Withdrawn,2025-04-10,2,2.0,,,no,not on city list,,False
+2023009737,1703-9,336 PATERSON PLANK RD.,2023,700200,0,,Complaint Withdrawn,2025-04-10,2,2.0,,,no,not on city list,,False
+2020013443,17101-44,724-6 Grand St,2020,1373800,0,,Complaint Withdrawn,2023-07-25,4A,4.0,1890.0,,no,not on city list,,False
+2021008044,17101-44,724-6 GRAND ST,2021,1373800,0,,Complaint Withdrawn,2023-07-25,4A,4.0,1890.0,,no,not on city list,,False
+2023008902,17101-44,724-6 GRAND ST.,2023,1373800,0,,Complaint Withdrawn,2024-09-13,4A,4.0,1890.0,,no,not on city list,,False
+2018012718,17102-12,53-59 CORNELISON AVENUE,2018,774400,0,,Settle - Comp Dismiss W/O Figures,2023-07-19,4B,0.0,,Morris Canal,no,not on city list,,False
+2019010318,17102-12,53-59 CORNELISON AVENUE,2019,774400,0,,Settle - Comp Dismiss W/O Figures,2023-07-12,4B,0.0,,Morris Canal,no,not on city list,,False
+2020011487,17102-12,53-59 Cornelison ave,2020,774400,581600,0.249,Settle - Reg Assess w/Figures,2023-07-12,4B,0.0,,Morris Canal,no,not on city list,,False
+2021011363,17102-12,53-59 CORNELISON AVENUE,2021,774400,568200,0.266,Settle - Reg Assess w/Figures,2023-07-12,4B,0.0,,Morris Canal,no,not on city list,,False
+2022009780,17102-12,53-59 CORNELISON AVENUE,2022,774400,578000,0.254,Settle - Reg Assess w/Figures,2023-07-12,4B,0.0,,Morris Canal,no,not on city list,,False
+2018012718,17102-13,49-51 CORNELISON AVENUE,2018,413700,0,,Settle - Comp Dismiss W/O Figures,2023-07-19,4B,0.0,1987.0,Morris Canal,no,not on city list,,False
+2019010318,17102-13,49-51 CORNELISON AVENUE,2019,413700,0,,Settle - Comp Dismiss W/O Figures,2023-07-12,4B,0.0,1987.0,Morris Canal,no,not on city list,,False
+2020011487,17102-13,49-51 Cornelison Ave,2020,413700,310600,0.249,Settle - Reg Assess w/Figures,2023-07-12,4B,0.0,1987.0,Morris Canal,no,not on city list,,False
+2021011363,17102-13,49-51 CORNELISON AVENUE,2021,413700,303600,0.266,Settle - Reg Assess w/Figures,2023-07-12,4B,0.0,1987.0,Morris Canal,no,not on city list,,False
+2022009780,17102-13,49-51 CORNELISON AVENUE,2022,413700,308900,0.253,Settle - Reg Assess w/Figures,2023-07-12,4B,0.0,1987.0,Morris Canal,no,not on city list,,False
+2023009533,17802-3,51 GIFFORD AVENUE,2023,786900,650000,0.174,Settle - Reg Assess w/Figures,2026-02-27,2,1.0,1963.0,,no,not on city list,,False
+2023001047,17903-6,647 COMMUNIPAW AVE.,2023,94900,0,,Complaint Withdrawn,2023-11-16,4A,0.0,,,no,not on city list,,False
+2022003599,17903-7,645 COMMUNIPAW AVE.,2022,97100,0,,Complaint Withdrawn,2023-11-16,4A,0.0,,,no,not on city list,,False
+2022003599,17903-7,645 COMMUNIPAW AVE.,2022,97100,0,,Complaint Withdrawn,2023-11-16,4A,0.0,,,no,not on city list,,False
+2023001047,17903-7,645 COMMUNIPAW AVE.,2023,97100,0,,Complaint Withdrawn,2023-11-16,4A,0.0,,,no,not on city list,,False
+2022003599,17903-8,629 COMMUNIPAW AVE.,2022,1964300,0,,Complaint Withdrawn,2023-11-16,4A,0.0,2005.0,,no,not on city list,,False
+2023001047,17903-8,629 COMMUNIPAW AVE.,2023,1658100,0,,Complaint Withdrawn,2023-11-16,4A,0.0,2005.0,,no,not on city list,,False
+2023008903,17905-9,634 COMMUNIPAW AVE.,2023,899700,0,,Complaint Withdrawn,2024-09-13,4A,4.0,2015.0,Jackson Hill,no,not on city list,,False
+2018013880,18301-37,203 HARRISON AVE.,2018,260300,0,,Settle - Comp Dismiss W/O Figures,2023-08-03,2,18.0,,,no,not on city list,,False
+2019010802,18301-37,203 HARRISON AVE.,2019,260300,0,,Settle - Comp Dismiss W/O Figures,2023-08-03,2,18.0,,,no,not on city list,,False
+2020010448,18301-37,203 HARRISON AVE.,2020,260300,227400,0.126,Settle - Reg Assess w/Figures,2023-08-03,2,18.0,,,no,not on city list,,False
+2021012259,18301-37,203 HARRISON AVE.,2021,260300,222200,0.146,Settle - Reg Assess w/Figures,2023-08-03,2,18.0,,,no,not on city list,,False
+2018013903,18302-35,208 Clinton Avenue,2018,296800,0,,Complaint Withdrawn,2022-04-26,2,2.0,1910.0,,no,not on city list,,False
+2019011039,18302-35,208 Clinton Avenue,2019,275000,0,,Complaint Withdrawn,2022-04-26,2,2.0,1910.0,,no,not on city list,,False
+2016012634,18302-66,576 WEST SIDE AVE.,2016,161500,150600,0.067,Settle - Reg Assess w/Figures & Freeze Act,2023-04-18,4A,2.0,1905.0,,no,not on city list,,False
+2024001247,18402-8,475 Bergen Ave,2023,255000,0,,Settle - Comp Dismiss W/O Figures,2026-09-14,4A,1.0,1905.0,,no,not on city list,,False
+2024009586,18402-8,475 Bergen Ave,2024,255000,365500,,Settle - Reg Assess w/Figures,2026-09-14,4A,1.0,1905.0,,no,not on city list,,False
+2025008611,18402-8,475 Bergen Ave,2025,255000,365500,,Settle - Reg Assess w/Figures,2026-09-14,4A,1.0,1905.0,,no,not on city list,,False
+2026008817,18402-8,475 Bergen Ave,2026,525200,365500,0.304,Settle - Reg Assess w/Figures,2026-09-14,4A,1.0,1905.0,,no,not on city list,,False
+2018013913,18403-24,479 Bergen Avenue,2018,494200,0,,Complaint Withdrawn,2022-04-26,2,2.0,1888.0,,no,not on city list,,False
+2022009749,18404-32,172 CLINTON AVE,2022,96500,0,,Complaint Withdrawn,2025-09-05,4A,0.0,2000.0,,no,not on city list,,False
+2022009749,18404-33,174 CLINTON AVE,2022,347300,0,,Complaint Withdrawn,2025-09-05,2,2.0,1930.0,,no,not on city list,,False
+2022009771,18404-4,37 TYSON LANE,2022,558600,500000,0.105,Settle - Reg Assess w/Figures,2026-08-14,4B,0.0,,,no,not on city list,,False
+2022009771,18404-5,35 TYSON LANE,2022,558600,500000,0.105,Settle - Reg Assess w/Figures,2026-08-30,4B,0.0,,,no,not on city list,,False
+2022009787,18406-34,706 COMMUNIPAW AVE,2022,570500,500000,0.124,Settle - Reg Assess w/Figures & Freeze Act,,4A,0.0,,,no,not on city list,,False
+2022009787,18406-35,708 COMMUNIPAW AV,2022,217400,217400,,Settle - Reg Assess w/Figures & Freeze Act,,4A,0.0,,,no,not on city list,,False
+2019011923,18504-10,595 BRAMHALL AVE,2019,401800,0,,Complaint Withdrawn,2022-10-31,2,3.0,1900.0,,no,not on city list,,False
+2019012842,18504-8,599 Bramhall Ave,2019,310600,0,,Complaint Withdrawn,2023-07-25,2,2.0,1900.0,,no,not on city list,,False
+2020013360,18504-8,599 BRAMHALL AVE.,2020,310600,0,,Complaint Withdrawn,2023-07-26,2,2.0,1900.0,,no,not on city list,,False
+2020013546,18601-36,556 BRAMHALL AVE.,2020,460000,0,,Complaint Withdrawn,2025-01-17,2,1.0,1890.0,Jackson Avenue,no,not on city list,,False
+2021012500,18601-36,556 BRAMHALL AVE.,2021,460000,0,,Complaint Withdrawn,2025-01-17,2,1.0,1890.0,Jackson Avenue,no,not on city list,,False
+2021000090,18702-11,527 Communipaw Avenue,2020,412100,0,,Complaint Withdrawn,2023-08-09,4A,2.0,,,no,not on city list,,False
+2021000090,18702-12,523 Coomunipaw Avenue,2020,1125200,0,,Complaint Withdrawn,2023-08-09,4A,4.0,,,no,not on city list,,False
+2021008055,18702-12,523 Communipaw Avenue,2021,1125200,0,,Complaint Withdrawn,2023-08-09,4A,4.0,,,no,not on city list,,False
+2021000093,18702-13,519-21 Communipaw Avenue,2020,533600,0,,Complaint Withdrawn,2024-08-28,4A,0.0,1900.0,,no,not on city list,,False
+2019011948,19202-54,537-37B WEST SIDE AVE.,2019,1291200,890500,0.31,Settle - Reg Assess w/Figures & Freeze Act,2025-03-25,4A,0.0,,,no,not on city list,,False
+2019011949,19202-55,533 WEST SIDE AVE,2019,708100,658000,0.071,Settle - Reg Assess w/Figures & Freeze Act,2025-03-25,4A,0.0,1922.0,,no,not on city list,,False
+2020013304,19203-56,394 Union St.,2020,573800,0,,Complaint Withdrawn,2025-01-30,2,2.0,2006.0,,no,not on city list,,False
+2019011010,19302-60,98 Clendenny Avenue,2019,250000,0,,Complaint Withdrawn,2022-05-24,2,2.0,1905.0,,no,not on city list,,False
+2019011950,19302-74,538 WEST SIDE AVE,2019,369700,0,,Complaint Withdrawn,2025-02-21,4A,0.0,,,no,not on city list,,False
+2023010131,19401-1,2308 KENNEDY BLVD.,2023,351000,0,,Complaint Withdrawn,2023-11-28,4A,0.0,,,no,not on city list,,False
+2016012406,19403-10,191 UNION ST.,2016,55000,53000,0.036,Settle - Reg Assess w/Figures,2022-02-03,2,2.0,1920.0,,no,not on city list,,False
+2018009078,2001-3,638-646 Tonnele Ave,2018,2229000,2229000,,Settle - Reg Assess w/Figures,2023-08-22,4A,0.0,,,no,not on city list,,False
+2019002240,2001-3,638-646 Tonnele Ave,2019,2229000,2229000,,Settle - Reg Assess w/Figures,2023-08-22,4A,0.0,,,no,not on city list,,False
+2020002820,2001-3,638-646 Tonnele Ave,2020,2229000,1900000,0.148,Settle - Reg Assess w/Figures,2023-09-11,4A,0.0,,,no,not on city list,,False
+2021003240,2001-3,638-646 Tonnele Ave,2021,2229000,1900000,0.148,Settle - Reg Assess w/Figures,2023-08-16,4A,0.0,,,no,not on city list,,False
+2022001653,2001-3,638-646 Tonnele Ave,2022,2229000,1800000,0.192,Settle - Reg Assess w/Figures,2023-08-16,4A,0.0,,,no,not on city list,,False
+2023005895,2001-3,638-646 Tonnele Ave,2023,2229000,1700000,0.237,Settle - Reg Assess w/Figures,2023-08-16,4A,0.0,,,no,not on city list,,False
+2016012572,20103-20,250 HALLADAY ST,2016,127300,0,,Complaint Withdrawn,2021-10-14,2,2.0,2004.0,Morris Canal,no,not on city list,,False
+2018013362,20103-45,255 Pacific Avenue,2018,347700,0,,Complaint Withdrawn,2023-10-25,2,1.0,1922.0,Morris Canal,no,not on city list,,False
+2019010855,20103-45,255 Pacific Avenue,2019,347700,0,,Complaint Withdrawn,2023-10-25,2,1.0,1922.0,Morris Canal,no,not on city list,,False
+2022010017,20201-13,260 Pacific Ave.,2022,554000,734000,,Tried - Regular Assessment,2023-07-17,4A,0.0,,Morris Canal,no,not on city list,,False
+2016012464,20302-6,216 PINE ST,2016,115000,0,,Complaint Withdrawn,2021-10-07,2,3.0,1900.0,Morris Canal,no,not on city list,,False
+2016012650,20501-33,359 UNION ST,2016,119600,96700,0.191,Settle - Reg Assess w/Figures & Freeze Act,2023-04-18,2,2.0,1900.0,,no,not on city list,,False
+2016012454,20702-31,109 MALLORY AVE,2016,95000,75000,0.211,Settle - Reg Assess w/Figures,2023-04-18,2,2.0,1910.0,,no,not on city list,,False
+2018013893,20801-72,310 Ege Avenue,2018,328700,0,,Complaint Withdrawn,2022-04-26,2,2.0,1900.0,,no,not on city list,,False
+2019011386,20801-72,310 Ege Avenue,2019,328700,0,,Complaint Withdrawn,2022-04-26,2,2.0,1900.0,,no,not on city list,,False
+2016012453,20802-16,303 EGE AVE.,2016,121400,114400,0.058,Settle - Reg Assess w/Figures & Freeze Act,2022-02-03,2,4.0,1923.0,,no,not on city list,,False
+2021010901,20803-41,8 Yale Ave,2021,731000,0,,Dismissed without prejudice,2026-01-12,2,2.0,2019.0,,no,not on city list,,False
+2022009816,20803-41,8 Yale Ave,2022,731000,0,,Dismissed without prejudice,2026-01-12,2,2.0,2019.0,,no,not on city list,,False
+2023009154,20803-41,8 Yale Ave,2023,731000,0,,Dismissed without prejudice,2026-01-12,2,2.0,2019.0,,no,not on city list,,False
+2024009439,20803-41,8 Yale Ave,2024,731000,0,,Dismissed without prejudice,2026-01-12,2,2.0,2019.0,,no,not on city list,,False
+2016012575,21102-24,103 VIRGINIA AVE,2016,60000,0,,Complaint Withdrawn,2021-10-21,2,2.0,1912.0,,no,not on city list,,False
+2018013799,21502-2,163 Pacific Ave,2018,435500,0,,Complaint Withdrawn,2022-06-10,4A,1.0,1890.0,Canal Crossing,no,not on city list,,False
+2019010450,21502-2,163 Pacific Ave,2019,435500,0,,Complaint Withdrawn,2022-06-10,4A,1.0,1890.0,Canal Crossing,no,not on city list,,False
+2021012540,21502-2,163 Pacific Ave,2021,435500,0,,Complaint Withdrawn,2022-06-10,4A,1.0,1890.0,Canal Crossing,no,not on city list,,False
+2014000630,21508-3,249 McGovern Drive,2014,1070000,0,,Complaint Withdrawn,2021-01-26,4B,0.0,,Liberty Harbor,no,not on city list,,False
+2015000143,21508-3,249 McGovern Drive,2015,1070000,0,,Complaint Withdrawn,2021-01-19,4B,0.0,,Liberty Harbor,no,not on city list,,False
+2016000581,21508-3,249 McGovern Drive,2016,1070000,952700,0.11,Settle - Reg Assess w/Figures,2021-01-19,4B,0.0,,Liberty Harbor,no,not on city list,,False
+2017004606,21508-3,249 McGovern Drive,2017,1070000,905000,0.154,Settle - Reg Assess w/Figures,2021-01-20,4B,0.0,,Liberty Harbor,no,not on city list,,False
+2020008016,21801-4.01,400 Claremont Ave,2020,73550000,43500000,0.409,Settle - Reg Assess w/Figures,2022-02-03,4A,631.0,2022.0,Route 440 - Culver,no,not on city list,,False
+2021005751,21801-4.01,400 Claremont Avenue,2021,73550000,0,,Settle - Comp Dismiss W/O Figures,2022-02-03,4A,631.0,2022.0,Route 440 - Culver,no,not on city list,,False
+2020013339,2203-30,209 HANCOCK AVE.,2020,498900,0,,Complaint Withdrawn,2025-01-09,2,3.0,1933.0,,no,not on city list,,False
+2022009869,2203-30,209 HANCOCK AVE.,2022,498900,0,,Complaint Withdrawn,2025-01-09,2,3.0,1933.0,,no,not on city list,,False
+2023008966,2203-30,209 HANCOCK AVE.,2023,498900,0,,Complaint Withdrawn,2025-01-09,2,3.0,1933.0,,no,not on city list,,False
+2017011717,2203-41,86 SOUTH STREET,2017,140000,0,,Complaint Withdrawn,2021-03-11,4C,6.0,1900.0,,no,not on city list,,False
+2017011717,2203-42,88-90 SOUTH STREET,2017,110000,0,,Complaint Withdrawn,2021-03-11,2,4.0,1900.0,,no,not on city list,,False
+2018009064,22101-18,331 West Side Ave.,2018,1565200,0,,Complaint Withdrawn,2022-02-23,4A,0.0,1928.0,West Side Ave,no,not on city list,,False
+2019000077,22101-18,331 West Side Ave,2019,1565200,0,,Complaint Withdrawn,2022-02-23,4A,0.0,1928.0,West Side Ave,no,not on city list,,False
+2021004349,22101-18,331 West Side Ave.,2021,1565200,0,,Complaint Withdrawn,2022-02-23,4A,0.0,1928.0,West Side Ave,no,not on city list,,False
+2015014126,22101-24,180 Culver Avenue,2015,55000,55000,,Settle - Reg Assess w/Figures,2021-06-11,4A,0.0,1990.0,Route 440 - Culver,no,not on city list,,False
+2016012655,22101-24,180 Culver Avenue,2016,55000,50000,0.091,Settle - Reg Assess w/Figures & Freeze Act,2021-06-11,4A,0.0,1990.0,Route 440 - Culver,no,not on city list,,False
+2018009197,22103-20,40 CARBON PL.,2018,1447100,0,,Complaint Withdrawn,2022-08-22,4A,0.0,,Route 440 - Culver,no,not on city list,,False
+2019008010,22103-20,40 CARBON PL.,2019,1447100,0,,Complaint Withdrawn,2022-08-22,4A,0.0,,Route 440 - Culver,no,not on city list,,False
+2020013551,22604-1,318 M.L. KING DRIVE,2020,521400,0,,Complaint Withdrawn,2024-01-22,4A,0.0,1907.0,Jackson Hill,no,not on city list,,False
+2021012039,22604-1,318 M.L. KING DRIVE,2021,521400,0,,Complaint Withdrawn,2024-01-22,4A,0.0,1907.0,Jackson Hill,no,not on city list,,False
+2024009510,22801-1,37 COLLEGE DRIVE,2024,10829000,13750000,,Settle - Reg Assess w/Figures,,4C,160.0,1953.0,,no,not on city list,,False
+2024009511,22802-55,30 COLLEGE DRIVE,2024,10829000,13750000,,Settle - Reg Assess w/Figures,,4C,160.0,1953.0,,no,not on city list,,False
+2018013814,2301-31,49 South Street,2018,493600,0,,Complaint Withdrawn,2022-01-27,4A,2.0,1910.0,,no,not on city list,,False
+2019009730,2301-31,49 South Street,2019,493600,0,,Complaint Withdrawn,2022-01-27,4A,2.0,1910.0,,no,not on city list,,False
+2020011061,2301-31,49 South Street,2020,493600,0,,Complaint Withdrawn,2022-01-27,4A,2.0,1910.0,,no,not on city list,,False
+2021011194,2301-31,49 South Street,2021,493600,0,,Complaint Withdrawn,2022-01-27,4A,2.0,1910.0,,no,not on city list,,False
+2019011958,2301-45,245 WEBSTER AVENUE,2019,727100,0,,Complaint Withdrawn,2023-07-19,2,2.0,1984.0,,no,not on city list,,False
+2023008901,2304-19,585 PALISADE AVE.,2023,746300,0,,Complaint Withdrawn,2024-04-22,2,2.0,1940.0,,no,not on city list,,False
+2020008891,2305-50,501 PALISADE AVE.,2020,2200000,0,,Complaint Withdrawn,2024-12-12,2,3.0,1900.0,,no,not on city list,,False
+2016012654,23103-2,217 MYRTLE AVE,2016,67900,60000,0.116,Settle - Reg Assess w/Figures & Freeze Act,2022-02-18,2,2.0,1887.0,,no,not on city list,,False
+2019012843,23402-39,226 WEGMAN PKWY,2019,320600,0,,Complaint Withdrawn,2023-11-02,2,2.0,1909.0,,no,not on city list,,False
+2016012573,23501-14,61 BOSTWICK AVE,2016,140000,0,,Complaint Withdrawn,2021-11-09,2,2.0,2004.0,,no,not on city list,,False
+2016012627,23501-22,43 BOSTWICK AVE,2016,110000,90000,0.182,Settle - Reg Assess w/Figures & Freeze Act,2021-12-16,2,2.0,2004.0,,no,not on city list,,False
+2017012809,23905-15,303 STEGMAN PKWY,2017,124000,111500,0.101,Settle - Reg Assess w/Figures,2023-11-30,2,3.0,1927.0,,no,not on city list,,False
+2018013970,2404-7,350 OGDEN AVE.,2018,1223000,0,,Complaint Withdrawn,2022-06-09,2,2.0,1999.0,,no,not on city list,,False
+2019007888,2404-7,350 OGDEN AVE.,2019,1223000,0,,Complaint Withdrawn,2022-06-09,2,2.0,1999.0,,no,not on city list,,False
+2019012846,24103-60,60 Stegman St,2019,457000,0,,Complaint Withdrawn,2023-07-26,2,2.0,2001.0,,no,not on city list,,False
+2020012828,2501-21,101 TERRACE AVE,2020,343600,0,,Complaint Withdrawn,2024-10-21,2,0.0,,,no,not on city list,,False
+2022009777,2501-21,101 TERRACE AVE.,2022,343600,0,,Complaint Withdrawn,2024-10-21,2,0.0,,,no,not on city list,,False
+2023008596,2501-21,101 TERRACE AVE,2023,343600,0,,Complaint Withdrawn,2024-10-21,2,0.0,,,no,not on city list,,False
+2023009043,25402-19,259 Van Nostrand Ave,2023,6826200,0,,Complaint Withdrawn,2025-11-06,15F,0.0,1959.0,,no,not on city list,,False
+2024000548,25402-19,259 Van Nostrand Ave,2024,6826200,0,,Complaint Withdrawn,2025-11-06,15F,0.0,1959.0,,no,not on city list,,False
+2025000658,25402-19,259 Van Nostrand Ave,2025,6826200,0,,Complaint Withdrawn,2025-11-06,15F,0.0,1959.0,,no,not on city list,,False
+2017011012,25601-14,165 Armstrong Ave,2017,97000,65000,0.33,Settle - Reg Assess w/Figures,2021-06-11,2,2.0,1912.0,,no,not on city list,,False
+2018008407,26101-1.01,440 Route 440,2018,36271700,0,,Settle - Comp Dismiss W/O Figures,2022-02-18,4A,0.0,1997.0,,no,not on city list,,False
+2019002834,26101-1.01,440 Route 440,2019,36271700,0,,Settle - Comp Dismiss W/O Figures,2022-02-18,4A,0.0,1997.0,,no,not on city list,,False
+2020001374,26101-1.01,440 Route 440,2020,36271700,35000000,0.035,Settle - Reg Assess w/Figures,2022-02-18,4A,0.0,1997.0,,no,not on city list,,False
+2021004966,26101-1.01,440 Route 440,2021,36271700,35000000,0.035,Settle - Reg Assess w/Figures,2022-02-18,4A,0.0,1997.0,,no,not on city list,,False
+2025010310,26201-35,139 Mc Adoo Ave.,2025,437600,0,,Settle - Reg Assess w/Figures,2026-08-20,2,4.0,1925.0,,no,not on city list,,False
+2025010310,26201-35,139 Mc Adoo Ave.,2025,437600,0,,Settle - Reg Assess w/Figures,2026-08-20,2,4.0,1925.0,,no,not on city list,,False
+2018013900,26201-75,138 Terhune Avenue,2018,241800,0,,Complaint Withdrawn,2022-04-26,2,2.0,1923.0,,no,not on city list,,False
+2019011016,26201-75,138 Terhune Avenue,2019,241800,0,,Complaint Withdrawn,2022-04-26,2,2.0,1923.0,,no,not on city list,,False
+2016012630,26402-31,102 STEVENS AVE.,2016,115000,0,,Complaint Withdrawn,2021-11-05,2,2.0,2004.0,,no,not on city list,,False
+2019012838,26406-27,134 WADE ST,2019,274800,0,,Complaint Withdrawn,2023-10-10,2,2.0,1918.0,,no,not on city list,,False
+2016012651,26502-22,23 STEVENS AVE.,2016,53000,0,,Complaint Withdrawn,2021-10-06,2,2.0,1894.0,,no,not on city list,,False
+2017011016,26901-7,109 Mc Adoo Ave,2017,65000,46100,0.291,Settle - Reg Assess w/Figures,2021-11-29,2,2.0,1897.0,,no,not on city list,,False
+2016012462,27001-22,1808 KENNEDY BLVD.,2016,105200,85000,0.192,Settle - Reg Assess w/Figures & Freeze Act,2021-12-16,2,1.0,1880.0,,no,not on city list,,False
+2018013437,2702-34,234 GRIFFITH,2018,408000,0,,Dismissed without prejudice,2021-11-19,2,2.0,1900.0,,no,not on city list,,False
+2016012635,27201-27,274 CHAPEL AVE.,2016,115000,0,,Complaint Withdrawn,2021-10-07,2,2.0,2006.0,,no,not on city list,,False
+2019012835,27204-23,46 New St,2019,222600,0,,Complaint Withdrawn,2023-10-10,2,2.0,1911.0,,no,not on city list,,False
+2020013368,27204-23,46 NEW ST,2020,222600,0,,Complaint Withdrawn,2023-10-10,2,2.0,1911.0,,no,not on city list,,False
+2016012620,27806-10,3 OAKDALE RD.,2016,141600,68800,0.514,Settle - Reg Assess w/Figures,2021-04-14,2,2.0,1961.0,,no,not on city list,,False
+2017012708,27806-10,3 OAKDALE RD.,2017,141600,80500,0.431,Settle - Reg Assess w/Figures,2021-04-14,2,2.0,1961.0,,no,not on city list,,False
+2016011023,28004-17,129 Greenville Avenue,2016,130000,107300,0.175,Settle - Reg Assess w/Figures,2021-06-11,2,2.0,1907.0,,no,not on city list,,False
+2017011109,28004-17,129 Greenville Avenue,2017,130000,90000,0.308,Settle - Reg Assess w/Figures,2021-06-11,2,2.0,1907.0,,no,not on city list,,False
+2018013548,28101-57,1742 Kennedy Boulevard,2018,983700,0,,Dismissed without prejudice,2022-02-18,4A,0.0,1920.0,,no,not on city list,,False
+2018013548,28101-57,1742 Kennedy Boulevard,2018,983700,0,,Dismissed without prejudice,2022-02-18,4A,0.0,1920.0,,no,not on city list,,False
+2018013548,28101-58,1750 Kennedy Boulevard,2018,277600,0,,Dismissed without prejudice,2022-02-18,4A,0.0,,,no,not on city list,,False
+2018013548,28101-58,1750 Kennedy Boulevard,2018,277600,0,,Dismissed without prejudice,2022-02-18,4A,0.0,,,no,not on city list,,False
+2016012591,28302-16,81 SYCAMORE RD,2016,128200,108000,0.158,Settle - Reg Assess w/Figures & Freeze Act,2023-04-18,2,2.0,1963.0,,no,not on city list,,False
+2017012700,28603-5,71 GREENVILLE AVE,2017,100000,87000,0.13,Settle - Reg Assess w/Figures,2023-08-16,2,2.0,2003.0,,no,not on city list,,False
+2021000018,28701-37,112 LINDEN AVE,2020,303600,0,,Complaint Withdrawn,2025-11-06,2,2.0,1885.0,,no,not on city list,,False
+2020010445,28802-46,206-208 OCEAN AVE.,2020,168100,0,,Dismissed without prejudice,2024-07-03,4A,0.0,,Ocean Avenue South,no,not on city list,,False
+2022009134,28802-46,206-208 OCEAN AVE.,2022,168100,0,,Dismissed without prejudice,2024-07-03,4A,0.0,,Ocean Avenue South,no,not on city list,,False
+2023008433,28802-46,206-208 OCEAN AVE.,2023,168100,0,,Dismissed without prejudice,2024-07-03,4A,0.0,,Ocean Avenue South,no,not on city list,,False
+2020010445,28802-47,210 OCEAN AVE.,2020,472400,0,,Dismissed without prejudice,2024-07-03,4A,3.0,,Ocean Avenue South,no,not on city list,,False
+2021011010,28802-47,210 OCEAN AVE.,2021,472400,0,,Dismissed without prejudice,2024-07-03,4A,3.0,,Ocean Avenue South,no,not on city list,,False
+2022009134,28802-47,210 OCEAN AVE.,2022,472400,0,,Dismissed without prejudice,2024-07-03,4A,3.0,,Ocean Avenue South,no,not on city list,,False
+2023008433,28802-47,210 OCEAN AVE.,2023,472400,0,,Dismissed without prejudice,2024-07-03,4A,3.0,,Ocean Avenue South,no,not on city list,,False
+2018013886,28902-33,34 Danforth Avenue,2018,303400,0,,Complaint Withdrawn,2022-04-26,2,2.0,1924.0,,no,not on city list,,False
+2019011399,28902-33,34 Danforth Avenue,2019,303400,0,,Complaint Withdrawn,2022-04-26,2,2.0,1924.0,,no,not on city list,,False
+2016012648,28902-8,17 CATOR AVE.,2016,127600,102000,0.201,Settle - Reg Assess w/Figures & Freeze Act,2022-03-17,2,0.0,1945.0,,no,not on city list,,False
+2020007303,29504-17,343 PRINCETON AVE,2020,1022100,0,,Complaint Withdrawn,2024-09-27,4A,4.0,1900.0,,no,not on city list,,False
+2023009524,29902-8,87 PAMRAPO AVE,2023,665300,0,,Dismissed without prejudice,2024-04-22,2,2.0,2017.0,,no,not on city list,,False
+2020012809,30002-3,92 Old Bergen Road,2020,1177600,0,,Complaint Withdrawn,2021-06-23,4A,0.0,1933.0,,no,not on city list,,False
+2018013614,30002-8,77 Ocean Avenue,2018,677400,0,,Dismissed without prejudice,2022-02-18,4A,2.0,1905.0,Ocean Avenue South,no,not on city list,,False
+2019009859,30002-8,77 Ocean Avenue,2019,677400,0,,Dismissed without prejudice,2022-02-18,4A,2.0,1905.0,Ocean Avenue South,no,not on city list,,False
+2021000005,301-13,653 LIBERTY ST,2020,799700,0,,Complaint Withdrawn,2025-11-17,2,2.0,1925.0,,no,not on city list,,False
+2021011875,30202-1,119 MERRITT ST.,2021,1092900,0,,Complaint Withdrawn,2022-05-06,4A,0.0,,,no,not on city list,,False
+2022000135,30202-1,119 MERRITT ST.,2022,1092900,0,,Complaint Withdrawn,2022-05-06,4A,0.0,,,no,not on city list,,False
+2018009195,3203-1,34 NEW COUNTY ROAD,2018,1548800,0,,Complaint Withdrawn,2022-09-28,4B,0.0,,,no,not on city list,,False
+2019007998,3203-1,34 NEW COUNTY ROAD,2019,1548800,0,,Complaint Withdrawn,2022-09-28,4B,0.0,,,no,not on city list,,False
+2018009002,3302-1,516 Tonnele Ave.,2018,1012400,0,,Settle - Comp Dismiss W/O Figures,2023-04-06,4A,0.0,,,no,not on city list,,False
+2019000698,3302-1,516 Tonnele Ave.,2019,1012400,853600,0.157,Settle - Reg Assess w/Figures,2023-04-06,4A,0.0,,,no,not on city list,,False
+2020004779,3302-1,516 Tonnele,2020,1012400,776000,0.234,Settle - Reg Assess w/Figures,2023-04-06,4A,0.0,,,no,not on city list,,False
+2021004496,3302-1,516 Tonnele,2021,1012400,0,,Settle - Comp Dismiss W/O Figures,2023-04-10,4A,0.0,,,no,not on city list,,False
+2017011719,3401-37,360 Liberty Avenue,2017,140000,130000,0.071,Settle - Reg Assess w/Figures,2022-08-08,2,2.0,1989.0,,no,not on city list,,False
+2020013306,3601-67,200 HUTTON ST.,2020,425400,0,,Complaint Withdrawn,2024-10-30,2,2.0,1890.0,,no,not on city list,,False
+2022009778,3601-67,200 HUTTON ST.,2022,425400,0,,Complaint Withdrawn,2024-10-30,2,2.0,1890.0,,no,not on city list,,False
+2023008597,3601-67,200 HUTTON ST,2023,425400,0,,Complaint Withdrawn,2024-10-30,2,2.0,1890.0,,no,not on city list,,False
+2020013326,3602-16,193 HUTTON ST.,2020,719900,0,,Complaint Withdrawn,2024-08-06,2,2.0,2004.0,,no,not on city list,,False
+2021011405,3602-16,193 HUTTON ST,2021,719900,0,,Complaint Withdrawn,2024-08-06,2,2.0,2004.0,,no,not on city list,,False
+2022009755,3602-16,193 HUTTON ST,2022,719900,0,,Complaint Withdrawn,2024-08-06,2,2.0,2004.0,,no,not on city list,,False
+2023008944,3602-16,193 HUTTON ST,2023,719900,0,,Complaint Withdrawn,2024-08-06,2,2.0,2004.0,,no,not on city list,,False
+2020013328,3702-10,141 HUTTON ST.,2020,532800,0,,Settle - Comp Dismiss W/O Figures,2025-01-09,2,2.0,1890.0,,no,not on city list,,False
+2022009769,3702-10,141 HUTTON ST,2022,863600,2104600,,Settle - Reg Assess w/Figures,2025-01-09,2,2.0,1890.0,,no,not on city list,,False
+2022009769,3702-10,141 HUTTON ST,2022,863600,800000,0.074,Settle - Reg Assess w/Figures,2025-01-09,2,2.0,1890.0,,no,not on city list,,False
+2023008942,3702-10,141 HUTTON ST.,2023,863600,2104600,,Settle - Reg Assess w/Figures & Freeze Act,2025-01-09,2,2.0,1890.0,,no,not on city list,,False
+2023008942,3702-10,141 HUTTON ST.,2023,863600,800000,0.074,Settle - Reg Assess w/Figures & Freeze Act,2025-01-09,2,2.0,1890.0,,no,not on city list,,False
+2020013327,3703-34,112 HUTTON ST,2020,533400,0,,Complaint Withdrawn,2024-09-25,2,3.0,1905.0,,no,not on city list,,False
+2021011387,3703-34,112 HUTTON ST,2021,533400,0,,Complaint Withdrawn,2024-09-25,2,3.0,1905.0,,no,not on city list,,False
+2022009754,3703-34,112 HUTTON ST,2022,533400,0,,Complaint Withdrawn,2024-09-25,2,3.0,1905.0,,no,not on city list,,False
+2023008940,3703-34,112 HUTTON ST.,2023,533400,0,,Complaint Withdrawn,2024-09-25,2,3.0,1905.0,,no,not on city list,,False
+2023009906,3804-13.01,"151 Webster Avenue, Unit #102",2023,809500,0,,Complaint Withdrawn,2025-01-09,2,6.0,2022.0,,no,not on city list,,False
+2018013436,4402-9,43 MANHATTAN AVE,2018,670700,0,,Dismissed without prejudice,2021-11-19,2,2.0,2010.0,,no,not on city list,,False
+2023008900,4501-28,77 WEBSTER AVE.,2023,750300,0,,Complaint Withdrawn,2024-04-05,2,2.0,2001.0,,no,not on city list,,False
+2018008828,4503-18,187 NEW YORK AVENUE,2018,2206400,1800000,0.184,Settle - Reg Assess w/Figures,2023-10-23,4B,0.0,1940.0,,no,not on city list,,False
+2019003020,4503-18,187 NEW YORK AVENUE,2019,2206400,1800000,0.184,Settle - Reg Assess w/Figures,2023-10-23,4B,0.0,1940.0,,no,not on city list,,False
+2020001795,4503-18,187 NEW YORK AVENUE,2020,2206400,1700000,0.23,Settle - Reg Assess w/Figures,2023-10-23,4B,0.0,1940.0,,no,not on city list,,False
+2021001697,4503-18,187 New York Avenue,2021,2206400,1700000,0.23,Settle - Reg Assess w/Figures,2023-10-23,4B,0.0,1940.0,,no,not on city list,,False
+2022001490,4503-18,187 New York Avenue,2022,2206400,1700000,0.23,Settle - Reg Assess w/Figures,2023-10-23,4B,0.0,1940.0,,no,not on city list,,False
+2023001137,4503-18,187 NEW YORK AVENUE,2023,2206400,1500000,0.32,Settle - Reg Assess w/Figures,2023-10-23,4B,0.0,1940.0,,no,not on city list,,False
+2023003951,4504-1,122 NEW YORK AVE,2023,476300,0,,Complaint dismissed failure to pay filing fee,2023-04-21,2,9.0,2022.0,325 Palisade,no,not on city list,,False
+2023003951,4504-1,122 NEW YORK AVE,2023,476300,0,,Complaint dismissed failure to pay filing fee,2023-04-21,2,9.0,2022.0,325 Palisade,no,not on city list,,False
+2018013534,4601-19,217 Liberty Avenue,2018,551700,0,,Complaint Withdrawn,2022-02-03,2,4.0,1925.0,,no,not on city list,,False
+2019009863,4601-19,217 Liberty Avenue,2019,551700,0,,Complaint Withdrawn,2022-02-03,2,4.0,1925.0,,no,not on city list,,False
+2021009396,5007-19,48-50 RESERVOIR AVE,2021,310300,290000,0.065,Settle - Reg Assess w/Figures & Freeze Act,2022-03-17,2,32.0,,,no,not on city list,,False
+2023008867,501-2,1209 SUMMIT AVE,2023,441300,0,,Complaint Withdrawn,2025-02-07,2,44.0,,Summit Avenue,no,not on city list,,False
+2024008829,501-2,1209 SUMMIT AVE,2024,441300,0,,Complaint Withdrawn,2025-02-07,2,44.0,,Summit Avenue,no,not on city list,,False
+2020013325,5404-28,18 FLOYD ST.,2020,575300,0,,Complaint Withdrawn,2024-08-06,2,2.0,1905.0,,no,not on city list,,False
+2021011404,5404-28,18 FLOYD ST,2021,575300,0,,Complaint Withdrawn,2024-08-06,2,2.0,1905.0,,no,not on city list,,False
+2022009753,5404-28,18 FLOYD ST,2022,575300,0,,Complaint Withdrawn,2024-08-06,2,2.0,1905.0,,no,not on city list,,False
+2023008945,5404-28,18 FLOYD ST,2023,575300,0,,Complaint Withdrawn,2024-08-06,2,2.0,1905.0,,no,not on city list,,False
+2018013491,5601-10,120 Laidlaw Avenue,2018,661800,0,,Complaint Withdrawn,2024-05-21,2,2.0,1998.0,,no,not on city list,,False
+2019010885,5601-10,120 Laidlaw Avenue,2019,661800,0,,Complaint Withdrawn,2024-05-21,2,2.0,1998.0,,no,not on city list,,False
+2019000695,5901-9,55 JEFFERSON AVE.,2018,150100,0,,Complaint Withdrawn,2023-11-28,2,3.0,1900.0,,no,not on city list,,False
+2016012369,6002-10,854 Jersey Ave.,2016,861800,0,,Complaint Withdrawn,2021-12-13,4A,0.0,,Jersey Avenue Light Rail,no,not on city list,,False
+2017012237,6002-10,854 Jersey Ave.,2017,861800,0,,Complaint Withdrawn,2021-12-13,4A,0.0,,Jersey Avenue Light Rail,no,not on city list,,False
+2018008985,6102-1,660 GROVE ST.,2018,4882000,0,,Dismissed without prejudice,2022-03-04,4B,0.0,,Jersey Avenue Light Rail,no,not on city list,,False
+2019001586,6102-1,660 GROVE ST.,2019,4882000,0,,Dismissed without prejudice,2022-03-04,4B,0.0,,Jersey Avenue Light Rail,no,not on city list,,False
+2020001630,6102-1,660 GROVE ST.,2020,4882000,0,,Dismissed without prejudice,2022-03-04,4B,0.0,,Jersey Avenue Light Rail,no,not on city list,,False
+2020013336,6502-1,225 ST. PAULS AVE.,2020,481600,414100,0.14,Settle - Reg Assess w/Figures,2025-01-09,2,271.0,,St. John's,no,not on city list,,False
+2020013334,6502-1,225 ST. PAULS AVE.,2020,258400,0,,Complaint Withdrawn,2024-08-06,2,271.0,,St. John's,no,not on city list,,False
+2021011680,6502-1,225 ST.PAULS AVE.,2021,481600,414100,0.14,Settle - Reg Assess w/Figures,2025-01-09,2,271.0,,St. John's,no,not on city list,,False
+2021011683,6502-1,225 ST. PAULS AVE.,2021,258400,0,,Complaint Withdrawn,2024-08-06,2,271.0,,St. John's,no,not on city list,,False
+2022009779,6502-1,225 ST. PAULS AVE.,2022,481600,414100,0.14,Settle - Reg Assess w/Figures & Freeze Act,2025-01-09,2,271.0,,St. John's,no,not on city list,,False
+2020013333,6502-2,201 ST. PAULS AVE.,2020,270300,0,,Complaint Withdrawn,2024-08-06,2,303.0,,St. John's,no,not on city list,,False
+2021011690,6502-2,201 ST. PAULS AVE.,2021,270300,0,,Complaint Withdrawn,2024-08-06,2,303.0,,St. John's,no,not on city list,,False
+2021000072,7104-1,608 Grove ST,2020,629700,0,,Complaint Withdrawn,2023-08-09,4A,1.0,,Jersey Avenue Light Rail,no,not on city list,,False
+2021004410,7105-7,201 Fifteenth St.,2021,1960000,1960000,,Settle - Reg Assess w/Figures,2026-02-20,2,3.0,1890.0,Jersey Avenue Light Rail,no,not on city list,,False
+2022000823,7105-7,201 Fifteenth St.,2022,1960000,1750000,0.107,Settle - Reg Assess w/Figures,2026-02-20,2,3.0,1890.0,Jersey Avenue Light Rail,no,not on city list,,False
+2023004821,7105-7,201 Fifteenth St.,2023,1960000,1650000,0.158,Settle - Reg Assess w/Figures,2026-02-20,2,3.0,1890.0,Jersey Avenue Light Rail,no,not on city list,,False
+2024000659,7105-7,201 Fifteenth St.,2024,1960000,1650000,0.158,Settle - Reg Assess w/Figures,2026-02-20,2,3.0,1890.0,Jersey Avenue Light Rail,no,not on city list,,False
+2025001488,7105-7,201 Fifteenth St.,2025,1960000,1550000,0.209,Settle - Reg Assess w/Figures & Freeze Act,2026-02-20,2,3.0,1890.0,Jersey Avenue Light Rail,no,not on city list,,False
+2023004452,7302-16,110 River Drive,2023,135100000,135100000,,Settle - Reg Assess w/Figures,2023-07-31,4C,358.0,2009.0,Newport,no,not on city list,,False
+2018013859,7302-17,1 Shore Lane,2018,869200,0,,Dismissed without prejudice,2025-03-24,2,2.0,2008.0,Newport,no,not on city list,,False
+2019011071,7302-17,1 Shore Lane,2019,869200,0,,Dismissed without prejudice,2025-03-24,2,2.0,2008.0,Newport,no,not on city list,,False
+2021010125,7302-21,20 NEWPORT PARKWAY,2021,1047800,0,,Complaint Withdrawn,2022-11-16,2,3.0,,Newport,no,not on city list,,False
+2014015692,7302-45,31 River Ct,2013,29442600,0,,Complaint Withdrawn,2021-04-30,4A,444.0,1997.0,Newport,no,not on city list,,False
+2014015694,7302-45,31 River Ct,2014,29442600,0,,Complaint Withdrawn,2021-04-30,4A,444.0,1997.0,Newport,no,not on city list,,False
+2015013969,7302-45,31 River Court,2015,30194000,0,,Complaint Withdrawn,2021-04-30,4A,444.0,1997.0,Newport,no,not on city list,,False
+2018013856,7302-45,31 River Court,2018,174443000,160000000,0.083,Settle - Reg Assess w/Figures,2021-03-04,4A,444.0,1997.0,Newport,no,not on city list,,False
+2019002901,7302-45,31 River Court,2019,174443000,160000000,0.083,Settle - Reg Assess w/Figures,2021-03-04,4A,444.0,1997.0,Newport,no,not on city list,,False
+2020008048,7302-45,31 River Court,2020,174443000,160000000,0.083,Settle - Reg Assess w/Figures,2021-03-04,4A,444.0,1997.0,Newport,no,not on city list,,False
+2021007484,7302-45,31 River Court,2021,160000000,0,,Complaint Withdrawn,2023-12-22,4A,444.0,1997.0,Newport,no,not on city list,,False
+2022010274,7302-45,31 River Court,2022,160000000,0,,Complaint Withdrawn,2023-12-22,4A,444.0,1997.0,Newport,no,not on city list,,False
+2018013857,7302-46,1 River Court,2018,140152600,0,,Dismissed without prejudice,2025-03-24,4C,346.0,1998.0,Newport,no,not on city list,,False
+2022006241,7302-9,75 PARK LANE SOUTH,2022,1975300,0,,Complaint Withdrawn,2026-02-20,2,358.0,,Newport,no,not on city list,,False
+2018013887,7302.02-4,45 River Drive South,2018,487100,420000,0.138,Settle - Reg Assess w/Figures,2021-12-22,2,443.0,,Newport,no,not on city list,,False
+2018013668,7302.02-4,45 River Drive South,2018,466200,0,,Complaint Withdrawn,2022-02-03,2,443.0,,Newport,no,not on city list,,False
+2018013397,7302.02-4,"45 River Drive South, 106",2018,744700,0,,Motion - Dismiss Non-Appear Lack of Prosec,2021-01-14,2,443.0,,Newport,no,not on city list,,False
+2018013667,7302.02-4,45 River Drive South,2018,632700,0,,Complaint Withdrawn,2022-05-16,2,443.0,,Newport,no,not on city list,,False
+2018013667,7302.02-4,45 River Drive South,2018,860100,0,,Complaint Withdrawn,2022-05-16,2,443.0,,Newport,no,not on city list,,False
+2019009697,7302.02-4,45 River Drive South,2019,512700,420000,0.181,Settle - Reg Assess w/Figures,2021-12-22,2,443.0,,Newport,no,not on city list,,False
+2019009711,7302.02-4,45 River Drive South,2019,491200,0,,Complaint Withdrawn,2022-02-03,2,443.0,,Newport,no,not on city list,,False
+2019009707,7302.02-4,45 River Drive South,2019,632700,0,,Complaint Withdrawn,2022-05-30,2,443.0,,Newport,no,not on city list,,False
+2019009707,7302.02-4,45 River Drive South,2019,920900,0,,Complaint Withdrawn,2022-05-30,2,443.0,,Newport,no,not on city list,,False
+2020000898,7302.02-4,45 RIVER DR.SOUTH,2020,1313500,1100000,0.163,Settle - Reg Assess w/Figures,2024-03-19,2,443.0,,Newport,no,not on city list,,False
+2020012961,7302.02-4,45 River Drive South,2020,775000,775000,,Settle - Reg Assess w/Figures,2023-07-12,2,443.0,,Newport,no,not on city list,,False
+2020012965,7302.02-4,45 River Drive South,2020,510900,510900,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020012967,7302.02-4,45,2020,507500,507500,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020012968,7302.02-4,45 River Drive South,2020,902500,866133,0.04,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020012970,7302.02-4,45 River Drive South,2020,545900,545900,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020012971,7302.02-4,45 River Drive South,2020,630100,630100,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020012973,7302.02-4,45 River Drive South,2020,623800,623800,,Settle - Reg Assess w/Figures,2023-07-12,2,443.0,,Newport,no,not on city list,,False
+2020012981,7302.02-4,45,2020,838500,838500,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020012984,7302.02-4,45 River Drive South,2020,621600,621600,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020012991,7302.02-4,45 River Drive South,2020,877000,866133,0.012,Settle - Reg Assess w/Figures,2023-07-12,2,443.0,,Newport,no,not on city list,,False
+2020013004,7302.02-4,45 River Drive South,2020,606000,593577,0.02,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020013005,7302.02-4,45 River Drive South,2020,668400,666713,0.003,Settle - Reg Assess w/Figures,2023-07-14,2,443.0,,Newport,no,not on city list,,False
+2020013007,7302.02-4,45 River Drive South,2020,546800,546800,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020013009,7302.02-4,45 River Drive South,2020,491700,491700,,Settle - Reg Assess w/Figures,2023-07-17,2,443.0,,Newport,no,not on city list,,False
+2020013010,7302.02-4,45 River Drive South,2020,563900,563900,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020013011,7302.02-4,45 River Drive South,2020,851900,851900,,Settle - Reg Assess w/Figures,2023-07-12,2,443.0,,Newport,no,not on city list,,False
+2020013012,7302.02-4,45 River Drive South,2020,841900,841900,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020013013,7302.02-4,45 River Drive South,2020,835000,835000,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020013014,7302.02-4,45 River Drive South,2020,715500,672590,0.06,Settle - Reg Assess w/Figures,2023-07-17,2,443.0,,Newport,no,not on city list,,False
+2020013022,7302.02-4,45 River Drive South,2020,850000,850000,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020013023,7302.02-4,45 River Drive South,2020,609300,593577,0.026,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020013036,7302.02-4,45 River Drive South,2020,549800,516488,0.061,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020013047,7302.02-4,45 River Drive South,2020,644800,644800,,Settle - Reg Assess w/Figures,2023-07-12,2,443.0,,Newport,no,not on city list,,False
+2020013049,7302.02-4,45 River Drive South,2020,525900,525900,,Settle - Reg Assess w/Figures,2023-07-12,2,443.0,,Newport,no,not on city list,,False
+2020013052,7302.02-4,45 River Drive South,2020,911400,866133,0.05,Settle - Reg Assess w/Figures,2023-07-12,2,443.0,,Newport,no,not on city list,,False
+2020013055,7302.02-4,45 River Drive South,2020,850800,850800,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020013061,7302.02-4,45 River Drive South,2020,651900,651900,,Settle - Reg Assess w/Figures,2023-07-13,2,443.0,,Newport,no,not on city list,,False
+2020012758,7302.02-4,45 River Drive South,2020,561900,561900,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012761,7302.02-4,45 River Drive South,2020,553700,531300,0.04,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012762,7302.02-4,45 River Drive South,2020,775000,775000,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012763,7302.02-4,45 River Drive South,2020,851900,851900,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012764,7302.02-4,45 River Drive South,2020,797600,797600,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012766,7302.02-4,45 River Drive South,2020,851900,851900,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012881,7302.02-4,45 River Drive South,2020,1037600,1037600,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012883,7302.02-4,45 River Drive South,2020,630100,630100,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012885,7302.02-4,45 River Drive South,2020,545900,545900,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012886,7302.02-4,45 River Drive South,2020,880500,866100,0.016,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012887,7302.02-4,45 River Drive South,2020,499900,499900,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012888,7302.02-4,45 River Drive South,2020,491700,491700,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012898,7302.02-4,45 River Drive South,2020,844300,844300,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012899,7302.02-4,45 River Drive South,2020,651800,651800,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012900,7302.02-4,45 River Drive South,2020,623200,623200,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012904,7302.02-4,45 River Drive South,2020,583800,583800,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012906,7302.02-4,45 River Drive South,2020,775000,775000,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012908,7302.02-4,45 River Drive South,2020,911400,866100,0.05,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012913,7302.02-4,45 River Drive South,2020,850800,850800,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012916,7302.02-4,45 River Drive South,2020,563900,563900,,Settle - Reg Assess w/Figures,2022-08-04,2,443.0,,Newport,no,not on city list,,False
+2020012884,7302.02-4,45 River Drive South,2020,670000,663400,0.01,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020012896,7302.02-4,45 River Drive South,2020,545500,513900,0.058,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020012897,7302.02-4,45 River Drive South,2020,934600,866100,0.073,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020012902,7302.02-4,45 River Drive South,2020,675300,672600,0.004,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020012905,7302.02-4,45 River Drive South,2020,900600,866100,0.038,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020012909,7302.02-4,45 River Drive South,2020,691700,655600,0.052,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020012912,7302.02-4,45 River Drive South,2020,696700,660800,0.052,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020012917,7302.02-4,45 River Drive South,2020,897400,866100,0.035,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020012976,7302.02-4,45 River Drive South,2020,530100,513900,0.031,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020012986,7302.02-4,45 River Drive South,2020,900600,866100,0.038,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020013008,7302.02-4,45 River Drive South,2020,697300,672600,0.035,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020013015,7302.02-4,45 River Drive South,2020,543100,516500,0.049,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020013019,7302.02-4,45 River Drive South,2020,673700,672600,0.002,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2020013021,7302.02-4,45 River Drive South,2020,561300,547400,0.025,Settle - Reg Assess w/Figures,2022-09-23,2,443.0,,Newport,no,not on city list,,False
+2021002231,7302.02-4,45 RIVER DR.SOUTH,2021,1313500,1100000,0.163,Settle - Reg Assess w/Figures,2024-03-19,2,443.0,,Newport,no,not on city list,,False
+2022000781,7302.02-4,45 RIVER DR.SOUTH	,2022,1313500,1052800,0.198,Settle - Reg Assess w/Figures,2024-03-19,2,443.0,,Newport,no,not on city list,,False
+2023000417,7302.02-4,45 RIVER DR.SOUTH	,2023,1313500,1052800,0.198,Settle - Reg Assess w/Figures,2024-03-19,2,443.0,,Newport,no,not on city list,,False
+2019002919,7302.02-6,25 River Drive South,2019,183807800,183807800,,Settle - Reg Assess w/Figures,2023-12-26,4A,336.0,1989.0,Newport,no,not controlled (A(3) exempt),2019.0,True
+2020008053,7302.02-6,25 River Drive South,2020,183807800,140000000,0.238,Settle - Reg Assess w/Figures,2023-12-26,4A,336.0,1989.0,Newport,no,not controlled (A(3) exempt),2019.0,True
+2021007502,7302.02-6,25 River Drive South,2021,183807800,140000000,0.238,Settle - Reg Assess w/Figures,2024-01-10,4A,336.0,1989.0,Newport,no,not controlled (A(3) exempt),2019.0,True
+2022005354,7302.02-6,25 River Drive,2022,183807800,140000000,0.238,Settle - Reg Assess w/Figures,2024-01-10,4A,336.0,1989.0,Newport,no,not controlled (A(3) exempt),2019.0,True
+2023004461,7302.02-6,25 River Drive,2023,183807800,140000000,0.238,Settle - Reg Assess w/Figures,2024-01-10,4A,336.0,1989.0,Newport,no,not controlled (A(3) exempt),2019.0,True
+2018013775,7302.02-7,100 Town Square Place,2018,15066000,0,,Dismissed without prejudice,2025-03-27,4A,0.0,1989.0,Newport,no,not on city list,,False
+2019000061,7302.02-7,100 Town Square Place,2018,15066000,0,,Dismissed without prejudice,2025-03-27,4A,0.0,1989.0,Newport,no,not on city list,,False
+2019002925,7302.02-7,100 Town Square Place,2019,15066000,0,,Dismissed without prejudice,2025-03-27,4A,0.0,1989.0,Newport,no,not on city list,,False
+2020008058,7302.02-7,100 Town Square Place,2020,20282800,0,,Dismissed without prejudice,2025-03-27,4A,0.0,1989.0,Newport,no,not on city list,,False
+2021007503,7302.02-7,100 Town Square Place,2021,20282800,0,,Dismissed without prejudice,2025-03-27,4A,0.0,1989.0,Newport,no,not on city list,,False
+2020000922,7604-12,902 NEWARK AVE.,2020,367800,0,,Complaint Withdrawn,2023-10-23,4A,0.0,,,no,not on city list,,False
+2021000856,7604-12,902 NEWARK AVE.,2021,367800,0,,Complaint Withdrawn,2023-10-23,4A,0.0,,,no,not on city list,,False
+2018008725,7701-3,888 Newark Ave.,2018,876900,0,,Complaint Withdrawn,2023-10-23,4B,0.0,1960.0,,no,not on city list,,False
+2018008725,7701-3,88 Newark Ave.,2018,24065800,0,,Complaint Withdrawn,2023-10-23,4B,0.0,1960.0,,no,not on city list,,False
+2019002279,7701-3,888 Newark Ave.,2019,876900,0,,Complaint Withdrawn,2023-10-23,4B,0.0,1960.0,,no,not on city list,,False
+2019002279,7701-3,88 Newark Ave.,2019,24065800,0,,Complaint Withdrawn,2023-10-23,4B,0.0,1960.0,,no,not on city list,,False
+2020000922,7701-3,888 NEWARK AVE.,2020,876900,0,,Complaint Withdrawn,2023-10-23,4B,0.0,1960.0,,no,not on city list,,False
+2020000922,7701-3,888 NEWARK AVE.,2020,24065800,0,,Complaint Withdrawn,2023-10-23,4B,0.0,1960.0,,no,not on city list,,False
+2021000856,7701-3,888 NEWARK AVE.,2021,876900,0,,Complaint Withdrawn,2023-10-23,4B,0.0,1960.0,,no,not on city list,,False
+2021000856,7701-3,888 NEWARK AVE.,2021,24065800,0,,Complaint Withdrawn,2023-10-23,4B,0.0,1960.0,,no,not on city list,,False
+2022002305,7701-3,888 NEWARK AVE.,2022,24065800,0,,Complaint Withdrawn,,4B,0.0,1960.0,,no,not on city list,,False
+2023000894,7701-3,888 NEWARK AVE.	,2023,24065800,0,,Complaint Withdrawn,,4B,0.0,1960.0,,no,not on city list,,False
+2024004571,7701-3,888 NEWARK AVE.,2024,24065800,0,,Complaint Withdrawn,,4B,0.0,1960.0,,no,not on city list,,False
+2018013771,7804-21,790 Newark Ave.,2018,719800,619800,0.139,Settle - Reg Assess w/Figures,2021-07-13,4A,3.0,,Journal Square 2060,no,not on city list,,False
+2019010459,7804-21,790 Newark Ave.,2019,719800,519800,0.278,Settle - Reg Assess w/Figures & Freeze Act,2021-07-13,4A,3.0,,Journal Square 2060,no,not on city list,,False
+2021012515,7804-21,790 Newark Ave.,2021,719800,0,,Complaint Withdrawn,2023-10-24,4A,3.0,,Journal Square 2060,no,not on city list,,False
+2018012724,7805-12,135 VAN WINKLE AVE,2018,777900,0,,Settle - Comp Dismiss W/O Figures,2024-05-07,2,2.0,2005.0,,no,not on city list,,False
+2019010310,7805-12,135 VAN WINKLE AVE,2019,777900,683850,0.121,Settle - Reg Assess w/Figures,2024-05-07,2,2.0,2005.0,,no,not on city list,,False
+2020011893,7805-12,135 Van Winkle,2020,777900,668000,0.141,Settle - Reg Assess w/Figures,2024-05-07,2,2.0,2005.0,,no,not on city list,,False
+2021011382,7805-12,135 VAN WINKLE AVE,2021,777900,679700,0.126,Settle - Reg Assess w/Figures,2024-05-07,2,2.0,2005.0,,no,not on city list,,False
+2022009750,7805-12,135 VAN WINKLE AVE,2022,777900,679700,0.126,Settle - Reg Assess w/Figures,2024-05-07,2,2.0,2005.0,,no,not on city list,,False
+2023008941,7805-12,135 VAN WRINKLE AVE.,2023,777900,0,,Complaint Withdrawn,2026-06-03,2,2.0,2005.0,,no,not on city list,,False
+2023008941,7805-12,135 VAN WRINKLE AVE.,2023,777900,0,,Complaint Withdrawn,2026-06-03,2,2.0,2005.0,,no,not on city list,,False
+2018009021,7805-15,806 Newark Ave.,2018,1113500,1113500,,Settle - Reg Assess w/Figures,2021-09-29,4A,4.0,,Journal Square 2060,no,not on city list,,False
+2019000843,7805-15,806 Newark Ave,2019,1113500,1113500,,Settle - Reg Assess w/Figures,2021-09-29,4A,4.0,,Journal Square 2060,no,not on city list,,False
+2021004504,7805-15,806 Newark Ave,2021,1113500,936000,0.159,Settle - Reg Assess w/Figures,2021-09-29,4A,4.0,,Journal Square 2060,no,not on city list,,False
+2024009578,7807-22,25 SENATE PL.,2024,76472800,0,,Complaint Withdrawn,2026-02-12,1,0.0,2016.0,,no,not on city list,,False
+2018009023,8001-33,580-2 Summit Ave,2018,1407800,1407800,,Settle - Reg Assess w/Figures,2021-07-13,4A,4.0,1912.0,Journal Square 2060,no,not on city list,,False
+2019000104,8001-33,580-2 Summit Ave.,2019,1407800,1100000,0.219,Settle - Reg Assess w/Figures & Freeze Act,2021-07-13,4A,4.0,1912.0,Journal Square 2060,no,not on city list,,False
+2020013338,8001-5,651 NEWARK AVE.,2020,750800,615400,0.18,Settle - Reg Assess w/Figures & Freeze Act,2025-05-12,4A,2.0,,Journal Square 2060,no,not on city list,,False
+2022009858,8001-5,651 NEWARK AVE,2022,750800,611600,0.185,Settle - Reg Assess w/Figures,2025-05-12,4A,2.0,,Journal Square 2060,no,not on city list,,False
+2023008884,8001-5,651 NEWARK AVE,2023,750800,580400,0.227,Settle - Reg Assess w/Figures & Freeze Act,2025-05-12,4A,2.0,,Journal Square 2060,no,not on city list,,False
+2020013534,802-50,56 Poplar St,2020,518800,0,,Complaint Withdrawn,2026-02-19,2,2.0,1987.0,,no,not on city list,,False
+2019011959,803-50,1138 SUMMIT AVE,2019,186400,0,,Complaint Withdrawn,2023-10-25,2,7.0,,,no,not on city list,,False
+2023008522,804-22,9 Irving Street,2023,706400,0,,Order,2024-09-13,2,2.0,2022.0,,no,not on city list,,False
+2023008524,804-23,11 Irving Street,2023,771100,0,,Complaint Withdrawn,2025-03-04,2,2.0,2022.0,,no,not on city list,,False
+2021011594,804-59,1134 SUMMIT AVE,2021,893400,731000,0.182,Settle - Reg Assess w/Figures,2024-11-12,2,3.0,1925.0,,no,not on city list,,False
+2022008181,804-59,1134 SUMMIT AVE,2022,893400,745000,0.166,Settle - Reg Assess w/Figures,2024-11-13,2,3.0,1925.0,,no,not on city list,,False
+2023009959,804-59,1134 SUMMIT AVE,2023,893400,745000,0.166,Settle - Reg Assess w/Figures,2024-11-13,2,3.0,1925.0,,no,not on city list,,False
+2024009581,804-59,1134 SUMMIT AVE,2024,893400,745000,0.166,Settle - Reg Assess w/Figures,2024-11-13,2,3.0,1925.0,,no,not on city list,,False
+2025000259,8101-32,638 Newark Avenue,2024,1759700,192900,,Settle - Added Assess,2026-03-06,4A,2.0,,Journal Square 2060,no,not on city list,,False
+2018008502,8101-33,640 NEWARK AVENUE,2018,1224600,975200,0.204,Settle - Reg Assess w/Figures & Freeze Act,2023-07-17,4A,2.0,,Journal Square 2060,no,not on city list,,False
+2020009452,8101-33,640 NEWARK AVENUE,2020,1224600,891300,0.272,Settle - Reg Assess w/Figures,2023-07-17,4A,2.0,,Journal Square 2060,no,not on city list,,False
+2021006820,8101-33,640 NEWARK AVE,2021,1224600,906800,0.26,Settle - Reg Assess w/Figures & Freeze Act,2023-07-17,4A,2.0,,Journal Square 2060,no,not on city list,,False
+2023002164,8101-33,640 NEWARK AVENUE,2023,1224600,906800,0.26,Settle - Reg Assess w/Figures,2023-07-17,4A,2.0,,Journal Square 2060,no,not on city list,,False
+2017011480,8206-24,550 NEWARK AVENUE,2017,168300,120000,0.287,Settle - Reg Assess w/Figures,2021-04-16,4A,0.0,1992.0,,no,not on city list,,False
+2017011485,8206-24,550 NEWARK AVENUE,2017,164500,125000,0.24,Settle - Reg Assess w/Figures,2021-06-07,4A,0.0,1992.0,,no,not on city list,,False
+2018013629,8206-24,550 Newark Avenue,2018,520800,500000,0.04,Settle - Reg Assess w/Figures,2021-04-14,4A,0.0,1992.0,,no,not on city list,,False
+2019011649,8206-24,550 Newark Avenue,2019,520800,500000,0.04,Settle - Reg Assess w/Figures,2021-04-14,4A,0.0,1992.0,,no,not on city list,,False
+2019000694,8503-8,337.5 PAVONIA AVENUE,2018,729300,0,,Dismissed without prejudice,2025-07-28,2,1.0,1880.0,,no,not on city list,,False
+2019007893,8503-8,337.5 PAVONIA AVENUE,2019,1400000,1400000,,Settle - Reg Assess w/Figures,2025-07-14,2,1.0,1880.0,,no,not on city list,,False
+2020008177,8503-8,337.5 PAVONIA AVENUE,2020,1400000,1330800,0.049,Settle - Reg Assess w/Figures,2025-07-14,2,1.0,1880.0,,no,not on city list,,False
+2018013781,8603-3,201 Erie Street,2018,2605900,0,,Complaint Withdrawn,2023-12-22,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2019003100,8603-3,201 Erie Street,2019,2605900,0,,Complaint Withdrawn,2023-12-22,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2020007965,8603-3,201 Erie Street,2020,2605900,0,,Complaint Withdrawn,2023-12-22,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2021007536,8603-3,201 Erie Street,2021,2605900,0,,Complaint Withdrawn,2023-12-22,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2022004628,8603-3,201 Erie Street,2022,2605900,0,,Complaint Withdrawn,2023-12-22,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2023005681,8603-3,201 Erie Street,2023,2605900,0,,Complaint Withdrawn,2023-12-22,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2019000970,8606-30,304 NINTH ST.,2019,1159500,1159500,,Settle - Reg Assess w/Figures,2024-02-16,2,1.0,1984.0,Ninth Street II,no,not on city list,,False
+2020000701,8606-30,304 NINTH ST.,2020,1159500,1159500,,Settle - Reg Assess w/Figures,2024-02-16,2,1.0,1984.0,Ninth Street II,no,not on city list,,False
+2021002217,8606-30,304 NINTH ST.,2021,1159500,1159500,,Settle - Reg Assess w/Figures,2024-02-16,2,1.0,1984.0,Ninth Street II,no,not on city list,,False
+2022000782,8606-30,304 NINTH ST.	,2022,1159500,1040000,0.103,Settle - Reg Assess w/Figures,2024-02-16,2,1.0,1984.0,Ninth Street II,no,not on city list,,False
+2018008282,8703-3,180 12th Street,2018,26593600,0,,Complaint Withdrawn,2024-12-13,4A,0.0,,Holland Tunnel,no,not on city list,,False
+2020001309,8703-3,180 12th Street,2020,26593600,0,,Complaint Withdrawn,2024-12-13,4A,0.0,,Holland Tunnel,no,not on city list,,False
+2021004965,8703-3,180 12th Street,2021,26593600,0,,Complaint Withdrawn,2024-12-13,4A,0.0,,Holland Tunnel,no,not on city list,,False
+2022001622,8703-3,180 Twelfth St.,2022,26593600,24000000,0.098,Settle - Reg Assess w/Figures,2025-12-17,4A,0.0,,Holland Tunnel,no,not on city list,,False
+2023002393,8703-3,180 Twelfth St.,2023,26593600,24000000,0.098,Settle - Reg Assess w/Figures & Freeze Act,2025-12-17,4A,0.0,,Holland Tunnel,no,not on city list,,False
+2025003157,8703-3,180 Twelfth St,2025,24000000,0,,Complaint Withdrawn,2026-01-14,4A,0.0,,Holland Tunnel,no,not on city list,,False
+2018013782,8801-3,545 Manila Ave.,2018,2442000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2019003096,8801-3,545 Manila Ave,2019,2442000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2020007966,8801-3,545 Manila Ave,2020,2442000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2021007534,8801-3,545 Manila Ave,2021,2442000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2022010270,8801-3,545 Manila Ave.,2022,2442000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2023005690,8801-3,545 Manila Ave,2023,2442000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2018013782,8801-4,543.5 Manila Ave.,2018,407000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2019003096,8801-4,543.5 Manila Ave.,2019,407000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2020007966,8801-4,543.5 Manila Ave.,2020,407000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2021007534,8801-4,543.5 Manila Ave.,2021,407000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2022010270,8801-4,543.5 Manila Ave.,2022,407000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2023005690,8801-4,543.5 Manila Ave.,2023,407000,0,,Complaint Withdrawn,2023-12-06,4A,0.0,,Jersey Avenue Tenth Street,no,not on city list,,False
+2018013783,8801-6,204 Tenth St.,2018,44984600,44984600,,Settle - Reg Assess w/Figures,2023-07-31,1,0.0,2002.0,Jersey Avenue Tenth Street,no,not on city list,,False
+2019003095,8801-6,204 Tenth St,2019,44984600,34230000,0.239,Settle - Reg Assess w/Figures,2023-07-31,1,0.0,2002.0,Jersey Avenue Tenth Street,no,not on city list,,False
+2020007967,8801-6,204 Tenth St,2020,44984600,34230000,0.239,Settle - Reg Assess w/Figures,2023-07-31,1,0.0,2002.0,Jersey Avenue Tenth Street,no,not on city list,,False
+2021007532,8801-6,204 Tenth St,2021,44984600,34230000,0.239,Settle - Reg Assess w/Figures,2023-08-03,1,0.0,2002.0,Jersey Avenue Tenth Street,no,not on city list,,False
+2023005709,8801-6,204 Tenth St,2023,34230000,34230000,,Settle - Reg Assess w/Figures,2023-07-31,1,0.0,2002.0,Jersey Avenue Tenth Street,no,not on city list,,False
+2021012184,8803-1,170 ERIE STREET,2021,6900000,0,,Settle - Comp Dismiss W/O Figures,2023-10-18,4A,57.0,2022.0,Hamilton Square,no,not on city list,,False
+2017012730,9205-1,85 BROADWAY,2017,80700,75000,0.071,Settle - Reg Assess w/Figures,2024-01-10,2,28.0,,,no,not on city list,,False
+2018013876,9205-1,85 BROADWAY,2018,348900,320000,0.083,Settle - Reg Assess w/Figures,2024-01-10,2,28.0,,,no,not on city list,,False
+2019010799,9205-1,85 BROADWAY,2019,348900,320000,0.083,Settle - Reg Assess w/Figures,2024-01-10,2,28.0,,,no,not on city list,,False
+2020010440,9205-1,85 BROADWAY,2020,348900,318000,0.089,Settle - Reg Assess w/Figures,2024-01-10,2,28.0,,,no,not on city list,,False
+2021012258,9205-1,85 BROADWAY,2021,348900,318000,0.089,Settle - Reg Assess w/Figures,2024-01-19,2,28.0,,,no,not on city list,,False
+2018009024,9401-14,807 Newark Ave,2018,1104500,1104500,,Settle - Reg Assess w/Figures,2022-02-03,4A,4.0,,Journal Square 2060,no,not on city list,,False
+2019000147,9401-14,807 Newark Ave.,2019,1104500,1000000,0.095,Settle - Reg Assess w/Figures,2022-02-03,4A,4.0,,Journal Square 2060,no,not on city list,,False
+2021004367,9401-14,807 Newark Ave.,2021,1104500,950000,0.14,Settle - Reg Assess w/Figures,2022-02-03,4A,4.0,,Journal Square 2060,no,not on city list,,False
+2021000072,9401-8,821 Newark Ave,2020,1303600,0,,Complaint Withdrawn,2023-08-09,4A,1.0,,Journal Square 2060,no,not on city list,,False
+2021008069,9401-8,821 NEWARK AVE.,2021,1303600,0,,Complaint Withdrawn,2023-08-09,4A,1.0,,Journal Square 2060,no,not on city list,,False
+2017011110,9705-41,24 Magnolia Avenue,2017,165000,0,,Dismissed without prejudice,2024-04-09,2,2.0,1850.0,,no,not on city list,,False
+2023009176,9801-12,25 DIVISION ST.,2023,891900,872400,0.022,Settle - Reg Assess w/Figures & Freeze Act,2024-02-06,2,9.0,1920.0,Enos Jones,no,not on city list,,False
+2023009177,9801-12,25 DIVISION ST.,2023,974900,913700,0.063,Settle - Reg Assess w/Figures & Freeze Act,2024-02-06,2,9.0,1920.0,Enos Jones,no,not on city list,,False
+2023009178,9801-12,25 DIVISION ST.,2023,897300,660000,0.264,Settle - Reg Assess w/Figures & Freeze Act,2024-02-06,2,9.0,1920.0,Enos Jones,no,not on city list,,False
+2023009179,9801-12,25 DIVISION ST.,2023,969100,913700,0.057,Settle - Reg Assess w/Figures & Freeze Act,2024-02-06,2,9.0,1920.0,Enos Jones,no,not on city list,,False
+2023009180,9801-12,25 DIVISION ST.,2023,883900,660000,0.253,Settle - Reg Assess w/Figures & Freeze Act,2024-02-06,2,9.0,1920.0,Enos Jones,no,not on city list,,False
+2018008801,9804-17,380 FIFTH STREET,2018,1335200,0,,Complaint Withdrawn,2022-05-26,2,2.0,2001.0,,no,not on city list,,False
+2019010502,9804-17,380 FIFTH STREET,2019,1335200,0,,Complaint Withdrawn,2022-05-26,2,2.0,2001.0,,no,not on city list,,False
+2020006004,9804-17,380 Fifth Street,2020,1335200,0,,Complaint Withdrawn,2022-08-08,2,2.0,2001.0,,no,not on city list,,False
+2018013699,9902-1,306-310 Newark Ave,2018,837200,625000,0.253,Settle - Reg Assess w/Figures,2026-09-16,4A,12.0,,,no,not on city list,,False
+2019010456,9902-1,306-310 Newark Ave,2019,837200,525000,0.373,Settle - Reg Assess w/Figures & Freeze Act,2026-09-16,4A,12.0,,,no,not on city list,,False
+2021012516,9902-1,306-310 Newark Ave,2021,837200,837200,,Settle - Reg Assess w/Figures,2026-09-16,4A,12.0,,,no,not on city list,,False
+2022009984,9902-1,306-310 Newark Ave.,2022,837200,1468000,,Settle - Reg Assess w/Figures,2026-09-16,4A,12.0,,,no,not on city list,,False
+2023000915,9902-1,306-310 Newark Ave,2023,1468000,1468000,,Settle - Reg Assess w/Figures,2026-09-16,4A,12.0,,,no,not on city list,,False
+2024003441,9902-1,306-310 Newark Ave,2024,1468000,1468000,,Settle - Reg Assess w/Figures,2026-09-16,4A,12.0,,,no,not on city list,,False
+2019005927,9905-18,352.5 Fifth St,2019,1034900,0,,Complaint Withdrawn,2023-04-20,2,3.0,1887.0,,no,not on city list,,False
+2020003648,9905-18,352.5 Fifth St,2020,1034900,0,,Complaint Withdrawn,2023-04-20,2,3.0,1887.0,,no,not on city list,,False
+2021001567,9905-18,352.5 Fifth Street,2021,1034900,0,,Complaint Withdrawn,2023-04-20,2,3.0,1887.0,,no,not on city list,,False
+2022001749,9905-18,352.5 Fifth Street,2022,1034900,0,,Complaint Withdrawn,2023-04-20,2,3.0,1887.0,,no,not on city list,,False
+2023002438,9905-18,352.5 Fifth Street,2023,1034900,0,,Complaint Withdrawn,2024-09-18,2,3.0,1887.0,,no,not on city list,,False
+2018013623,9908-15,349 Eighth Street,2018,916500,0,,Complaint Withdrawn,2024-05-23,2,2.0,1884.0,,no,not on city list,,False
+2018013455,9908-3,204 Brunswick Street,2018,1272100,998000,0.215,Settle - Reg Assess w/Figures & Freeze Act,2021-11-08,2,3.0,1905.0,,no,not on city list,,False
+2020002852,9908-3,204 Brunswick St.,2020,1200000,877400,0.269,Settle - Reg Assess w/Figures,2021-11-08,2,3.0,1905.0,,no,not on city list,,False
+2021008535,9908-3,204 Brunswick St.,2021,1200000,825000,0.312,Settle - Reg Assess w/Figures & Freeze Act,2021-11-08,2,3.0,1905.0,,no,not on city list,,False

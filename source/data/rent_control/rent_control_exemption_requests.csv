@@ -1,0 +1,15 @@
+block_lot,CaseNumber,CaseType,CaseWorkclass,CaseStatus,ApplyDate,IssueDate,ExpireDate,CompleteDate,FinalDate,AddressDisplay,MainParcel
+20201-85,RCE-000480-2024,Rent Control Exemption,Rent Control Exemption Request,On Hold,2024-01-18T14:28:22.957,,,,,327 COMMUNIPAW AVE Jersey City NJ 07304,0906_20201_85
+8602-2,RCE-000887-2023,Rent Control Exemption,Rent Control Exemption Request,Complete - Registration 5+,2023-10-10T14:25:15.377,2025-12-03T16:18:26,,,,270 10TH ST Jersey City NJ 07302,0906_8602_2
+8601-2,RCE-000889-2023,Rent Control Exemption,Rent Control Exemption Request,Complete,2023-10-10T14:30:37.257,2024-07-30T16:26:40,,,,310 10TH ST Jersey City NJ 07302,0906_8601_2
+,RCE-001214-2024,Rent Control Exemption,Rent Control Exemption Request,Duplicate Submission,2024-02-06T05:00:00,2024-07-30T15:43:22,,,,100 Tuers Ave,
+,RCE-001437-2023,Rent Control Exemption,Rent Control Exemption Request,Approved ,2023-12-08T11:58:12.757,,,,,424 Whiton ST Jersey City NJ 07304,
+10901-106,RCE-001455-2024,Rent Control Exemption,Rent Control Exemption Request,Duplicate Submission,2024-02-14T05:00:00,2024-07-31T00:00:00,,,,461 NEWARK AVE Jersey City NJ 07306,0906_10901_106
+15004-15.01,RCE-001480-2023,Rent Control Exemption,Rent Control Exemption Request,Approved ,2023-12-14T13:06:18.843,2024-10-25T00:00:00,,,,711 MONTGOMERY aka 55 orchard Street ST Jersey City NJ 07306,0906_15004_15.01
+4603-8.01,RCE-003282-2025,Rent Control Exemption,Rent Control Exemption Request,Denied,2025-03-05T09:27:27.42,,,,,125 LAKE ST Jersey City NJ 07306,0906_4603_8.01
+16202-21.01,RCE-004176-2026,Rent Control Exemption,Rent Control Exemption Request,Void,2026-07-27T11:39:03.507,,,,,186-188 KENSINGTON AVE Jersey City NJ 07306,0906_16202_21.01
+6603-2.01,RCE-004177-2026,Rent Control Exemption,Rent Control Exemption Request,Submitted - Online,2026-07-27T11:42:45.55,,,,,167 SAINT PAULS AVE Jersey City NJ 07306,0906_6603_2.01
+16501-19.01,RCE-004624-2025,Rent Control Exemption,Rent Control Exemption Request,Complete,2025-08-07T10:47:22,2025-08-08T11:44:57,2051-12-09T00:00:00,,,725 BERGEN AVE aka 293 Fairmount Avenue NJ 07306,0906_16501_19.01
+17902-12,RCE-004886-2026,Rent Control Exemption,Rent Control Exemption Request,Void,2999-12-01T11:30:53,,,,,609 COMMUNIPAW AVE NJ 07304,0906_17902_12
+10601-49,RCE-004888-2026,Rent Control Exemption,Rent Control Exemption Request,Void,2026-10-01T14:56:27,,,,,2851 JOHN F KENNEDY BLVD aka 275 Magnolia Avenue NJ 07306,0906_10601_49
+14301-3,RCE-005219-2025,Rent Control Exemption,Rent Control Exemption Request,Submitted - Online,2025-12-01T01:35:46.66,,,,,95 Montgomery Street Jersey City NJ 7302,0906_14301_3

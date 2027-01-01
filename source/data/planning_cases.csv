@@ -1,0 +1,667 @@
+lot_id,address,homes_planned,status,text,show
+11602-1,"437 Marin Blvd (Embankment tower, Albanese)",604,pending,"P2025-0183 (604 homes, filed 2025-08-27, undecided)",yes
+7302-3.16,32 Long Slip,333,pending,"P2026-0195 (333 homes, filed 2026-11-25, undecided)",yes
+11603-2,145 Thomas Gangemi Dr,280,pending,"P2026-0172 (280 homes, filed 2026-10-29, undecided)",yes
+5505-4,15 Nardone Pl,175,pending,"Z2025-0016 (175 homes, filed 2025-02-05, undecided)",yes
+5505-5,15 Nardone Pl,0,pending,"Z2025-0016 (175 homes, filed 2025-02-05, undecided); homes counted on 5505-4",yes
+5505-6,15 Nardone Pl,0,pending,"Z2025-0016 (175 homes, filed 2025-02-05, undecided); homes counted on 5505-4",yes
+5505-7,15 Nardone Pl,0,pending,"Z2025-0016 (175 homes, filed 2025-02-05, undecided); homes counted on 5505-4",yes
+5505-8,15 Nardone Pl,0,pending,"Z2025-0016 (175 homes, filed 2025-02-05, undecided); homes counted on 5505-4",yes
+29401-10,122 Ocean Ave,167,pending,"P2026-0045 (167 homes, filed 2026-03-19, undecided)",yes
+9803-5,377 7th St,165,pending,"P2026-0129 (165 homes, filed 2026-08-12, undecided)",yes
+6701-18.01,616 Summit Ave,160,pending,"P2026-0166 (160 homes, filed 2026-10-21, undecided)",yes
+17301-3,675 Grand St,160,pending,"P2026-0053 (160 homes, filed 2026-03-31, undecided)",yes
+16901-8,106 Monticello Ave,126,pending,"P2026-0150 (126 homes, filed 2026-09-29, incomplete application)",yes
+17203-1,711 Grand St,110,pending,"P2026-0096 (110 homes, filed 2026-06-18, incomplete application)",yes
+7102-5,209-211 16th St,87,pending,"P2026-0014 (87 homes, filed 2026-02-09, undecided)",yes
+10603-9,53 Tonnele Ave,84,pending,"P2025-0265 (84 homes, filed 2025-12-22, incomplete application)",yes
+18202-11,870 Communipaw Ave,82,pending,"P2026-0057 (82 homes, filed 2026-04-02, undecided)",yes
+8101-3,441 Hoboken Ave,64,pending,"P2025-0220 (64 homes, filed 2025-10-20, incomplete application)",yes
+2803-29,359 Central Ave,59,pending,"P2026-0128 (59 homes, filed 2026-08-11, undecided)",yes
+17506-12,414-420 Pacific Ave,52,pending,"P2026-0017 (52 homes, filed 2026-02-13, undecided)",yes
+17506-13,414-420 Pacific Ave,0,pending,"P2026-0017 (52 homes, filed 2026-02-13, undecided); homes counted on 17506-12",yes
+10502-14,61 Van Wagenen Ave,40,pending,"P2024-0029 (40 homes, filed 2024-02-09, undecided)",yes
+10901-117,455 3rd St,0,approved,"P2025-0102, P2025-0101 (39 homes, approved, not started); homes counted on 10901-113",yes
+10502-12,80 1/2 Corbin Ave,32,pending,"P2026-0159 (32 homes, filed 2026-10-12, undecided)",yes
+9802-34,388 7th St,31,approved,"P2024-0082 (31 homes, filed 2024-04-24, approved, not started)",yes
+9606-42,549-551 Pavonia Ave,0,approved,"P23-085 (30 homes, approved, not started); homes counted on 9606-41",yes
+9606-41,549-551 Pavonia Ave,30,approved,"P23-085 (30 homes, approved, not started)",yes
+703-31,3635 Kennedy Blvd,24,pending,"P2026-0185 (24 homes, filed 2026-11-17, undecided)",yes
+10501-25,976 West Side Ave,21,pending,"Z2025-0095 (21 homes, filed 2025-12-23, undecided)",yes
+9706-12,475 Newark Ave,20,approved,"P2024-0203 (20 homes, filed 2024-10-31, approved, not started)",yes
+5704-12.01,93 Beacon Ave,17,pending,"Z2026-0052 (17 homes, filed 2026-10-05, undecided)",yes
+23501-36,13 Bostwick Ave,0,pending,"P2026-0026 (17 homes, application filed, undecided); homes counted on 23501-35",yes
+9706-7,505 Newark Ave,16,pending,"P2025-0245 (16 homes, filed 2025-11-12, undecided)",yes
+2201-13,402 Central Ave,16,pending,"P2024-0194 (16 homes, filed 2024-10-08, undecided)",yes
+17206-13,12 Harmon St,16,pending,"Z2025-0023 (16 homes, filed 2025-03-10, undecided)",yes
+2303-21,324 Webster Ave,14,pending,"Z2026-0032 (14 homes, filed 2026-04-09, undecided)",yes
+11205-43,598 Jersey Ave,14,pending,"Z2025-0006 (14 homes, filed 2025-01-11, undecided)",yes
+2803-28,361 Central Ave,20,pending,"Z2025-0075 (20 homes, filed 2025-10-13, incomplete application)",yes
+7903-6,63 Cottage St,12,pending,"P2025-0254 (12 homes, filed 2025-12-01, undecided)",yes
+9606-21,122 Magnolia Ave,12,pending,"P2026-0060 (12 homes, filed 2026-04-16, undecided)",yes
+21302-6,790 Ocean Ave,12,pending,"P2026-0106 (12 homes, filed 2026-07-10, undecided)",yes
+10202-9,126 Logan Ave,11,pending,"P2026-0048 (11 homes, filed 2026-03-23, undecided)",yes
+28903-12,26 Cator Ave,10,pending,"P2026-0167 (10 homes, filed 2026-10-23, undecided)",yes
+4604-1,37 Cliff St,10,pending,"P2025-0040 (10 homes, filed 2025-02-24, incomplete application)",yes
+14906-20,2624 Kennedy Blvd,6,approved,"Z2023-0024 (6 homes, filed 2023-12-07, approved, not started)",yes
+10103-12,465 Marin Blvd / 450 Manila Ave,1050,pending,"KRE, 1,050 homes in two towers with a fire station and school (named by the redevelopment agency Aug 2025; no application found)",yes
+11601-1,465 Marin Blvd / 450 Manila Ave,0,pending,"KRE, 1,050 homes in two towers with a fire station and school (named by the redevelopment agency Aug 2025; no application found); homes counted on 10103-12",yes
+15809-1,Liberty Harbor North Parcel 17,1000,pending,"Park Avenue Landing, up to 1,000 homes (redevelopment agency, Dec 15 2026; no application found)",yes
+8001-24,544-558 Summit Ave,983,pending,"Namdar, 983 homes (redevelopment agency, Nov 2025; no application found)",yes
+8001-25,544-558 Summit Ave,0,pending,"Namdar, 983 homes (redevelopment agency, Nov 2025; no application found); homes counted on 8001-24",yes
+8001-26,544-558 Summit Ave,0,pending,"Namdar, 983 homes (redevelopment agency, Nov 2025; no application found); homes counted on 8001-24",yes
+8001-27,544-558 Summit Ave,0,pending,"Namdar, 983 homes (redevelopment agency, Nov 2025; no application found); homes counted on 8001-24",yes
+8001-28,544-558 Summit Ave,0,pending,"Namdar, 983 homes (redevelopment agency, Nov 2025; no application found); homes counted on 8001-24",yes
+8001-29,544-558 Summit Ave,0,pending,"Namdar, 983 homes (redevelopment agency, Nov 2025; no application found); homes counted on 8001-24",yes
+6002-7,677 Grove St,1201,pending,"Holland Park, about 1,200 homes in three towers (redevelopment agency, Oct 20 2026)",yes
+9501-22,84 Sip Ave / 68-74 Sip Ave,0,pending,"(320 homes, developer named by a public agency, no application); homes counted on 9501-21",yes
+9501-21,84 Sip Ave / 68-74 Sip Ave,320,pending,"(320 homes, developer named by a public agency, no application)",yes
+20001-18,408-420 Communipaw Ave,47,pending,47 homes (agency-owned; cleanup under way; 2017 plan taken as lapsed),yes
+20001-19,408-420 Communipaw Ave,0,pending,47 homes (agency-owned; cleanup under way; 2017 plan taken as lapsed); homes counted on 20001-18,yes
+20001-20,408-420 Communipaw Ave,0,pending,47 homes (agency-owned; cleanup under way; 2017 plan taken as lapsed); homes counted on 20001-18,yes
+20001-21,408-420 Communipaw Ave,0,pending,47 homes (agency-owned; cleanup under way; 2017 plan taken as lapsed); homes counted on 20001-18,yes
+20001-22,408-420 Communipaw Ave,0,pending,47 homes (agency-owned; cleanup under way; 2017 plan taken as lapsed); homes counted on 20001-18,yes
+10602-10,168 Sip Ave,713,pending,"713 homes, 72 affordable (recorded agreement; no application found)",yes
+10602-11,168 Sip Ave,0,pending,"713 homes, 72 affordable (recorded agreement; no application found); homes counted on 10602-10",yes
+10602-12,168 Sip Ave,0,pending,"713 homes, 72 affordable (recorded agreement; no application found); homes counted on 10602-10",yes
+10602-13,168 Sip Ave,0,pending,"713 homes, 72 affordable (recorded agreement; no application found); homes counted on 10602-10",yes
+10602-14,168 Sip Ave,0,pending,"713 homes, 72 affordable (recorded agreement; no application found); homes counted on 10602-10",yes
+10602-15,168 Sip Ave,0,pending,"713 homes, 72 affordable (recorded agreement; no application found); homes counted on 10602-10",yes
+10602-16,168 Sip Ave,0,pending,"713 homes, 72 affordable (recorded agreement; no application found); homes counted on 10602-10",yes
+17503-1.01,125 Monitor St,152,pending,152 homes (redevelopment agency land; recorded agreement; demolition application in review),yes
+21509-3,33 Pacific Ave,99,pending,"P2024-0213 (99 homes, filed 2024-11-19, undecided)",yes
+21701-13.01,Westview,473,pending,"P21-007 (473 homes, heard by the board, decision unknown)",yes
+21701-1,Westview,0,pending,"P21-007 (473 homes, heard by the board, decision unknown); homes counted on 21701-13.01",yes
+9402-20,96 Cottage St / 2973 Kennedy Blvd,0,pending,"P2026-0157 (616 homes, application filed, undecided); homes counted on 9402-16",yes
+9402-16,96 Cottage St / 2973 Kennedy Blvd,616,pending,"P2026-0157 (616 homes, application filed, undecided)",yes
+9402-17,96 Cottage St / 2973 Kennedy Blvd,0,pending,"P2026-0157 (616 homes, application filed, undecided); homes counted on 9402-16",yes
+9402-19,96 Cottage St / 2973 Kennedy Blvd,0,pending,"P2026-0157 (616 homes, application filed, undecided); homes counted on 9402-16",yes
+15907-3,20 South Cove Dr,,approved,"P2024-0118 (300-home tower, approved Oct 2024); new application P2026-0169 (228 homes, 46 affordable, filed Oct 27 2026, incomplete)",no
+13002-12,127 Morgan St,340,approved,"240-home plan approved; new application for 340 homes, undecided",yes
+7302-3.17,62 LONG SLIP,253,approved,"363-home plan approved; new application for 253 homes, undecided",yes
+7104-3,597 Marin Blvd,378,approved,"P2025-0068 (378 homes and 407 hotel rooms, 17 stories, approved)",yes
+16703-9,35 Fairview Ave,15,approved,"P2023-0044 (15 homes, approved; extended by P2026-0051)",yes
+15701-3,457 Grand St,0,none,,no
+9404-34,808 PAVONIA AVE.,1189,under construction,"(598 homes, approved; under construction; 591 homes, approved, not started)",yes
+11612-1,107 MORGAN ST.,613,under construction,"(613 homes, approved; under construction)",no
+7902-25.01,701 Newark Ave,360,under construction,approved; under construction (permit Jul 2026; foundation inspections),no
+15801-24,250 Morris Blvd / 201 Grove St,300,under construction,approved; under construction (concrete inspections Nov 2026),no
+6004-1.01,676 Monmouth St,281,under construction,approved; under construction (fire inspections Nov 2026),no
+22103-5.01,301 West Side Ave,202,under construction,approved; under construction (200 homes in the new building and 2 beside it; near completion),no
+21801-2,70 Mallory Ave,189,under construction,approved; under construction (temporary certificate Dec 2026),no
+6005-13.01,680 Monmouth St,184,under construction,approved; under construction (one building with 676 Monmouth St),no
+15201-1.01,11 Ingwersen Pl,80,under construction,approved; under construction (slab inspections Dec 2026),no
+9802-35.01,387 Eighth St,75,under construction,approved; under construction (near completion),no
+12308-8,185 Academy St,70,under construction,approved; under construction (permit B-25-0939; framing and plumbing inspections Oct 2026),no
+17905-24,604-606 Communipaw Ave,69,under construction,approved; under construction (permit Mar 2026),no
+23802-1.01,176 West Side Ave,67,under construction,approved; under construction (near completion),no
+16203-1.01,136 Delaware Ave,54,under construction,approved; under construction (54 homes on the permits; final-stage inspections Dec 2026),no
+12704-15,163-5 NEWARK AVE.,50,under construction,"P2025-0046, P2025-0187, P22-001 (50 homes, approved; under construction)",no
+17506-8.01,403 Whiton St,49,under construction,approved; under construction (framing inspections Dec 2026),no
+7902-51.01,42-46 Cottage St,45,under construction,approved; under construction (near completion),no
+12701-8.01,303-311 First St,43,under construction,approved; under construction (certificate of occupancy process),no
+6603-31,88 Highway 139 / 19 Perry St,22,under construction,approved; under construction (permit B-26-1288; footings Dec 2026),no
+7302-55.01,2 Sixth Street,1723,approved,"P20-058, P2025-0026 (1723 homes, approved, not started)",yes
+7302-55.02,2 Sixth Street,0,approved,"P20-058, P2025-0026 (1723 homes, approved, not started); homes counted on 7302-55.01",yes
+6502-13.02,3000 Kennedy blvd,1454,pending,"P2025-0244 (1454 homes, heard by the board, decision unknown)",yes
+21901.01-4.01,"Bayfront, Cove Pointe remainder",1058,pending,"(1058 homes, developer named by a public agency, no application)",yes
+21901.01-5.01,"Bayfront, Cove Pointe remainder",0,pending,"(1058 homes, developer named by a public agency, no application); homes counted on 21901.01-4.01",yes
+8001-16,"Park Tower, 8-16 Lott St & 625-639 Newark Ave",1049,approved,"P2025-0067 (1049 homes, approved, not started)",yes
+8001-17,"Park Tower, 8-16 Lott St & 625-639 Newark Ave",0,approved,"P2025-0067 (1049 homes, approved, not started); homes counted on 8001-16",yes
+8001-18,"Park Tower, 8-16 Lott St & 625-639 Newark Ave",0,approved,"P2025-0067 (1049 homes, approved, not started); homes counted on 8001-16",yes
+8001-19,"Park Tower, 8-16 Lott St & 625-639 Newark Ave",0,approved,"P2025-0067 (1049 homes, approved, not started); homes counted on 8001-16",yes
+8001-20,"Park Tower, 8-16 Lott St & 625-639 Newark Ave",0,approved,"P2025-0067 (1049 homes, approved, not started); homes counted on 8001-16",yes
+8001-21,"Park Tower, 8-16 Lott St & 625-639 Newark Ave",0,approved,"P2025-0067 (1049 homes, approved, not started); homes counted on 8001-16",yes
+8001-22,"Park Tower, 8-16 Lott St & 625-639 Newark Ave",0,approved,"P2025-0067 (1049 homes, approved, not started); homes counted on 8001-16",yes
+8001-23,"Park Tower, 8-16 Lott St & 625-639 Newark Ave",0,approved,"P2025-0067 (1049 homes, approved, not started); homes counted on 8001-16",yes
+15801-4.01,"JCMC campus, block 7 towers",1000,pending,"(1000 homes, developer named by a public agency, no application)",yes
+14502-13,50 HUDSON ST.,924,under construction,"(924 homes, approved; under construction)",no
+15802-3,Liberty State Park station park-and-ride,900,pending,"(900 homes, developer named by a public agency, no application)",yes
+15802-4,Liberty State Park station park-and-ride,0,pending,"(900 homes, developer named by a public agency, no application); homes counted on 15802-3",yes
+15802-6,Liberty State Park station park-and-ride,0,pending,"(900 homes, developer named by a public agency, no application); homes counted on 15802-3",yes
+15802-22,Liberty State Park station park-and-ride,0,pending,"(900 homes, developer named by a public agency, no application); homes counted on 15802-3",yes
+15802-24,Liberty State Park station park-and-ride,0,pending,"(900 homes, developer named by a public agency, no application); homes counted on 15802-3",yes
+7904-5,Homestead Market phase 1,1517,approved,"(1517 homes, approved, not started)",yes
+7904-6,Homestead Market phase 1,0,approved,"(1517 homes, approved, not started); homes counted on 7904-5",yes
+7904-7,Homestead Market phase 1,0,approved,"(1517 homes, approved, not started); homes counted on 7904-5",yes
+7904-8.01,Homestead Market phase 1,0,approved,"(1517 homes, approved, not started); homes counted on 7904-5",yes
+7904-9,Homestead Market phase 1,0,approved,"(1517 homes, approved, not started); homes counted on 7904-5",yes
+7904-10,Homestead Market phase 1,0,approved,"(1517 homes, approved, not started); homes counted on 7904-5",yes
+7904-11,Homestead Market phase 1,0,approved,"(1517 homes, approved, not started); homes counted on 7904-5",yes
+7903-40,34-46 Van Reipen Ave tower,850,pending,"P2025-0218 (850 homes, application filed, undecided)",yes
+7903-41,34-46 Van Reipen Ave tower,0,pending,"P2025-0218 (850 homes, application filed, undecided); homes counted on 7903-40",yes
+7903-42,34-46 Van Reipen Ave tower,0,pending,"P2025-0218 (850 homes, application filed, undecided); homes counted on 7903-40",yes
+7903-43,34-46 Van Reipen Ave tower,0,pending,"P2025-0218 (850 homes, application filed, undecided); homes counted on 7903-40",yes
+7903-44,34-46 Van Reipen Ave tower,0,pending,"P2025-0218 (850 homes, application filed, undecided); homes counted on 7903-40",yes
+7903-45,34-46 Van Reipen Ave tower,0,pending,"P2025-0218 (850 homes, application filed, undecided); homes counted on 7903-40",yes
+7903-46,34-46 Van Reipen Ave tower,0,pending,"P2025-0218 (850 homes, application filed, undecided); homes counted on 7903-40",yes
+7903-47,34-46 Van Reipen Ave tower,0,pending,"P2025-0218 (850 homes, application filed, undecided); homes counted on 7903-40",yes
+11614-1,310 Washington St,2053,approved,"(2053 homes, approved, not started)",yes
+11603-29,20 COLUMBUS DR.,800,under construction,"(800 homes, approved; under construction)",no
+10601-43,2859-2873 Kennedy Blvd,791,approved,"P2025-0129 (791 homes, approved, not started)",yes
+10601-44,2859-2873 Kennedy Blvd,0,approved,"P2025-0129 (791 homes, approved, not started); homes counted on 10601-43",yes
+10601-45,2859-2873 Kennedy Blvd,0,approved,"P2025-0129 (791 homes, approved, not started); homes counted on 10601-43",yes
+10601-46,2859-2873 Kennedy Blvd,0,approved,"P2025-0129 (791 homes, approved, not started); homes counted on 10601-43",yes
+10601-47,2859-2873 Kennedy Blvd,0,approved,"P2025-0129 (791 homes, approved, not started); homes counted on 10601-43",yes
+10601-48,2859-2873 Kennedy Blvd,0,approved,"P2025-0129 (791 homes, approved, not started); homes counted on 10601-43",yes
+11603-28,200 Greene Street,1537,under construction,"P2023-0097, P2025-0096, P22-094 (789 homes, approved, not started; 748 homes, approved; under construction)",yes
+11603-30,200 Greene Street,0,under construction,"P2023-0097, P2025-0096, P22-094 (789 homes, approved, not started; 748 homes, approved; under construction); homes counted on 11603-28",yes
+11603-31.03,200 Greene Street,0,under construction,"P2023-0097, P2025-0096, P22-094 (789 homes, approved, not started; 748 homes, approved; under construction); homes counted on 11603-28",yes
+11603-31.04,200 Greene Street,0,under construction,"P2023-0097, P2025-0096, P22-094 (789 homes, approved, not started; 748 homes, approved; under construction); homes counted on 11603-28",yes
+11603-31.05,200 Greene Street,0,under construction,"P2023-0097, P2025-0096, P22-094 (789 homes, approved, not started; 748 homes, approved; under construction); homes counted on 11603-28",yes
+10702-4.01,101 SIP AVE.,745,approved,"(745 homes, approved, not started)",yes
+10803-23,438 Summit Avenue,709,approved,"P2023-0073 (709 homes, approved, not started)",yes
+15801-5,"JCMC campus, block 8 tower + low-rise",700,pending,"(700 homes, developer named by a public agency, no application)",yes
+10803-27.01,506 Summit Avenue,696,pending,"P2025-0169 (696 homes, heard by the board, decision unknown)",yes
+9604-11,506 Summit Avenue,0,pending,"P2025-0169 (696 homes, heard by the board, decision unknown); homes counted on 10803-27.01",yes
+9604-12,506 Summit Avenue,0,pending,"P2025-0169 (696 homes, heard by the board, decision unknown); homes counted on 10803-27.01",yes
+9604-13,506 Summit Avenue,0,pending,"P2025-0169 (696 homes, heard by the board, decision unknown); homes counted on 10803-27.01",yes
+9605-2.01,506 Summit Avenue,0,pending,"P2025-0169 (696 homes, heard by the board, decision unknown); homes counted on 10803-27.01",yes
+9605-3,506 Summit Avenue,0,pending,"P2025-0169 (696 homes, heard by the board, decision unknown); homes counted on 10803-27.01",yes
+9605-4,506 Summit Avenue,0,pending,"P2025-0169 (696 homes, heard by the board, decision unknown); homes counted on 10803-27.01",yes
+21501-18.01,"Canal Crossing, Boraie later phases",692,pending,"(692 homes, developer named by a public agency, no application)",yes
+21501-16,"Canal Crossing, Boraie later phases",0,pending,"(692 homes, developer named by a public agency, no application); homes counted on 21501-18.01",yes
+21501-17,"Canal Crossing, Boraie later phases",0,pending,"(692 homes, developer named by a public agency, no application); homes counted on 21501-18.01",yes
+7904-1,25 Van Reipen Ave,689,under construction,"(689 homes, approved; under construction)",no
+6003-1.01,290 COLES ST.,682,under construction,"P22-031, P22-032 (682 homes, approved; under construction)",no
+6003-2.03,290 COLES ST.,0,under construction,"P22-031, P22-032 (682 homes, approved; under construction); homes counted on 6003-1.01",no
+11603-27,Harborside 8,1257,under construction,"(678 homes, approved; under construction; 579 homes, approved, not started)",yes
+9403-14,1 Journal Square Plaza aka 2965 Kennedy Boulevard,657,approved,"P2024-0127 (657 homes, approved, not started)",yes
+7902-22,38 Cottage Street,648,approved,"P2024-0006, P2026-0119 (648 homes, approved, not started)",yes
+7902-23,38 Cottage Street,0,approved,"P2024-0006, P2026-0119 (648 homes, approved, not started); homes counted on 7902-22",yes
+7902-24,38 Cottage Street,0,approved,"P2024-0006, P2026-0119 (648 homes, approved, not started); homes counted on 7902-22",yes
+7902-46,38 Cottage Street,0,approved,"P2024-0006, P2026-0119 (648 homes, approved, not started); homes counted on 7902-22",yes
+7902-47,38 Cottage Street,0,approved,"P2024-0006, P2026-0119 (648 homes, approved, not started); homes counted on 7902-22",yes
+7902-48,38 Cottage Street,0,approved,"P2024-0006, P2026-0119 (648 homes, approved, not started); homes counted on 7902-22",yes
+7902-49,38 Cottage Street,0,approved,"P2024-0006, P2026-0119 (648 homes, approved, not started); homes counted on 7902-22",yes
+7902-50,38 Cottage Street,0,approved,"P2024-0006, P2026-0119 (648 homes, approved, not started); homes counted on 7902-22",yes
+7103-11,619 Marin Boulevard,613,approved,"P2024-0085, P23-062 (613 homes, approved, not started)",yes
+7103-2,619 Marin Boulevard,0,approved,"P2024-0085, P23-062 (613 homes, approved, not started); homes counted on 7103-11",yes
+7103-3,619 Marin Boulevard,0,approved,"P2024-0085, P23-062 (613 homes, approved, not started); homes counted on 7103-11",yes
+7103-4,619 Marin Boulevard,0,approved,"P2024-0085, P23-062 (613 homes, approved, not started); homes counted on 7103-11",yes
+7103-5,619 Marin Boulevard,0,approved,"P2024-0085, P23-062 (613 homes, approved, not started); homes counted on 7103-11",yes
+7103-6,619 Marin Boulevard,0,approved,"P2024-0085, P23-062 (613 homes, approved, not started); homes counted on 7103-11",yes
+7103-7,619 Marin Boulevard,0,approved,"P2024-0085, P23-062 (613 homes, approved, not started); homes counted on 7103-11",yes
+7103-8,619 Marin Boulevard,0,approved,"P2024-0085, P23-062 (613 homes, approved, not started); homes counted on 7103-11",yes
+11606-1,62 MONTGOMERY ST.,600,approved,"P2024-0140 (600 homes, approved, not started)",yes
+8101-9,417-427 Hoboken Ave,584,approved,"P20-168 (584 homes, approved, not started)",yes
+8101-10,417-427 Hoboken Ave,0,approved,"P20-168 (584 homes, approved, not started); homes counted on 8101-9",yes
+8101-11,417-427 Hoboken Ave,0,approved,"P20-168 (584 homes, approved, not started); homes counted on 8101-9",yes
+7101-1,235 16th St,561,approved,"P2025-0184, P2025-0185 (561 homes, approved, not started)",yes
+22103-12,20 CARBON PL.,547,approved,"(547 homes, approved, not started)",yes
+6102-1,660 Grove St,542,approved,"P2024-0236 (542 homes, approved, not started)",yes
+7302-3.18,20 LONG SLIP,528,under construction,"(528 homes, approved; under construction)",no
+6701-6.01,"Bergen Arch Plaza, 416-424 Hoboken Ave",524,approved,"P2025-0061, P22-005 (524 homes, approved, not started)",yes
+15801-3.02,"JCMC campus, block 5/6 tower",515,pending,"(515 homes, developer named by a public agency, no application)",yes
+9203-1,115 Giles Ave,490,approved,"P2024-0219 (490 homes, approved, not started)",yes
+9203-2,115 Giles Ave,0,approved,"P2024-0219 (490 homes, approved, not started); homes counted on 9203-1",yes
+9203-4,115 Giles Ave,0,approved,"P2024-0219 (490 homes, approved, not started); homes counted on 9203-1",yes
+15801-76.01,246 Johnston Ave,460,pending,"P2024-0161 (460 homes, application filed, undecided)",yes
+7102-7,619 GROVE ST.,444,under construction,"(444 homes, approved; under construction)",no
+7904-14,8 Homestead Pl / 612 Pavonia Ave,432,under construction,"(432 homes, approved; under construction)",no
+9403-16,2895 KENNEDY BLVD,400,approved,"P22-014 (400 homes, approved, not started)",yes
+9403-16.01,2895 KENNEDY BLVD,0,approved,"P22-014 (400 homes, approved, not started); homes counted on 9403-16",yes
+14205-10.01,177 GRAND STREET,397,approved,"(397 homes, approved, not started)",yes
+8901-1,560 MARIN BLVD.,383,approved,"(383 homes, approved, not started)",yes
+8901-2,560 MARIN BLVD.,0,approved,"(383 homes, approved, not started); homes counted on 8901-1",yes
+18901-23,417 Communipaw Ave,372,pending,"(372 homes, heard by the board, decision unknown)",yes
+18901-29,417 Communipaw Ave,0,pending,"(372 homes, heard by the board, decision unknown); homes counted on 18901-23",yes
+7201-1,580 MARIN BLVD.,367,approved,"(367 homes, approved, not started)",yes
+7302-3.15,44 Park Lane North,355,approved,"P2023-0056 (355 homes, approved, not started)",yes
+10901-65.01,180 Baldwin Avenue,2088,approved,"P2024-0134 (2088 homes, approved, not started)",yes
+10901-67.01,180 Baldwin Avenue,0,approved,"P2024-0134 (2088 homes, approved, not started); homes counted on 10901-65.01",yes
+21701-18,212-230 Culver Ave,338,approved,"P2026-0124, P21-120 (338 homes, approved, not started)",yes
+21701-19.01,212-230 Culver Ave,0,approved,"P2026-0124, P21-120 (338 homes, approved, not started); homes counted on 21701-18",yes
+6005-10,853 Jersey Avenue,322,approved,"P2024-0126, P22-127 (322 homes, approved, not started)",yes
+9301-17,158 Van Wagenen Ave,321,approved,"P2024-0208 (321 homes, approved, not started)",yes
+9301-4,158 Van Wagenen Ave,0,approved,"P2024-0208 (321 homes, approved, not started); homes counted on 9301-17",yes
+15005-1.01,"220-238 Monticello Avenue, 221-227 Fairmount Avenue",304,approved,"P19-082, P22-207 (304 homes, approved, not started)",yes
+21501-20.01,Canal Crossing Phase 1,293,under construction,"P2024-0171 (293 homes, approved; under construction)",no
+21501-19.01,Canal Crossing Phase 1,0,under construction,"P2024-0171 (293 homes, approved; under construction); homes counted on 21501-20.01",no
+7302-52,480 Washington Blvd.,288,under construction,"P2025-0143 (288 homes, approved; under construction)",no
+7302-54,480 Washington Blvd.,0,under construction,"P2025-0143 (288 homes, approved; under construction); homes counted on 7302-52",no
+7302-56,480 Washington Blvd.,0,under construction,"P2025-0143 (288 homes, approved; under construction); homes counted on 7302-52",no
+20902-85,49-51 Morton Place,264,under construction,"P2023-0047, P2025-0203 (264 homes, approved; under construction)",no
+7105-1,248 Erie St and 209-215 15th Street,264,approved,"P2024-0019, P2025-0235 (264 homes, approved, not started)",yes
+7105-2,248 Erie St and 209-215 15th Street,0,approved,"P2024-0019, P2025-0235 (264 homes, approved, not started); homes counted on 7105-1",yes
+7105-3,248 Erie St and 209-215 15th Street,0,approved,"P2024-0019, P2025-0235 (264 homes, approved, not started); homes counted on 7105-1",yes
+6903-3.03,326 FIFTEENTH ST.,253,approved,"(253 homes, approved, not started)",yes
+7903-1.02,Imperial Tower,252,under construction,"(252 homes, approved; under construction)",no
+6902-27,354 TENTH ST.,246,approved,"P22-030 (246 homes, approved, not started)",yes
+12301-2,198 Academy Street,223,approved,"P2025-0249 (223 homes, approved, not started)",yes
+20403-1.01,674 Route 440,218,under construction,"(218 homes, approved; under construction)",no
+10802-25,44-46 Newkirk Street,200,approved,"P2023-0062, P22-052, P22-081 (200 homes, approved, not started)",yes
+10802-26,44-46 Newkirk Street,0,approved,"P2023-0062, P22-052, P22-081 (200 homes, approved, not started); homes counted on 10802-25",yes
+10802-27,44-46 Newkirk Street,0,approved,"P2023-0062, P22-052, P22-081 (200 homes, approved, not started); homes counted on 10802-25",yes
+10802-28,44-46 Newkirk Street,0,approved,"P2023-0062, P22-052, P22-081 (200 homes, approved, not started); homes counted on 10802-25",yes
+10802-29,44-46 Newkirk Street,0,approved,"P2023-0062, P22-052, P22-081 (200 homes, approved, not started); homes counted on 10802-25",yes
+10802-30,44-46 Newkirk Street,0,approved,"P2023-0062, P22-052, P22-081 (200 homes, approved, not started); homes counted on 10802-25",yes
+10802-31,44-46 Newkirk Street,0,approved,"P2023-0062, P22-052, P22-081 (200 homes, approved, not started); homes counted on 10802-25",yes
+10802-32,44-46 Newkirk Street,0,approved,"P2023-0062, P22-052, P22-081 (200 homes, approved, not started); homes counted on 10802-25",yes
+6001-46,2 HOBOKEN AVE.,192,approved,"(192 homes, approved, not started)",yes
+10704-38.01,54 Jones Street,190,approved,"P2025-0019, P2026-0087 (190 homes, approved, not started)",yes
+6304-4.02,3079 Kennedy Blvd,190,approved,"P20-135 (190 homes, approved, not started)",yes
+12308-12,165-169 & 173 Academy Street,188,approved,"P21-026 (188 homes, approved, not started)",yes
+12308-13,165-169 & 173 Academy Street,0,approved,"P21-026 (188 homes, approved, not started); homes counted on 12308-12",yes
+20704-1,"100 Water Street 151 Yale Avenue, also known as 135 Yale Avenue, and 165 Yale Av",312,under construction,"P2024-0051, P2026-0025 (312 homes, approved; under construction)",no
+20704-2,"100 Water Street 151 Yale Avenue, also known as 135 Yale Avenue, and 165 Yale Av",0,under construction,"P2024-0051, P2026-0025 (312 homes, approved; under construction); homes counted on 20704-1",no
+6304-4.01,3089 Kennedy Blvd,183,under construction,"(183 homes, approved; under construction)",no
+15401-12,"Mecca, buildings 2 and 3",235,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction)",yes
+15401-13,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-14,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-15,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-16,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-17,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-18,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-19,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-20,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-21,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-22,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-23,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-24,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+15401-25,"Mecca, buildings 2 and 3",0,under construction,"P2023-0107 (175 homes, approved, not started; 60 homes, approved; under construction); homes counted on 15401-12",yes
+19901.01-1,87 Van Horne Street,170,approved,"P2025-0039 (170 homes, approved, not started)",yes
+27503-15,200 Chapel Avenue,168,approved,"P2024-0182 (168 homes, approved, not started)",yes
+24602-1,405 Route 440,158,approved,"P22-147 (158 homes, approved, not started)",yes
+10502-15,232 - 238 Sip Ave,151,approved,"P2023-0111 (151 homes, approved, not started)",yes
+10502-16,232 - 238 Sip Ave,0,approved,"P2023-0111 (151 homes, approved, not started); homes counted on 10502-15",yes
+10502-17,232 - 238 Sip Ave,0,approved,"P2023-0111 (151 homes, approved, not started); homes counted on 10502-15",yes
+10502-18,232 - 238 Sip Ave,0,approved,"P2023-0111 (151 homes, approved, not started); homes counted on 10502-15",yes
+6002-8,659 Grove Street,139,under construction,"P2023-0018, P21-061 (139 homes, approved; under construction)",no
+16301-1,461 FAIRMOUNT AVE.,135,approved,"P23-024 (135 homes, approved, not started)",yes
+16301-3,461 FAIRMOUNT AVE.,0,approved,"P23-024 (135 homes, approved, not started); homes counted on 16301-1",yes
+16301-60,461 FAIRMOUNT AVE.,0,approved,"P23-024 (135 homes, approved, not started); homes counted on 16301-1",yes
+16301-61,461 FAIRMOUNT AVE.,0,approved,"P23-024 (135 homes, approved, not started); homes counted on 16301-1",yes
+16301-63,461 FAIRMOUNT AVE.,0,approved,"P23-024 (135 homes, approved, not started); homes counted on 16301-1",yes
+16301-64,461 FAIRMOUNT AVE.,0,approved,"P23-024 (135 homes, approved, not started); homes counted on 16301-1",yes
+16301-65,461 FAIRMOUNT AVE.,0,approved,"P23-024 (135 homes, approved, not started); homes counted on 16301-1",yes
+9801-7,33 Division Street,115,approved,"P2024-0008 (115 homes, approved, not started)",yes
+28702-5,129 LINDEN AVE.,110,approved,"Z20-102 (110 homes, approved, not started)",yes
+6101-2,650 Grove Street,108,approved,"P2023-0017, P21-066 (108 homes, approved, not started)",yes
+15801-23.02,251-257 Grand Street,106,under construction,"P22-077 (106 homes, approved; under construction)",no
+15801-23.05,251-257 Grand Street,0,under construction,"P22-077 (106 homes, approved; under construction); homes counted on 15801-23.02",no
+15801-23.06,251-257 Grand Street,0,under construction,"P22-077 (106 homes, approved; under construction); homes counted on 15801-23.02",no
+15004-32.01,116 STORMS AVE.,101,approved,"(101 homes, approved, not started)",yes
+15004-35,116 STORMS AVE.,0,approved,"(101 homes, approved, not started); homes counted on 15004-32.01",yes
+15004-36,116 STORMS AVE.,0,approved,"(101 homes, approved, not started); homes counted on 15004-32.01",yes
+15004-37,116 STORMS AVE.,0,approved,"(101 homes, approved, not started); homes counted on 15004-32.01",yes
+15004-38,116 STORMS AVE.,0,approved,"(101 homes, approved, not started); homes counted on 15004-32.01",yes
+13805-4,58-60 Center Street; York Street; Colgate and York Street; and 214 Bright Street,100,approved,"P20-071 (100 homes, approved, not started)",yes
+13805-5,58-60 Center Street; York Street; Colgate and York Street; and 214 Bright Street,0,approved,"P20-071 (100 homes, approved, not started); homes counted on 13805-4",yes
+13805-6,58-60 Center Street; York Street; Colgate and York Street; and 214 Bright Street,0,approved,"P20-071 (100 homes, approved, not started); homes counted on 13805-4",yes
+13805-7,58-60 Center Street; York Street; Colgate and York Street; and 214 Bright Street,0,approved,"P20-071 (100 homes, approved, not started); homes counted on 13805-4",yes
+13805-8,58-60 Center Street; York Street; Colgate and York Street; and 214 Bright Street,0,approved,"P20-071 (100 homes, approved, not started); homes counted on 13805-4",yes
+22103-1,Birch House phase 2,99,approved,"(99 homes, approved, not started)",yes
+13601-1,591 Montgomery Street,98,under construction,"Z19-012 (98 homes, approved; under construction)",no
+19903-11,176 Halladay Street,96,approved,"P2026-0063 (96 homes, approved, not started)",yes
+19702-14,975 GARFIELD AVE,91,approved,"(91 homes, approved, not started)",yes
+15201-64.01,201 Summit Ave,86,under construction,"(86 homes, approved; under construction)",no
+14705-10,"791-805 West Side Avenue, 200 Delaware Avenue",84,approved,"P23-032 (84 homes, approved, not started)",yes
+14705-25,"791-805 West Side Avenue, 200 Delaware Avenue",0,approved,"P23-032 (84 homes, approved, not started); homes counted on 14705-10",yes
+14705-6,"791-805 West Side Avenue, 200 Delaware Avenue",0,approved,"P23-032 (84 homes, approved, not started); homes counted on 14705-10",yes
+14705-7,"791-805 West Side Avenue, 200 Delaware Avenue",0,approved,"P23-032 (84 homes, approved, not started); homes counted on 14705-10",yes
+14705-8,"791-805 West Side Avenue, 200 Delaware Avenue",0,approved,"P23-032 (84 homes, approved, not started); homes counted on 14705-10",yes
+14705-9,"791-805 West Side Avenue, 200 Delaware Avenue",0,approved,"P23-032 (84 homes, approved, not started); homes counted on 14705-10",yes
+15305-11.01,130 Summit Avenue,82,approved,"Z20-069 (82 homes, approved, not started)",yes
+13302-22,829 Bergen Ave,77,under construction,"P2025-0071, P23-076 (77 homes, approved; under construction)",no
+17905-10,626 Communipaw,70,approved,"P2025-0130 (70 homes, approved, not started)",yes
+17905-13,626 Communipaw,0,approved,"P2025-0130 (70 homes, approved, not started); homes counted on 17905-10",yes
+17905-14,626 Communipaw,0,approved,"P2025-0130 (70 homes, approved, not started); homes counted on 17905-10",yes
+17905-15,626 Communipaw,0,approved,"P2025-0130 (70 homes, approved, not started); homes counted on 17905-10",yes
+17202-1.01,723 Grand St,70,approved,"P2025-0176 (70 homes, approved, not started)",yes
+12309-3.01,147 Academy Street,69,approved,"P2023-0064, P2025-0257 (69 homes, approved, not started)",yes
+10803-1,17-25 Perrine Ave.,67,approved,"P2024-0044, P23-098, P23-099 (67 homes, approved, not started)",yes
+10803-2,17-25 Perrine Ave.,0,approved,"P2024-0044, P23-098, P23-099 (67 homes, approved, not started); homes counted on 10803-1",yes
+10803-3,17-25 Perrine Ave.,0,approved,"P2024-0044, P23-098, P23-099 (67 homes, approved, not started); homes counted on 10803-1",yes
+10803-4,17-25 Perrine Ave.,0,approved,"P2024-0044, P23-098, P23-099 (67 homes, approved, not started); homes counted on 10803-1",yes
+6806-1.01,81 FLEET ST.,66,approved,"(66 homes, approved, not started)",yes
+15302-1,146 Summit Avenue,64,approved,"P2024-0200 (64 homes, approved, not started)",yes
+15302-47,146 Summit Avenue,0,approved,"P2024-0200 (64 homes, approved, not started); homes counted on 15302-1",yes
+9801-14,400 SEVENTH ST.,62,approved,"(62 homes, approved, not started)",yes
+9801-15,400 SEVENTH ST.,0,approved,"(62 homes, approved, not started); homes counted on 9801-14",yes
+12204-14,216 Academy Street,60,approved,"P2023-0109 (60 homes, approved, not started)",yes
+12204-15,216 Academy Street,0,approved,"P2023-0109 (60 homes, approved, not started); homes counted on 12204-14",yes
+27201-21,311 Ocean Avenue,60,pending,"Z24-038 (60 homes, heard by the board, decision unknown)",yes
+17905-18,612-616 Communipaw Ave,59,approved,"P23-092 (59 homes, approved, not started)",yes
+17905-19,612-616 Communipaw Ave,0,approved,"P23-092 (59 homes, approved, not started); homes counted on 17905-18",yes
+17905-20,612-616 Communipaw Ave,0,approved,"P23-092 (59 homes, approved, not started); homes counted on 17905-18",yes
+17905-21,612-616 Communipaw Ave,0,approved,"P23-092 (59 homes, approved, not started); homes counted on 17905-18",yes
+17905-22,612-616 Communipaw Ave,0,approved,"P23-092 (59 homes, approved, not started); homes counted on 17905-18",yes
+7701-5,50 Dey St,56,approved,"P19-195, P2025-0171 (56 homes, approved, not started)",yes
+28001-18,1727-1733 John F Kennedy Boulevard,56,approved,"Z2024-0078, Z24-078 (56 homes, approved, not started)",yes
+28001-19,1727-1733 John F Kennedy Boulevard,0,approved,"Z2024-0078, Z24-078 (56 homes, approved, not started); homes counted on 28001-18",yes
+28001-20,1727-1733 John F Kennedy Boulevard,0,approved,"Z2024-0078, Z24-078 (56 homes, approved, not started); homes counted on 28001-18",yes
+6304-29,76-82 Liberty Avenue,53,approved,"P2023-0071 (53 homes, approved, not started)",yes
+6304-30,76-82 Liberty Avenue,0,approved,"P2023-0071 (53 homes, approved, not started); homes counted on 6304-29",yes
+6304-31,76-82 Liberty Avenue,0,approved,"P2023-0071 (53 homes, approved, not started); homes counted on 6304-29",yes
+6304-32,76-82 Liberty Avenue,0,approved,"P2023-0071 (53 homes, approved, not started); homes counted on 6304-29",yes
+15203-1,240 Fairmount Ave,53,pending,"Z26-025 (53 homes, heard by the board, decision unknown)",yes
+6001-8,216 PALISADE AVE.,51,approved,"P22-189, Z20-100 (51 homes, approved, not started)",yes
+27001-13,1-5 MLK Drive,50,approved,"P21-003 (50 homes, approved, not started)",yes
+10701-4,900 Bergen Avenue,50,approved,"P20-114 (50 homes, approved, not started)",yes
+7902-33.01,685 NEWARK AVE.,49,under construction,"(49 homes, approved; under construction)",no
+15403-12.01,632-652 Grand Street,48,approved,"P19-194, P2024-0176, P2025-0178 (48 homes, approved, not started)",yes
+5002-1,107 NEW YORK AVE,48,approved,"(48 homes, approved, not started)",yes
+16902-5.01,120 Monticello Avenue,46,approved,"P22-059 (46 homes, approved, not started)",yes
+10801-11,57 NEWKIRK ST.,45,approved,"(45 homes, approved, not started)",yes
+10801-12,57 NEWKIRK ST.,0,approved,"(45 homes, approved, not started); homes counted on 10801-11",yes
+10801-14,57 NEWKIRK ST.,0,approved,"(45 homes, approved, not started); homes counted on 10801-11",yes
+17101-40,714-716 Grand Street,44,approved,"P2025-0214 (44 homes, approved, not started)",yes
+17101-41,714-716 Grand Street,0,approved,"P2025-0214 (44 homes, approved, not started); homes counted on 17101-40",yes
+25001-66,174 M.L.KING DR.,44,approved,"(44 homes, approved, not started)",yes
+28102-1,1720 Kennedy Blvd,44,under construction,"(44 homes, approved; under construction)",no
+13204-60,140 Glenwood Ave,43,under construction,"Z22-078 (43 homes, approved; under construction)",no
+11405-2.02,144 C. COLUMBUS DR.,41,under construction,"P22-168 (41 homes, approved; under construction)",no
+29301-22,89 Ocean Avenue,40,approved,"P2025-0160 (40 homes, approved, not started)",yes
+29301-23,89 Ocean Avenue,0,approved,"P2025-0160 (40 homes, approved, not started); homes counted on 29301-22",yes
+29301-24,89 Ocean Avenue,0,approved,"P2025-0160 (40 homes, approved, not started); homes counted on 29301-22",yes
+29301-25,89 Ocean Avenue,0,approved,"P2025-0160 (40 homes, approved, not started); homes counted on 29301-22",yes
+18502-31,64 Sackett St,40,pending,"Z26-045 (40 homes, heard by the board, decision unknown)",yes
+18502-32,64 Sackett St,0,pending,"Z26-045 (40 homes, heard by the board, decision unknown); homes counted on 18502-31",yes
+18502-33,64 Sackett St,0,pending,"Z26-045 (40 homes, heard by the board, decision unknown); homes counted on 18502-31",yes
+18502-34,64 Sackett St,0,pending,"Z26-045 (40 homes, heard by the board, decision unknown); homes counted on 18502-31",yes
+10901-113,455 3rd St,39,approved,"P2025-0102, P2025-0101 (39 homes, approved, not started)",yes
+10901-134,455 3rd St,0,approved,"P2025-0102, P2025-0101 (39 homes, approved, not started); homes counted on 10901-113",yes
+18301-67,792 Communipaw Ave,38,approved,"P2024-0212 (38 homes, approved, not started)",yes
+10103-1,468-480 Manila Avenue,38,approved,"P2025-0228 (38 homes, approved, not started)",yes
+10103-10,468-480 Manila Avenue,0,approved,"P2025-0228 (38 homes, approved, not started); homes counted on 10103-1",yes
+10103-2,468-480 Manila Avenue,0,approved,"P2025-0228 (38 homes, approved, not started); homes counted on 10103-1",yes
+10103-3,468-480 Manila Avenue,0,approved,"P2025-0228 (38 homes, approved, not started); homes counted on 10103-1",yes
+10103-4,468-480 Manila Avenue,0,approved,"P2025-0228 (38 homes, approved, not started); homes counted on 10103-1",yes
+10103-5,468-480 Manila Avenue,0,approved,"P2025-0228 (38 homes, approved, not started); homes counted on 10103-1",yes
+10103-6,468-480 Manila Avenue,0,approved,"P2025-0228 (38 homes, approved, not started); homes counted on 10103-1",yes
+10103-7,468-480 Manila Avenue,0,approved,"P2025-0228 (38 homes, approved, not started); homes counted on 10103-1",yes
+10103-8,468-480 Manila Avenue,0,approved,"P2025-0228 (38 homes, approved, not started); homes counted on 10103-1",yes
+10103-9,468-480 Manila Avenue,0,approved,"P2025-0228 (38 homes, approved, not started); homes counted on 10103-1",yes
+19801-13.01,292 Arlington Ave,37,approved,"Z2025-0046, Z25-046 (37 homes, approved, not started)",yes
+15002-8.01,15002-8.01,36,pending,"P2025-0043 (36 homes, heard by the board, decision unknown)",yes
+17906-25,"103, 105 & 107 Monticello Avenue",36,approved,"P2024-0064 (36 homes, approved, not started)",yes
+17906-26,"103, 105 & 107 Monticello Avenue",0,approved,"P2024-0064 (36 homes, approved, not started); homes counted on 17906-25",yes
+17906-27,"103, 105 & 107 Monticello Avenue",0,approved,"P2024-0064 (36 homes, approved, not started); homes counted on 17906-25",yes
+18702-16.02,64 HARMON ST.,36,approved,"Z20-019, Z20-020 (36 homes, approved, not started)",yes
+19001-3,341 Johnston Avenue,35,approved,"P20-140 (35 homes, approved, not started)",yes
+19001-4,341 Johnston Avenue,0,approved,"P20-140 (35 homes, approved, not started); homes counted on 19001-3",yes
+19001-5,341 Johnston Avenue,0,approved,"P20-140 (35 homes, approved, not started); homes counted on 19001-3",yes
+7903-32.01,16 VAN REIPEN AVE.,35,approved,"P22-105 (35 homes, approved, not started)",yes
+17403-1,359-361 Johnston Avenue,35,under construction,"P2024-0173, P21-149 (35 homes, approved; under construction)",no
+17403-2,359-361 Johnston Avenue,0,under construction,"P2024-0173, P21-149 (35 homes, approved; under construction); homes counted on 17403-1",no
+9404-25.01,822-826 Pavonia Avenue,35,approved,"P2025-0137, P21-132 (35 homes, approved, not started)",yes
+9404-27,822-826 Pavonia Avenue,0,approved,"P2025-0137, P21-132 (35 homes, approved, not started); homes counted on 9404-25.01",yes
+10201-3,133 LOGAN AVENUE,35,approved,"P2023-0099 (35 homes, approved, not started)",yes
+10201-4,133 LOGAN AVENUE,0,approved,"P2023-0099 (35 homes, approved, not started); homes counted on 10201-3",yes
+30101-33.01,92 OCEAN AVE.,35,approved,"P2024-0112, P2024-0113 (35 homes, approved, not started)",yes
+18206-11,847-849 Communipaw Avenue,35,approved,"Z20-095 (35 homes, approved, not started)",yes
+15201-24,78 STORMS AVE.,35,under construction,"Z21-043 (35 homes, approved; under construction)",no
+29302-3,118 and 112 Old Bergen Road,33,pending,"Z22-016 (33 homes, heard by the board, decision unknown)",yes
+29302-4,118 and 112 Old Bergen Road,0,pending,"Z22-016 (33 homes, heard by the board, decision unknown); homes counted on 29302-3",yes
+16202-19,127 Delaware Avenue,32,pending,"Z20-092 (32 homes, heard by the board, decision unknown)",yes
+2202-1,428 CENTRAL AVE.,32,approved,"(32 homes, approved, not started)",yes
+2202-2,428 CENTRAL AVE.,0,approved,"(32 homes, approved, not started); homes counted on 2202-1",yes
+18801-5,25 Clinton Avenue,30,approved,"P21-002 (30 homes, approved, not started)",yes
+17505-10,326 Johnston Avenue,30,approved,"P2023-0055 (30 homes, approved, not started)",yes
+17505-11,326 Johnston Avenue,0,approved,"P2023-0055 (30 homes, approved, not started); homes counted on 17505-10",yes
+18406-19,662 Communipaw Ave,30,pending,"P2025-0032 (30 homes, heard by the board, decision unknown)",yes
+13204-62,"146-152 Glenwood Ave, phases 2-3",30,under construction,"Z22-079 (30 homes, approved; under construction)",no
+9601-38,272-280 Baldwin Avenue,29,pending,"Z2026-0049, Z19-065 (29 homes, application filed, undecided)",yes
+9601-39,272-280 Baldwin Avenue,0,pending,"Z2026-0049, Z19-065 (29 homes, application filed, undecided); homes counted on 9601-38",yes
+9601-40,272-280 Baldwin Avenue,0,pending,"Z2026-0049, Z19-065 (29 homes, application filed, undecided); homes counted on 9601-38",yes
+9601-41,272-280 Baldwin Avenue,0,pending,"Z2026-0049, Z19-065 (29 homes, application filed, undecided); homes counted on 9601-38",yes
+9601-42,272-280 Baldwin Avenue,0,pending,"Z2026-0049, Z19-065 (29 homes, application filed, undecided); homes counted on 9601-38",yes
+20102-40.01,373 Communipaw Avenue,28,approved,"P2024-0206 (28 homes, approved, not started)",yes
+11405-6,155 Newark Avenue,28,under construction,"P2023-0085, P2025-0163, Z21-039 (28 homes, approved; under construction)",no
+17902-15.01,577 JACKSON AVE.,28,under construction,"(28 homes, approved; under construction)",no
+10601-27.01,833-835 Pavonia Avenue,26,approved,"P2025-0195, P21-112 (26 homes, approved, not started)",yes
+10301-40,141-143 Broadway,26,pending,"Z20-044 (26 homes, heard by the board, decision unknown)",yes
+10301-41,141-143 Broadway,0,pending,"Z20-044 (26 homes, heard by the board, decision unknown); homes counted on 10301-40",yes
+10301-42,141-143 Broadway,0,pending,"Z20-044 (26 homes, heard by the board, decision unknown); homes counted on 10301-40",yes
+22605-1,336-342 MLK Drive,25,under construction,"P21-072 (25 homes, approved; under construction)",no
+25603-3,124-126 Martin Luther King Drive,25,approved,"P20-124 (25 homes, approved, not started)",yes
+25603-4,124-126 Martin Luther King Drive,0,approved,"P20-124 (25 homes, approved, not started); homes counted on 25603-3",yes
+8202-2,14 OAKLAND AVE.,25,approved,"(25 homes, approved, not started)",yes
+8202-3,14 OAKLAND AVE.,0,approved,"(25 homes, approved, not started); homes counted on 8202-2",yes
+1703-52,626 Palisade Ave,24,approved,"Z2024-0011, Z24-011 (24 homes, approved, not started)",yes
+12308-6,191-193 Academy Street,23,approved,"P22-187 (23 homes, approved, not started)",yes
+12308-7,191-193 Academy Street,0,approved,"P22-187 (23 homes, approved, not started); homes counted on 12308-6",yes
+15203-4,85-87 Storms Ave,23,approved,"P21-093 (23 homes, approved, not started)",yes
+15203-5,85-87 Storms Ave,0,approved,"P21-093 (23 homes, approved, not started); homes counted on 15203-4",yes
+19401-19.05,427 Bergen Ave,23,under construction,"P2025-0038 (23 homes, approved; under construction)",no
+16701-24.01,143-145 Monticello Ave,22,approved,"P21-059 (22 homes, approved, not started)",yes
+16803-75.01,170-174 Monticello Ave,22,under construction,"P20-145 (22 homes, approved; under construction)",no
+18603-34,30 Clinton Ave,22,pending,"Z25-035 (22 homes, heard by the board, decision unknown)",yes
+12204-23,236 ACADEMY ST.,21,under construction,"P21-023 (21 homes, approved; under construction)",no
+12204-24,236 ACADEMY ST.,0,under construction,"P21-023 (21 homes, approved; under construction); homes counted on 12204-23",no
+11004-6,285 Newark Ave,21,approved,"P2024-0119 (21 homes, approved, not started)",yes
+18603-17.01,565 Communipaw Ave,21,pending,"P2024-0099 (21 homes, heard by the board, decision unknown)",yes
+15004-40,16-20 Nevin Street,20,approved,"P19-171 (20 homes, approved, not started)",yes
+15004-41,16-20 Nevin Street,0,approved,"P19-171 (20 homes, approved, not started); homes counted on 15004-40",yes
+15004-42,16-20 Nevin Street,0,approved,"P19-171 (20 homes, approved, not started); homes counted on 15004-40",yes
+9202-4.01,27-29 Fayette Ave,20,under construction,"P2024-0002, P22-210 (20 homes, approved; under construction)",no
+19001-8,369-371 Whiton Street,20,approved,"P21-030 (20 homes, approved, not started)",yes
+12303-2,16 Front Street,20,approved,"P22-074 (20 homes, approved, not started)",yes
+15802-25.01,300 Communipaw Avenue,20,approved,"P2023-0043, P23-043 (20 homes, approved, not started)",yes
+11002-2,383 FOURTH ST.,20,approved,"(20 homes, approved, not started)",yes
+11002-3,383 FOURTH ST.,0,approved,"(20 homes, approved, not started); homes counted on 11002-2",yes
+11002-4,383 FOURTH ST.,0,approved,"(20 homes, approved, not started); homes counted on 11002-2",yes
+11002-5,383 FOURTH ST.,0,approved,"(20 homes, approved, not started); homes counted on 11002-2",yes
+15104-2.01,18 ORCHARD ST.,19,approved,"(19 homes, approved, not started)",yes
+23404-30,241 M.L. King Drive,18,approved,"P2026-0012, P21-013 (18 homes, approved, not started)",yes
+20102-36,385-387 Communipaw Avenue,18,approved,"P22-129 (18 homes, approved, not started)",yes
+20102-37,385-387 Communipaw Avenue,0,approved,"P22-129 (18 homes, approved, not started); homes counted on 20102-36",yes
+22604-24,314-316 Martin Luther King Drive,18,approved,"P23-109 (18 homes, approved, not started)",yes
+5705-26.01,121 OAKLAND AVE.,18,under construction,"Z22-058 (18 homes, approved; under construction)",no
+13204-69,850 West Side Avenue,18,under construction,"Z24-045 (18 homes, approved; under construction)",no
+9806-6.01,17 DIVISION ST.,18,approved,"(18 homes, approved, not started)",yes
+19303-55.02,296 UNION ST.,18,approved,"(18 homes, approved, not started)",yes
+10802-8,394 Summit Ave,17,approved,"P2025-0188, P23-067 (17 homes, approved, not started)",yes
+28001-22,1721 Kennedy Boulevard,17,pending,"P2025-0253 (17 homes, heard by the board, decision unknown)",yes
+28001-23,1721 Kennedy Boulevard,0,pending,"P2025-0253 (17 homes, heard by the board, decision unknown); homes counted on 28001-22",yes
+23501-35,13 Bostwick Ave,17,pending,"P2026-0026 (17 homes, application filed, undecided)",yes
+9803-8,364 SIXTH ST.,17,approved,"(17 homes, approved, not started)",yes
+11001-6,325-329 Newark Avenue,16,approved,"P20-117 (16 homes, approved, not started)",yes
+12107-27,150 Vroom Street,16,approved,"P20-090, P2023-0087 (16 homes, approved, not started)",yes
+12107-28,150 Vroom Street,0,approved,"P20-090, P2023-0087 (16 homes, approved, not started); homes counted on 12107-27",yes
+20803-38.01,403-405 West Side Ave,16,approved,"P21-073 (16 homes, approved, not started)",yes
+17201-1,743 GRAND ST.,16,approved,"P21-081 (16 homes, approved, not started)",yes
+30003-28,135 Garfield Avenue,16,approved,"P2024-0035 (16 homes, approved, not started)",yes
+13801-8,111 COLDEN ST.,16,approved,"P2024-0102 (16 homes, approved, not started)",yes
+14803-1,810 WEST SIDE AVE.,16,approved,"P2024-0243, P2026-0109, P2026-0110 (16 homes, approved, not started)",yes
+14803-74,810 WEST SIDE AVE.,0,approved,"P2024-0243, P2026-0109, P2026-0110 (16 homes, approved, not started); homes counted on 14803-1",yes
+14803-75,810 WEST SIDE AVE.,0,approved,"P2024-0243, P2026-0109, P2026-0110 (16 homes, approved, not started); homes counted on 14803-1",yes
+14803-76,810 WEST SIDE AVE.,0,approved,"P2024-0243, P2026-0109, P2026-0110 (16 homes, approved, not started); homes counted on 14803-1",yes
+3801-26,300 Central Avenue,16,pending,"P2024-0198 (16 homes, heard by the board, decision unknown)",yes
+15003-20,250 Fairmount Ave,16,approved,"(16 homes, approved, not started)",yes
+501-1,3716 Kennedy Blvd,16,under construction,"(16 homes, approved; under construction)",no
+12704-14,167-169 Newark Ave,15,approved,"P2024-0244 (15 homes, approved, not started)",yes
+27203-10,275-279 OCEAN AVE.,15,approved,"Z22-029 (15 homes, approved, not started)",yes
+15003-17,101 STORMS AVE.,14,under construction,"P22-160, Z21-086 (14 homes, approved; under construction)",no
+5103-10,152 Ogden Avenue,14,approved,"P22-140 (14 homes, approved, not started)",yes
+5704-3,109 Beacon Ave.,14,approved,"P2025-0052 (14 homes, approved, not started)",yes
+5704-4,109 Beacon Ave.,0,approved,"P2025-0052 (14 homes, approved, not started); homes counted on 5704-3",yes
+24001-2,183 Bayview Ave,14,approved,"P2025-0226 (14 homes, approved, not started)",yes
+12303-7,146 Academy Street,14,approved,"P2025-0161 (14 homes, approved, not started)",yes
+8304-32,81 Palisade Avenue,14,approved,"P2023-0026 (14 homes, approved, not started)",yes
+13203-34,88 HIGHLAND AVE.,14,under construction,"Z21-045 (14 homes, approved; under construction)",no
+13303-24,32 GLENWOOD AVE.,14,approved,"Z22-028 (14 homes, approved, not started)",yes
+4404-22,83 HUTTON ST.,14,under construction,"Z22-057 (14 homes, approved; under construction)",no
+2205-15,166 HANCOCK AVE.,13,under construction,"Z21-085 (13 homes, approved; under construction)",no
+14403-1,83 - 89 Morris Street,13,under construction,"Z24-044 (13 homes, approved; under construction)",no
+14403-5,83 - 89 Morris Street,0,under construction,"Z24-044 (13 homes, approved; under construction); homes counted on 14403-1",no
+9404-33,810 Pavonia Avenue,12,approved,"P21-065 (12 homes, approved, not started)",yes
+9902-1,306-310 Newark Ave,12,approved,"P23-102 (12 homes, approved, not started)",yes
+27004-46,296 Old Bergen Rd,12,pending,"P2023-0084 (12 homes, heard by the board, decision unknown)",yes
+27005-43.01,1768-1768.5 JFK Blvd,12,approved,"Z21-084 (12 homes, approved, not started)",yes
+11902-4,329 SIP AVE.,12,approved,"(12 homes, approved, not started)",yes
+10404-4.01,23 Marion Place,11,under construction,"P2024-0120 (11 homes, approved; under construction)",no
+2401-14,538 Palisade Ave,11,approved,"P2024-0124 (11 homes, approved, not started)",yes
+2401-15,538 Palisade Ave,0,approved,"P2024-0124 (11 homes, approved, not started); homes counted on 2401-14",yes
+2401-16,538 Palisade Ave,0,approved,"P2024-0124 (11 homes, approved, not started); homes counted on 2401-14",yes
+2304-25,569 Palisade Avenue,11,approved,"P2025-0073 (11 homes, approved, not started)",yes
+13504-2,43 JORDAN AVE.,11,approved,"(11 homes, approved, not started)",yes
+15203-26,37 STORMS AVE.,11,approved,"(11 homes, approved, not started)",yes
+2805-29,421 Central Avenue,10,under construction,"P2023-0006 (10 homes, approved; under construction)",no
+2805-30,421 Central Avenue,0,under construction,"P2023-0006 (10 homes, approved; under construction); homes counted on 2805-29",no
+21305-12,285 Forrest Street,10,approved,"P2023-0024 (10 homes, approved, not started)",yes
+19003-10,85-87 Monitor Street,10,approved,"P2023-0009 (10 homes, approved, not started)",yes
+2605-1,3438 John F Kennedy Boulevard,10,approved,"P2024-0071 (10 homes, approved, not started)",yes
+27005-5.01,319-321 Old Bergen Road,10,approved,"Z20-025 (10 homes, approved, not started)",yes
+27005-5.02,319-321 Old Bergen Road,0,approved,"Z20-025 (10 homes, approved, not started); homes counted on 27005-5.01",yes
+10005-24,238-240 7th St.,10,approved,"Z21-074 (10 homes, approved, not started)",yes
+13902-23,443-447 JERSEY AVE.,10,approved,"Z22-021 (10 homes, approved, not started)",yes
+12906-16,39 WAYNE ST.,10,approved,"(10 homes, approved, not started)",yes
+3902-35.01,415 Palisade Avenue,9,approved,"P20-087, P2024-0070 (9 homes, approved, not started)",yes
+11002-6,373 Fourth Street,9,approved,"P2023-0043 (9 homes, approved, not started)",yes
+11002-7,373 Fourth Street,0,approved,"P2023-0043 (9 homes, approved, not started); homes counted on 11002-6",yes
+22101-29,194 & 196 Culver Avenue,9,under construction,"P2024-0242 (9 homes, approved; under construction)",no
+22101-30,194 & 196 Culver Avenue,0,under construction,"P2024-0242 (9 homes, approved; under construction); homes counted on 22101-29",no
+12001-34,916A & 918 West Side Avenue,9,approved,"P2024-0240 (9 homes, approved, not started)",yes
+12001-35,916A & 918 West Side Avenue,0,approved,"P2024-0240 (9 homes, approved, not started); homes counted on 12001-34",yes
+4902-1,130 Central Ave,9,approved,"P2025-0186 (9 homes, approved, not started)",yes
+2101-15,91-93 Paterson Street,9,approved,"Z19-069 (9 homes, approved, not started)",yes
+2101-16,91-93 Paterson Street,0,approved,"Z19-069 (9 homes, approved, not started); homes counted on 2101-15",yes
+28102-17,203 DANFORTH AVE.,9,approved,"Z21-072 (9 homes, approved, not started)",yes
+5701-2,30-32 Central Avenue,9,approved,"Z22-087 (9 homes, approved, not started)",yes
+13302-24,819 BERGEN AVENUE,9,approved,"Z24-016 (9 homes, approved, not started)",yes
+13302-28,819 BERGEN AVENUE,0,approved,"Z24-016 (9 homes, approved, not started); homes counted on 13302-24",yes
+13501-10,482 MERCER ST.,9,approved,"(9 homes, approved, not started)",yes
+26302-4,203 STEVENS AVE.,9,under construction,"(9 homes, approved; under construction)",no
+16802-67,178 Monticello Ave,8,approved,"P23-090 (8 homes, approved, not started)",yes
+11101-10,319-321 Fourth Street,8,under construction,"P23-075 (8 homes, approved; under construction)",no
+11101-11,319-321 Fourth Street,0,under construction,"P23-075 (8 homes, approved; under construction); homes counted on 11101-10",no
+7806-23,866 Newark Avenue,8,under construction,"P22-206 (8 homes, approved; under construction)",no
+7902-58,54 Cottage St.,8,approved,"P2024-0034, P22-021 (8 homes, approved, not started)",yes
+4404-3,252 Central Ave,8,approved,"P2024-0222, P2026-0067, P22-116 (8 homes, approved, not started)",yes
+3701-34,253 Central Avenue,8,pending,"P22-117 (8 homes, heard by the board, decision unknown)",yes
+17905-23,610 COMMUNIPAW AVE.,8,approved,"P2024-0110, P22-053 (8 homes, approved, not started)",yes
+30101-3,89 Neptune Ave,8,approved,"P2024-0207 (8 homes, approved, not started)",yes
+2605-40,114 Lincoln Street,8,approved,"P2025-0025 (8 homes, approved, not started)",yes
+21401-52,740 Ocean Avenue,8,pending,"Z20-096, Z21-067 (8 homes, heard by the board, decision unknown)",yes
+10502-52,79 Romaine Avenue,8,pending,"Z22-022 (8 homes, heard by the board, decision unknown)",yes
+8202-14,55 WASHBURN ST.,8,approved,"(8 homes, approved, not started)",yes
+28904-12,370-372 Princeton Avenue,7,approved,"P20-072, P2024-0047 (7 homes, approved, not started)",yes
+28904-13,370-372 Princeton Avenue,0,approved,"P20-072, P2024-0047 (7 homes, approved, not started); homes counted on 28904-12",yes
+22102-16,169 CULVER AVE.,7,approved,"P22-082 (7 homes, approved, not started)",yes
+11107-6,344 Second Street,7,approved,"P23-020 (7 homes, approved, not started)",yes
+10803-49,26 Perrine Avenue,7,pending,"P21-060 (7 homes, heard by the board, decision unknown)",yes
+4601-37,179 Liberty Ave,7,approved,"P2026-0009 (7 homes, approved, not started)",yes
+20201-13,260 PACIFIC AVE.,7,approved,"(7 homes, approved, not started)",yes
+29301-17,99 OCEAN AVE.,7,approved,"(7 homes, approved, not started)",yes
+19003-18,278 Pine Street,6,under construction,"P19-169 (6 homes, approved; under construction)",no
+1402-3,99-101 Graham St.,6,approved,"P22-215 (6 homes, approved, not started)",yes
+1402-4,99-101 Graham St.,0,approved,"P22-215 (6 homes, approved, not started); homes counted on 1402-3",yes
+9401-7,823 NEWARK AVE.,6,approved,"P23-056 (6 homes, approved, not started)",yes
+17402-15,292 Van Horne,6,pending,"P2025-0138 (6 homes, heard by the board, decision unknown)",yes
+14205-9,215 Van Vorst St,6,approved,"P2023-0039 (6 homes, approved, not started)",yes
+2802-2,982 Summit Avenue,6,under construction,"P2024-0072 (6 homes, approved; under construction)",no
+15302-44,67 Clifton Place,6,pending,"Z20-017 (6 homes, heard by the board, decision unknown)",yes
+22701-34,664 Ocean Avenue,6,pending,"Z21-001 (6 homes, heard by the board, decision unknown)",yes
+16902-29,75 Crescent Ave,6,approved,"Z21-082 (6 homes, approved, not started)",yes
+3804-3,173 Webster Ave,6,pending,"Z21-083 (6 homes, heard by the board, decision unknown)",yes
+15004-4,9 Nevin St.,6,approved,"Z22-031 (6 homes, approved, not started)",yes
+25501-15,1811 John F. Kennedy Blvd.,6,pending,"Z23-001 (6 homes, heard by the board, decision unknown)",yes
+5903-28,26 Beacon Ave,6,approved,"Z2024-0069, Z24-069 (6 homes, approved, not started)",yes
+14705-11,789 Westside Avenue,5,pending,"P22-050 (5 homes, heard by the board, decision unknown)",yes
+11507-4,195 Bay Street,5,pending,"P22-083 (5 homes, heard by the board, decision unknown)",yes
+4701-46,69 Lake Street,5,approved,"P2025-0091 (5 homes, approved, not started)",yes
+1202-15,240 Terrace Ave,5,under construction,"P2025-0083 (5 homes, approved; under construction)",no
+29502-39,28-30 Winfield Ave,5,approved,"P2025-0070 (5 homes, approved, not started)",yes
+2003-29,186 Terrace Avenue,5,approved,"P2025-0166 (5 homes, approved, not started)",yes
+4301-16,59 Montrose,5,approved,"Z22-069 (5 homes, approved, not started)",yes
+12003-2,219 Sip Avenue,5,approved,"Z2025-0011, Z25-011 (5 homes, approved, not started)",yes
+11303-18,211 Fifth Street,4,approved,"P20-101 (4 homes, approved, not started)",yes
+20201-29,355 Communipaw Avenue,4,pending,"P21-103 (4 homes, heard by the board, decision unknown)",yes
+25101-22,477 Ocean Avenue,4,pending,"P21-068 (4 homes, heard by the board, decision unknown)",yes
+10503-30,88 ROMAINE AVE.,4,under construction,"P21-111 (4 homes, approved; under construction)",no
+11201-13,301 Seventh Street,4,approved,"P20-126 (4 homes, approved, not started)",yes
+9604-6,107 Magnolia Avenue,4,approved,"P23-008 (4 homes, approved, not started)",yes
+8502-3,352 Pavonia Avenue,4,pending,"P22-199 (4 homes, heard by the board, decision unknown)",yes
+14105-3,292 Grand Street,4,approved,"P21-165 (4 homes, approved, not started)",yes
+20201-22,278 Pacific Avenue,4,pending,"P21-160 (4 homes, heard by the board, decision unknown)",yes
+6303-2,61 Liberty Ave,4,approved,"P2023-0077, P22-065 (4 homes, approved, not started)",yes
+20303-21,279 Communipaw Avenue,4,pending,"P22-092 (4 homes, heard by the board, decision unknown)",yes
+11010-4,270-272 Newark Ave,4,approved,"P2024-0196, P21-097 (4 homes, approved, not started)",yes
+11106-7,305 Third St,4,under construction,"P2024-0158 (4 homes, approved; under construction)",no
+3304-46,285 LIBERTY AVENUE,4,under construction,"P2024-0139 (4 homes, approved; under construction)",no
+14701-5,221 – 223 Nunda Ave,4,under construction,"P2024-0165 (4 homes, approved; under construction)",no
+14106-37,24 Bright St,4,pending,"P2024-0117 (4 homes, heard by the board, decision unknown)",yes
+20102-67,209 Halladay Street,4,under construction,"P2024-0227 (4 homes, approved; under construction)",no
+20102-68,209 Halladay Street,0,under construction,"P2024-0227 (4 homes, approved; under construction); homes counted on 20102-67",no
+14105-2,294 Grand Street,4,approved,"P2024-0218 (4 homes, approved, not started)",yes
+11402-26,230 First Street,4,pending,"P2024-0215 (4 homes, heard by the board, decision unknown)",yes
+15201-48,3 Orchard St,4,approved,"P2024-0223 (4 homes, approved, not started)",yes
+16301-34,391 Fairmount Ave,4,approved,"P2025-0134 (4 homes, approved, not started)",yes
+2001-2,208 Thorne Street,4,approved,"P2025-0113 (4 homes, approved, not started)",yes
+11102-13,300 3rd Street,4,approved,"P2025-0062 (4 homes, approved, not started)",yes
+1705-8,421 New York Ave,4,approved,"P2025-0141 (4 homes, approved, not started)",yes
+14602-30,202 Plainfield Ave,4,approved,"P2025-0150 (4 homes, approved, not started)",yes
+12901-29,68 Wayne St,4,approved,"P2025-0008 (4 homes, approved, not started)",yes
+12901-28,66 Wayne St,4,approved,"P2025-0009 (4 homes, approved, not started)",yes
+11106-4,311 Third St,4,approved,"P2025-0190 (4 homes, approved, not started)",yes
+11108-41,44 Coles St,4,approved,"P2025-0191 (4 homes, approved, not started)",yes
+14601-7.01,219 Freeman Ave,4,approved,"P2025-0172 (4 homes, approved, not started)",yes
+29301-14,115 Neptune Avenue,4,pending,"P2025-0017 (4 homes, heard by the board, decision unknown)",yes
+29301-13,117 Neptune Avenue,4,pending,"P2025-0018 (4 homes, heard by the board, decision unknown)",yes
+2904-18,197 Webster Ave,4,approved,"P2025-0239 (4 homes, approved, not started)",yes
+2904-17,198 Webster Ave,4,approved,"P2025-0240 (4 homes, approved, not started)",yes
+14704-34.01,206 Olean Avenue,4,pending,"P2026-0049 (4 homes, heard by the board, decision unknown)",yes
+24103-20,"35 Wegman Parkway Block 24103, Lot 20",4,pending,"P2025-0270 (4 homes, heard by the board, decision unknown)",yes
+14106-38,26 Bright St,4,pending,"P2025-0255 (4 homes, heard by the board, decision unknown)",yes
+10601-21,74 Tonnele Avenue,4,approved,"P2024-0195 (4 homes, approved, not started)",yes
+5902-39,34 Laidlaw Ave,4,approved,"P2026-0077 (4 homes, approved, not started)",yes
+2305-44,511 Palisade Avenue,4,approved,"P2023-0105 (4 homes, approved, not started)",yes
+7905-14,47 Van Reipen Avenue,4,approved,"P2023-0080 (4 homes, approved, not started)",yes
+1703-35,457 Ogden Ave,4,under construction,"P2024-0123 (4 homes, approved; under construction)",no
+13902-25,88 Bright Street,4,approved,"P22-061 (4 homes, approved, not started)",yes
+2103-25,184 South St,4,pending,"P2026-0098 (4 homes, heard by the board, decision unknown)",yes
+2802-1,978 SUMMIT AVE.,4,approved,"(4 homes, approved, not started)",yes
+2905-42,204 WEBSTER AVE,4,under construction,"(4 homes, approved; under construction)",no
+10006-42,290 SEVENTH ST.,4,approved,"(4 homes, approved, not started)",yes
+11403-21,218 BAY ST.,4,approved,"(4 homes, approved, not started)",yes
+20602-20,69 BOYD AVE.,4,under construction,"(4 homes, approved; under construction)",no
+24902-2.02,22 BERGEN AVE.,4,approved,"(4 homes, approved, not started)",yes
+24902-2.03,24 BERGEN AVE.,4,approved,"(4 homes, approved, not started)",yes
+24904-2,62 BERGEN AVE,4,under construction,"(4 homes, approved; under construction)",no
+13204-58,128 Glenwood Ave,4,approved,"Z25-020 (4 homes, approved, not started)",yes
+15302-15,184 Summit Ave,4,under construction,"(4 homes, approved; under construction)",no
+13905-11,89 Bright Street,3,under construction,"P20-091 (3 homes, approved; under construction)",no
+15003-9,119 Storms,3,approved,"P23-010 (3 homes, approved, not started)",yes
+21102-48,57 Virginia Avenue,3,approved,"P23-101 (3 homes, approved, not started)",yes
+14105-5,288 Grand Street,3,pending,"P22-169 (3 homes, heard by the board, decision unknown)",yes
+5905-14,53 Beacon Avenue,3,approved,"P2025-0099 (3 homes, approved, not started)",yes
+15201-47,7 Orchard St,3,approved,"P2025-0196 (3 homes, approved, not started)",yes
+6601-36,676 Summit Avenue,3,approved,"P2025-0242 (3 homes, approved, not started)",yes
+1705-26,387 New York Ave,3,approved,"P2023-0089 (3 homes, approved, not started)",yes
+12201-3,68 JORDAN AVE.,3,under construction,"(3 homes, approved; under construction)",no
+23802-69,6 STEGMAN PL.,3,under construction,"(3 homes, approved; under construction)",no
+30104-25,183 PRINCETON AVENUE,3,approved,"(3 homes, approved, not started)",yes
+1505-12,123 North St,3,under construction,"(3 homes, approved; under construction)",no
+1505-7,133 North St,3,under construction,"(3 homes, approved; under construction)",no
+20801-47,260 Ege Ave,3,under construction,"(3 homes, approved; under construction)",no
+2804-43,34 Charles St,3,under construction,"(3 homes, approved; under construction)",no
+1507-25,10 BLEECKER ST.,2,under construction,"(2 homes, approved; under construction)",no
+2801-45,190 GRIFFITH ST.,2,under construction,"(2 homes, approved; under construction)",no
+6602-19,122 ST. PAULS AVE.,2,under construction,"(2 homes, approved; under construction)",no
+11108-6,285.5 THIRD STREET,2,approved,"(2 homes, approved, not started)",yes
+12406-10,445 MERCER ST.,2,approved,"(2 homes, approved, not started)",yes
+12406-11,443 MERCER ST.,2,under construction,"(2 homes, approved; under construction)",no
+14203-30.02,148 MORRIS ST.,2,approved,"(2 homes, approved, not started)",yes
+14203-30.03,150 MORRIS ST.,2,approved,"(2 homes, approved, not started)",yes
+14203-30.04,152 MORRIS ST.,2,approved,"(2 homes, approved, not started)",yes
+14203-30.05,154 MORRIS ST.,2,approved,"(2 homes, approved, not started)",yes
+14203-30.06,156 MORRIS ST.,2,approved,"(2 homes, approved, not started)",yes
+14703-13,199 OLEAN AVE.,2,approved,"(2 homes, approved, not started)",yes
+14703-14,197 OLEAN AVE.,2,approved,"(2 homes, approved, not started)",yes
+15203-2,252 MONTICELLO AVE.,2,approved,"(2 homes, approved, not started)",yes
+19007-30,328 HALLADAY ST.,2,approved,"(2 homes, approved, not started)",yes
+19603-7,349 ARLINGTON AVE.,2,under construction,"(2 homes, approved; under construction)",no
+19703-28,344 RANDOLPH AVE.,2,approved,"(2 homes, approved, not started)",yes
+20101-63,165 VAN HORNE ST.,2,under construction,"(2 homes, approved; under construction)",no
+20302-16,31 MONITOR ST.,2,under construction,"(2 homes, approved; under construction)",no
+20302-17,29A MONITOR ST.,2,under construction,"(2 homes, approved; under construction)",no
+24904-9,231 DWIGHT ST.,14,under construction,"(14 homes, approved; under construction)",no
+2204-37,235 Sherman Ave,2,approved,"(2 homes, approved, not started)",yes
+2701-16,217 Griffith St,2,under construction,"(2 homes, approved; under construction)",no
+28801-6,51 Cator Ave,2,under construction,"(2 homes, approved; under construction)",no
+5804-26.02,70 Jefferson Ave,2,under construction,"(2 homes, approved; under construction)",no
+19002-15,84 MAPLE ST.,1,approved,"(1 homes, approved, not started)",yes
+11804-1,355 Sip Ave,1,under construction,"(1 homes, approved; under construction)",no
+11509-3,352 Marin Blvd,0,none,,no

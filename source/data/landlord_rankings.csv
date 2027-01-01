@@ -1,0 +1,1473 @@
+portfolio_id,portfolio_name,confidence,lots,homes,small_registrations,small_pulled_share,small_inspected,small_units,small_violations,rate_per_10,range_low,range_high,difference_low,difference_high,inspected_since_2021,large_inspected,large_units,large_rate_per_10,open_balance,open_judgments,verdict
+P00020,MONTICELLO EQUITY PROPERTIES,medium,24,132,5,100%,5,24,165,68.8,42.5,101.1,16.1,75.3,100%,0,0,,696,0,above baseline
+P00089,406-408 CENTRAL AVE LLC,medium,12,36,5,100%,5,29,189,65.2,49.7,85.0,23.8,58.6,100%,0,0,,55534,2,above baseline
+P00270,116 DUNCAN REALTY LLC,high,6,21,5,100%,5,21,129,61.4,29.1,91.9,2.3,64.0,100%,0,0,,522,0,above baseline
+P00103,137 MYRTLE AVE LLC,medium,11,36,5,100%,5,25,151,60.4,30.0,85.8,3.9,59.8,80%,0,0,,0,0,above baseline
+P03132,240 JEWETT AVE ASSOCIATES LLC,medium,5,37,6,100%,6,37,199,53.8,28.9,82.8,1.8,56.0,83%,0,0,,35561,0,above baseline
+P00117,47 GRANT AVE LLC,high,10,53,7,100%,7,48,255,53.1,36.0,66.7,9.1,40.2,100%,0,0,,0,0,above baseline
+P00063,JCL REALTY HOLDINGS II LLC,medium,14,40,9,100%,9,31,163,52.6,31.2,77.5,4.3,51.6,89%,0,0,,492897,12,above baseline
+P00084,92 NARAYANA LLC,medium,12,53,5,100%,5,34,176,51.8,39.4,63.8,12.6,36.9,100%,0,0,,0,0,above baseline
+P00343,28 SPRUCE LLC,high,5,20,5,100%,5,20,102,51.0,40.0,64.0,13.1,37.2,100%,0,0,,0,0,above baseline
+P00080,private individual,high,13,108,6,100%,6,34,172,50.6,33.9,73.6,7.0,47.4,100%,3,72,38.2,13714,1,above baseline
+P00371,private individual,medium,14,101,13,100%,13,84,413,49.2,30.2,70.3,3.3,43.6,92%,1,21,23.8,452547,0,above baseline
+P00130,private individual,high,11,91,8,100%,8,68,311,45.7,34.5,62.7,7.4,36.2,100%,1,21,32.9,0,0,above baseline
+P00205,62 RUTGERS HOLDINGS LLC,high,8,64,7,100%,7,58,251,43.3,33.4,55.6,6.3,29.5,100%,0,0,,18136,5,above baseline
+P00050,private individual,medium,20,117,10,100%,10,65,280,43.1,30.7,53.4,3.8,26.9,100%,2,42,66.9,18219,1,above baseline
+P00102,GHAI LLC,medium,11,57,5,100%,5,24,102,42.5,27.8,61.0,0.4,33.9,100%,1,28,26.1,675,0,above baseline
+P03049,166 JEWETT AVE JC LLC,medium,5,71,5,100%,5,72,296,41.1,35.9,46.4,8.9,20.4,100%,0,0,,30983,0,above baseline
+P00031,551 HOLDING LLC,medium,20,132,14,100%,14,83,336,40.5,28.8,53.4,1.5,27.1,79%,1,41,1.7,3581,0,above baseline
+P00017,AXIAL PARTNERS,medium,29,451,18,100%,18,140,531,37.9,28.2,47.6,0.9,21.2,94%,11,314,35.3,494909,10,above baseline
+P00140,JERSEY MOUNTAINS 4 LLC,high,9,26,5,100%,5,20,75,37.5,30.0,54.7,1.9,28.8,100%,0,0,,24531,5,above baseline
+P00024,private individual,medium,27,100,16,88%,14,71,255,35.9,27.5,47.4,0.4,21.2,100%,0,0,,625,1,above baseline
+P00218,ZDM LLC,high,7,30,5,100%,5,28,52,18.6,8.8,24.2,-18.8,-1.7,60%,0,0,,0,0,below baseline
+P00043,private individual,medium,22,526,9,100%,9,147,257,17.5,11.4,24.0,-16.0,-2.3,89%,12,380,18.0,41368,8,below baseline
+P00081,private individual,high,12,77,8,100%,8,50,85,17.0,9.7,24.4,-17.2,-2.0,100%,1,29,15.2,0,0,below baseline
+P00333,206 PHOENIX LLC,high,5,45,5,100%,5,45,76,16.9,5.6,26.3,-21.0,-0.0,80%,0,0,,0,0,below baseline
+P00016,private individual,medium,26,54,11,100%,11,35,55,15.7,6.9,24.7,-20.3,-1.9,100%,0,0,,0,0,below baseline
+P00214,CHENG S REALTY CORP,high,7,34,6,100%,6,33,42,12.7,8.0,21.5,-20.7,-4.6,100%,0,0,,0,0,below baseline
+P00022,private individual,medium,25,597,9,100%,9,56,71,12.7,4.8,21.8,-22.5,-4.8,100%,6,518,3.4,6492,6,below baseline
+P00018,private individual,medium,24,49,5,100%,5,34,43,12.6,8.7,16.4,-19.1,-9.2,100%,0,0,,0,0,below baseline
+P00334,private individual,low - review,32,249,25,100%,25,186,229,12.3,7.2,18.3,-20.2,-8.0,92%,2,51,15.7,1173,1,below baseline
+P00090,1045 WEST SIDE AVENUE LLC,medium,12,28,5,100%,5,19,21,11.1,2.2,18.1,-24.7,-7.7,100%,0,0,,0,0,below baseline
+P00131,CAMBER PROPERTY GROUP,high,9,74,9,100%,9,74,77,10.4,5.2,16.0,-22.2,-10.1,100%,0,0,,1934,0,below baseline
+P00055,private individual,medium,20,216,17,100%,16,121,122,10.1,4.6,16.5,-22.4,-9.7,88%,1,46,10.9,1673,2,below baseline
+P00023,private individual,low - review,46,673,23,100%,23,236,203,8.6,5.8,11.9,-22.1,-14.0,83%,15,436,4.4,525,2,below baseline
+P00046,MYNENI PROPERTIES,medium,18,284,7,100%,7,59,49,8.3,2.8,18.4,-24.7,-8.0,86%,1,68,32.1,825,0,below baseline
+P00101,private individual,medium,11,51,10,100%,10,50,34,6.8,2.5,12.3,-25.2,-13.9,100%,0,0,,286,1,below baseline
+P00262,SEVENTH STREET LLC,high,6,52,6,100%,6,52,35,6.7,3.5,10.0,-24.2,-15.9,100%,0,0,,0,0,below baseline
+P00001,private individual,medium,93,1901,10,100%,10,95,40,4.2,1.9,7.1,-26.1,-18.6,90%,8,868,1.4,3556,1,below baseline
+P00065,358-360 CENTRAL AVE LLC,high,14,33,5,100%,5,20,5,2.5,0.0,8.8,-28.8,-17.2,40%,0,0,,0,0,below baseline
+P00261,REDWOOD HOMES INC,high,6,89,5,100%,5,19,2,1.1,0.0,2.1,-28.5,-22.8,100%,1,70,2.4,0,0,below baseline
+P00336,107 WAYNE ST LLC,high,5,32,5,100%,5,32,0,0.0,0.0,0.0,-29.6,-24.2,100%,0,0,,0,0,below baseline
+P00350,private individual,high,5,16,5,100%,5,16,0,0.0,0.0,0.0,-29.6,-24.2,100%,0,0,,0,0,below baseline
+P00361,private individual,medium,9,24,6,83%,5,16,90,56.2,26.9,97.6,-0.6,71.6,100%,0,0,,1350,1,within range
+P00342,JERSEY CITY TWO LLC,high,5,20,5,100%,5,20,101,50.5,24.0,79.5,-3.8,52.3,80%,0,0,,0,1,within range
+P00085,private individual,high,12,52,5,100%,5,40,169,42.2,27.0,58.1,-0.1,31.8,80%,0,0,,862,1,within range
+P00264,TERINA HOLDINGS LLC,high,6,44,6,100%,6,43,178,41.4,16.7,65.8,-10.8,39.5,100%,0,0,,212804,0,within range
+P00219,private individual,low - review,17,75,10,100%,10,59,232,39.3,19.2,62.5,-7.7,35.7,90%,0,0,,35011,4,within range
+P00139,JERSEY 6B LLC,medium,8,25,5,100%,5,21,82,39.0,22.8,62.9,-4.9,36.5,100%,0,0,,2086,1,within range
+P00088,LAFAYETTE PROPERTIES INC,medium,13,41,8,88%,7,27,97,35.9,11.3,56.8,-15.2,30.4,86%,0,0,,0,0,within range
+P00098,private individual,medium,13,264,5,100%,5,64,229,35.8,17.5,62.5,-8.4,36.0,100%,7,202,34.4,400,1,within range
+P00477,TONG S REALTY LLC,high,6,38,5,100%,5,38,134,35.3,12.8,62.0,-14.3,35.4,100%,0,0,,0,0,within range
+P00009,PRONTI CONSTRUCTION INC,medium,38,198,22,91%,19,101,354,35.0,25.9,47.3,-1.1,20.7,74%,2,50,37.0,20916,1,within range
+P00007,private individual,medium,50,241,26,100%,26,142,492,34.6,23.8,47.6,-3.3,21.1,92%,2,63,14.0,115510,3,within range
+P00116,private individual,high,11,103,6,100%,6,99,335,33.8,21.7,43.1,-5.2,16.8,100%,0,0,,39950,0,within range
+P00351,private individual,medium,7,21,5,100%,5,17,57,33.5,19.5,50.7,-7.7,24.0,80%,0,0,,105800,6,within range
+P00086,private individual,high,12,45,8,100%,8,45,149,33.1,17.4,50.7,-9.3,23.9,100%,0,0,,11343,0,within range
+P00138,private individual,high,9,30,5,100%,5,23,76,33.0,13.9,51.6,-14.2,24.8,100%,0,0,,0,1,within range
+P00002,HE JC HOLDINGS / SWB EQUITIES,medium,79,258,18,100%,18,119,390,32.8,20.2,49.5,-7.0,22.7,94%,0,0,,12547,7,within range
+P00174,348 RANDOLPH AVE LLC,high,9,64,8,88%,7,39,124,31.8,13.1,54.8,-14.4,27.3,100%,1,22,5.0,1044,1,within range
+P00013,TULI REALTY,medium,27,780,10,100%,10,147,461,31.4,21.1,43.7,-6.1,16.8,90%,16,628,20.5,4261,3,within range
+P00059,GN MANAGEMENT,low - review,35,473,10,100%,6,28,87,31.1,19.0,48.4,-8.1,22.7,100%,3,187,2.1,7376,0,within range
+P00467,82 BOSTWICK LLC,medium,8,48,5,100%,5,33,100,30.3,22.7,36.2,-3.8,9.9,100%,0,0,,212101,2,within range
+P00004,private individual,low - review,69,1192,44,100%,43,487,1410,29.0,22.1,36.9,-5.2,10.6,88%,20,738,18.5,6292,2,within range
+P00052,350 RANDOLPH LLC,high,16,39,6,100%,6,35,101,28.9,10.7,55.6,-16.4,28.8,100%,0,0,,17793,7,within range
+P00083,JERSEY HOLDINGS USA LLC,high,13,58,7,100%,7,46,130,28.3,22.6,34.3,-4.9,8.4,100%,0,0,,194613,0,within range
+P00266,private individual,high,6,36,5,100%,5,35,97,27.7,18.1,35.9,-9.1,10.0,80%,0,0,,0,0,within range
+P00113,CERVELLI REAL ESTATE,high,9,97,7,100%,7,56,155,27.7,13.0,47.6,-13.9,20.7,100%,1,32,16.6,294389,0,within range
+P00028,BAY DEVELOPMENT,medium,22,115,8,100%,8,80,219,27.4,16.1,43.2,-11.0,16.5,100%,1,21,6.2,106941,1,within range
+P00211,JEANNE CORP,high,7,41,7,100%,7,41,110,26.8,17.3,33.7,-9.5,7.9,100%,0,0,,1680,0,within range
+P00206,EPOMONIE INVESTMENTS INC,high,7,54,5,100%,5,50,133,26.6,19.0,36.4,-8.3,10.2,100%,0,0,,0,0,within range
+P00010,private individual,medium,35,314,22,100%,21,155,411,26.5,17.1,36.7,-9.8,10.2,81%,0,0,,66622,4,within range
+P00021,private individual,medium,22,460,12,100%,12,100,263,26.3,21.8,31.2,-5.9,4.9,83%,6,207,23.2,12750,1,within range
+P00215,BISHOP PROPERTY MANAGEMENT INC,low - review,20,72,7,100%,7,53,135,25.5,16.5,42.1,-10.4,15.6,86%,0,0,,28851,2,within range
+P00044,private individual,medium,18,113,7,100%,6,56,130,23.2,9.4,51.7,-17.8,25.6,100%,1,34,14.7,6120,3,within range
+P00203,private individual,high,7,69,6,100%,6,67,151,22.5,4.4,44.2,-23.3,17.7,100%,0,0,,7125,1,within range
+P00207,private individual,medium,12,90,11,100%,11,91,204,22.4,13.1,31.8,-14.1,5.2,91%,0,0,,761,0,within range
+P00034,private individual,medium,21,186,17,94%,16,132,281,21.3,12.1,32.4,-15.1,6.3,81%,2,51,20.2,0,0,within range
+P00212,1698 JFK LLC,high,7,39,6,100%,6,38,80,21.1,10.8,30.0,-16.4,3.4,67%,0,0,,41813,5,within range
+P00459,WEINGARTEN GROUP / JASCO MANAGEMENT,low - review,64,1229,28,100%,28,315,649,20.6,14.7,26.8,-12.7,0.5,89%,29,906,15.7,0,1,within range
+P00074,private individual,high,13,98,7,100%,7,58,119,20.5,14.7,33.6,-12.8,7.3,100%,2,40,11.0,0,0,within range
+P00216,private individual,medium,14,100,12,92%,11,94,184,19.6,13.3,29.0,-14.2,2.4,100%,0,0,,633,0,within range
+P00134,FRANCESS INVESTMENT CO LLC,high,9,60,9,100%,9,60,115,19.2,10.0,30.0,-17.3,3.5,100%,0,0,,1125,0,within range
+P00099,MARGULES PROPERTIES,high,11,155,6,100%,6,49,94,19.2,6.4,27.4,-20.7,1.3,83%,2,100,17.0,11122,5,within range
+P00210,595 OCEAN AVENUE LLC,high,8,48,6,100%,6,44,82,18.6,6.0,33.8,-20.7,7.3,100%,0,0,,3445,0,within range
+P00027,COLTOWN PROPERTIES,medium,24,445,16,100%,15,161,292,18.1,7.2,29.4,-19.7,3.1,87%,8,279,16.3,48093,2,within range
+P00073,OPUS MANAGEMENT GROUP,medium,13,202,7,100%,7,58,97,16.7,9.1,27.4,-18.1,0.9,86%,4,139,23.0,6263,2,within range
+P00344,380 SUMMIT ASSOCIATES LLC,high,5,20,5,100%,5,20,27,13.5,1.5,31.0,-25.9,4.3,40%,0,0,,0,0,within range
+P03361,,,,,1,100%,1,6,92,153.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00301,3633 JFK LLC,high,6,9,1,100%,1,3,46,153.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05502,,,,,1,100%,1,3,46,153.3,,,,,100%,0,0,,130604,2,too few inspected small buildings
+P05557,,,,,1,100%,1,3,46,153.3,,,,,100%,0,0,,197667,1,too few inspected small buildings
+P00244,562 WESTSIDE LLC,medium,7,8,1,100%,1,3,42,140.0,,,,,100%,0,0,,2717,0,too few inspected small buildings
+P01562,private individual,high,2,5,1,100%,1,3,41,136.7,,,,,100%,0,0,,0,1,too few inspected small buildings
+P01230,private individual,high,2,13,2,50%,1,10,134,134.0,,,,,100%,0,0,,5525,0,too few inspected small buildings
+P03162,,,,,1,100%,1,10,132,132.0,,,,,100%,0,0,,25000,0,too few inspected small buildings
+P03275,,,,,1,100%,1,7,91,130.0,,,,,100%,0,0,,1650,0,too few inspected small buildings
+P03328,,,,,1,100%,1,6,78,130.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P14014,,,,,1,100%,1,3,38,126.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24947,,,,,1,100%,1,4,50,125.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03513,,,,,1,100%,1,6,73,121.7,,,,,100%,0,0,,122145,0,too few inspected small buildings
+P03564,,,,,1,100%,1,4,47,117.5,,,,,100%,0,0,,737,1,too few inspected small buildings
+P03499,,,,,1,100%,1,6,70,116.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24960,,,,,1,100%,1,3,35,116.7,,,,,100%,0,0,,1742,0,too few inspected small buildings
+P03345,,,,,1,100%,1,6,69,115.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04372,,,,,1,100%,1,3,34,113.3,,,,,100%,0,0,,0,1,too few inspected small buildings
+P00036,LANCASTER REALTY LLC,medium,19,32,1,100%,1,3,34,113.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00726,205 EIGHTH STREET PROPERTIES LLC,high,3,13,2,50%,1,9,101,112.2,,,,,100%,0,0,,1184,0,too few inspected small buildings
+P04836,,,,,1,100%,1,3,33,110.0,,,,,100%,0,0,,133691,4,too few inspected small buildings
+P01227,204-7 BIDWELL LLC,high,2,13,2,100%,2,13,140,107.7,,,,,100%,0,0,,12376,0,too few inspected small buildings
+P03066,,,,,1,100%,1,12,127,105.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00222,JERSEY AVE & BRIGHT ST NJ SPE LLC,high,8,12,1,100%,1,3,31,103.3,,,,,100%,0,0,,40712,0,too few inspected small buildings
+P00224,private individual,high,7,17,1,100%,1,4,41,102.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03486,,,,,1,100%,1,6,60,100.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03491,,,,,1,100%,1,6,60,100.0,,,,,100%,0,0,,18558,0,too few inspected small buildings
+P04289,,,,,1,100%,1,4,39,97.5,,,,,100%,0,0,,500,0,too few inspected small buildings
+P03498,,,,,1,100%,1,6,58,96.7,,,,,100%,0,0,,55809,0,too few inspected small buildings
+P02089,PRESCOTT ASSOCIATES LLC,high,2,3,1,100%,1,3,29,96.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01558,105 OCEAN AVE HOUSING LLC,high,2,5,1,100%,1,3,29,96.7,,,,,100%,0,0,,40025,3,too few inspected small buildings
+P00278,R & J PROPERTIES HOLDING LLC,high,6,17,2,100%,2,12,113,94.2,,,,,100%,0,0,,229657,3,too few inspected small buildings
+P05620,,,,,1,100%,1,3,28,93.3,,,,,100%,0,0,,87273,1,too few inspected small buildings
+P03382,,,,,1,100%,1,6,56,93.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00247,private individual,high,7,9,1,100%,1,3,28,93.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04021,,,,,1,100%,1,4,37,92.5,,,,,100%,0,0,,26882,0,too few inspected small buildings
+P03254,,,,,1,100%,1,7,64,91.4,,,,,100%,0,0,,6586,0,too few inspected small buildings
+P00553,AYSM LLC,high,4,8,1,100%,1,3,27,90.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00229,52 SPRUCE LLC,medium,10,23,2,50%,1,3,27,90.0,,,,,100%,0,0,,4500,0,too few inspected small buildings
+P00300,private individual,high,6,9,1,100%,1,3,27,90.0,,,,,100%,0,0,,1900,0,too few inspected small buildings
+P01376,private individual,high,2,7,2,100%,2,8,71,88.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03273,,,,,1,100%,1,7,62,88.6,,,,,100%,0,0,,69005,2,too few inspected small buildings
+P03129,,,,,1,100%,1,12,106,88.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01472,52 HARRISON LLC,high,2,6,1,100%,1,5,44,88.0,,,,,100%,0,0,,1864,0,too few inspected small buildings
+P00238,private individual,high,7,11,1,100%,1,4,35,87.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01999,CAR-A-VAN & CO LLC,high,2,4,1,100%,1,3,26,86.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03948,,,,,1,100%,1,3,26,86.7,,,,,100%,0,0,,8541,0,too few inspected small buildings
+P05147,,,,,1,100%,1,3,26,86.7,,,,,100%,0,0,,261,1,too few inspected small buildings
+P00188,private individual,high,8,8,1,100%,1,3,26,86.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P08959,,,,,1,100%,1,3,26,86.7,,,,,100%,0,0,,1974,0,too few inspected small buildings
+P00488,DEVASH HOLDINGS 589 LLC,high,4,15,3,67%,2,12,103,85.8,,,,,100%,0,0,,201,0,too few inspected small buildings
+P03270,,,,,1,100%,1,7,60,85.7,,,,,100%,0,0,,3062,0,too few inspected small buildings
+P03459,,,,,1,100%,1,6,51,85.0,,,,,100%,0,0,,6850,0,too few inspected small buildings
+P04132,,,,,1,100%,1,4,34,85.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03258,,,,,1,100%,1,7,59,84.3,,,,,100%,0,0,,609,0,too few inspected small buildings
+P01357,private individual,high,2,7,1,100%,1,7,59,84.3,,,,,100%,0,0,,55370,2,too few inspected small buildings
+P25271,,,,,1,100%,1,8,67,83.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04817,,,,,1,100%,1,3,25,83.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04668,,,,,1,100%,1,3,25,83.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04239,,,,,1,100%,1,4,33,82.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03339,,,,,1,100%,1,6,49,81.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00817,private individual,high,3,8,1,100%,1,3,24,80.0,,,,,100%,0,0,,9216,3,too few inspected small buildings
+P01311,private individual,high,2,8,2,50%,1,4,32,80.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03316,,,,,1,100%,1,6,48,80.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P25233,,,,,1,100%,1,4,32,80.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03086,,,,,1,100%,1,14,111,79.3,,,,,100%,0,0,,30854,3,too few inspected small buildings
+P00182,KLM-18 LLC,high,8,15,2,100%,2,6,47,78.3,,,,,100%,0,0,,1325,0,too few inspected small buildings
+P01352,32 CORBIN NJ LLC,high,2,8,1,100%,1,6,46,76.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04064,,,,,1,100%,1,3,23,76.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03340,,,,,1,100%,1,6,46,76.7,,,,,100%,0,0,,112588,0,too few inspected small buildings
+P00037,SYCAMORE INVESTMENT PARTNERS LLC,medium,19,22,3,100%,3,9,69,76.7,,,,,100%,0,0,,5255,1,too few inspected small buildings
+P05446,,,,,1,100%,1,3,23,76.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04024,,,,,1,100%,1,5,38,76.0,,,,,100%,0,0,,1153,0,too few inspected small buildings
+P03571,,,,,1,100%,1,4,30,75.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03417,,,,,1,100%,1,6,45,75.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01209,18 BROADWAY HOLDINGS LLC,high,2,18,2,100%,2,18,134,74.4,,,,,100%,0,0,,68360,6,too few inspected small buildings
+P03300,,,,,1,100%,1,7,52,74.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03281,,,,,1,100%,1,7,52,74.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01371,private individual,high,2,7,1,100%,1,5,37,74.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00381,private individual,high,5,10,1,100%,1,3,22,73.3,,,,,100%,0,0,,56263,3,too few inspected small buildings
+P00801,private individual,high,3,8,2,50%,1,3,22,73.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00775,private individual,high,3,9,2,100%,2,6,44,73.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03406,,,,,1,100%,1,6,44,73.3,,,,,100%,0,0,,850,0,too few inspected small buildings
+P00823,private individual,high,3,7,1,100%,1,3,22,73.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05597,,,,,1,100%,1,3,22,73.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04655,,,,,1,100%,1,3,22,73.3,,,,,100%,0,0,,2367,1,too few inspected small buildings
+P03383,,,,,1,100%,1,6,44,73.3,,,,,100%,0,0,,387,1,too few inspected small buildings
+P05292,,,,,1,100%,1,3,21,70.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00503,221 MALLORY AVENUE LLC,high,4,12,3,33%,1,3,21,70.0,,,,,100%,0,0,,825,0,too few inspected small buildings
+P03595,,,,,1,100%,1,4,28,70.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24941,,,,,1,100%,1,5,35,70.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05235,,,,,1,100%,1,3,21,70.0,,,,,100%,0,0,,1375,0,too few inspected small buildings
+P04149,,,,,1,100%,1,4,28,70.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00468,KENNEDY 36 REALTY LLC,high,4,24,4,100%,4,23,160,69.6,,,,,75%,0,0,,17100,1,too few inspected small buildings
+P00493,208 HANCOCK AV LLC,high,4,14,3,100%,3,14,97,69.3,,,,,67%,0,0,,0,0,too few inspected small buildings
+P03206,,,,,1,100%,1,9,62,68.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03216,,,,,1,100%,1,8,55,68.8,,,,,100%,0,0,,48718,1,too few inspected small buildings
+P00705,FLEET 106 REALTY LLC,high,3,19,3,67%,2,12,82,68.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00290,private individual,high,6,12,2,100%,2,6,41,68.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03559,,,,,1,100%,1,5,34,68.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00227,private individual,medium,16,36,3,33%,1,4,27,67.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04139,,,,,1,100%,1,4,27,67.5,,,,,100%,0,0,,348,0,too few inspected small buildings
+P00053,MIKOV DEVELOPMENT GROUP,medium,25,15,1,100%,1,4,27,67.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01282,private individual,high,2,10,1,100%,1,8,54,67.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03500,,,,,1,100%,1,6,40,66.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00367,private individual,high,5,9,1,100%,1,3,20,66.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00389,LEONARD STREET RESIDENCES LLC,high,5,10,1,100%,1,3,20,66.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02061,private individual,high,2,4,1,100%,1,3,20,66.7,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03378,,,,,1,100%,1,6,40,66.7,,,,,100%,0,0,,344000,7,too few inspected small buildings
+P01316,private individual,high,2,8,1,100%,1,6,40,66.7,,,,,100%,0,0,,34437,1,too few inspected small buildings
+P04686,,,,,1,100%,1,3,20,66.7,,,,,100%,0,0,,261,0,too few inspected small buildings
+P24957,,,,,1,100%,1,3,20,66.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00149,private individual,medium,9,16,1,100%,1,6,40,66.7,,,,,100%,0,0,,19475,0,too few inspected small buildings
+P03561,,,,,1,100%,1,5,33,66.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03579,,,,,1,100%,1,5,33,66.0,,,,,100%,0,0,,3890,0,too few inspected small buildings
+P03249,,,,,1,100%,1,7,46,65.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00446,LAKSHMI MNGT CORP,high,4,60,2,100%,2,18,118,65.6,,,,,50%,2,42,27.9,0,0,too few inspected small buildings
+P03259,,,,,1,100%,1,8,52,65.0,,,,,100%,0,0,,39334,3,too few inspected small buildings
+P03326,,,,,1,100%,1,6,39,65.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03093,,,,,1,100%,1,13,84,64.6,,,,,100%,0,0,,66803,1,too few inspected small buildings
+P01254,DUNCAN GARDENS LLC,medium,5,28,4,100%,4,22,141,64.1,,,,,75%,0,0,,15785,0,too few inspected small buildings
+P01259,XDEV AT SUMMIT LLC,high,2,12,2,100%,2,12,76,63.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03411,,,,,1,100%,1,6,38,63.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01548,,,,,1,100%,1,3,19,63.3,,,,,100%,0,0,,200,1,too few inspected small buildings
+P05370,,,,,1,100%,1,3,19,63.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05089,,,,,1,100%,1,3,19,63.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00145,private individual,high,9,18,2,100%,2,6,38,63.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03476,,,,,1,100%,1,6,38,63.3,,,,,100%,0,0,,1483,1,too few inspected small buildings
+P05746,,,,,1,100%,1,3,19,63.3,,,,,100%,0,0,,21650,0,too few inspected small buildings
+P01309,103 SUMMIT AVE LLC,high,2,9,2,50%,1,4,25,62.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01298,private individual,high,2,9,2,50%,1,6,37,61.7,,,,,100%,0,0,,21533,0,too few inspected small buildings
+P00787,191-193 DELAWARE AVENUE LLC,high,3,9,1,100%,1,6,37,61.7,,,,,100%,0,0,,3000,0,too few inspected small buildings
+P03552,,,,,1,100%,1,6,37,61.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03357,,,,,1,100%,1,6,37,61.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00891,83 OAK ST LLC,high,3,6,2,100%,2,6,37,61.7,,,,,50%,0,0,,0,0,too few inspected small buildings
+P00703,144 CLENNDENY HOLDINGS LLC,high,3,19,2,100%,2,12,73,60.8,,,,,50%,0,0,,547,0,too few inspected small buildings
+P04125,,,,,1,100%,1,4,24,60.0,,,,,100%,0,0,,500,0,too few inspected small buildings
+P01303,DIRON III INVESTMENTS LLC,high,2,9,2,50%,1,7,42,60.0,,,,,100%,0,0,,1350,0,too few inspected small buildings
+P00494,private individual,high,4,14,3,33%,1,6,36,60.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03896,,,,,1,100%,1,3,18,60.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05716,,,,,1,100%,1,3,18,60.0,,,,,100%,0,0,,216,1,too few inspected small buildings
+P01566,15 PRESCOTT ST LLC,high,2,5,1,100%,1,3,18,60.0,,,,,100%,0,0,,1817,0,too few inspected small buildings
+P03981,,,,,1,100%,1,4,24,60.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04734,,,,,1,100%,1,3,18,60.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04969,,,,,1,100%,1,3,18,60.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01310,private individual,high,2,8,1,100%,1,6,36,60.0,,,,,100%,0,0,,1283,0,too few inspected small buildings
+P03578,,,,,1,100%,1,5,30,60.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03088,,,,,1,100%,1,12,72,60.0,,,,,100%,0,0,,220600,0,too few inspected small buildings
+P01624,BLMC LLC,high,2,5,1,100%,1,3,18,60.0,,,,,100%,0,0,,0,1,too few inspected small buildings
+P00357,160 FAIRVIEW AVE LLC,high,5,14,2,100%,2,8,47,58.8,,,,,100%,0,0,,0,1,too few inspected small buildings
+P03013,,,,,2,50%,1,8,47,58.8,,,,,100%,0,0,,5088,2,too few inspected small buildings
+P03242,,,,,1,100%,1,8,47,58.8,,,,,100%,0,0,,83388,3,too few inspected small buildings
+P03283,,,,,1,100%,1,7,41,58.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04285,,,,,1,100%,1,5,29,58.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00695,VROOM REALTY LLC,high,3,24,3,100%,3,25,143,57.2,,,,,100%,0,0,,93,1,too few inspected small buildings
+P03287,,,,,1,100%,1,7,40,57.1,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00685,HARRISON LOFTS LLC,high,3,24,2,100%,1,6,34,56.7,,,,,100%,0,0,,1100,0,too few inspected small buildings
+P01270,DSZ REALTY LLC,medium,4,17,2,50%,1,9,51,56.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24966,,,,,1,100%,1,3,17,56.7,,,,,100%,0,0,,21133,0,too few inspected small buildings
+P03372,,,,,1,100%,1,6,34,56.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03323,,,,,1,100%,1,6,34,56.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05688,,,,,1,100%,1,3,17,56.7,,,,,100%,0,0,,1567,2,too few inspected small buildings
+P05328,,,,,1,100%,1,3,17,56.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04540,,,,,1,100%,1,3,17,56.7,,,,,100%,0,0,,3129,0,too few inspected small buildings
+P05523,,,,,1,100%,1,3,17,56.7,,,,,100%,0,0,,2254,0,too few inspected small buildings
+P03590,,,,,1,100%,1,3,17,56.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05260,,,,,1,100%,1,3,17,56.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03434,,,,,1,100%,1,3,17,56.7,,,,,100%,0,0,,4727,1,too few inspected small buildings
+P03218,,,,,1,100%,1,8,45,56.2,,,,,100%,0,0,,3601,0,too few inspected small buildings
+P00041,private individual,high,18,75,3,100%,3,23,129,56.1,,,,,100%,1,31,16.5,93692,0,too few inspected small buildings
+P01275,private individual,high,2,10,2,50%,1,7,39,55.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00082,private individual,medium,12,63,4,100%,4,25,138,55.2,,,,,100%,1,24,34.6,0,0,too few inspected small buildings
+P24944,,,,,1,100%,1,4,22,55.0,,,,,100%,0,0,,8059,0,too few inspected small buildings
+P03213,,,,,1,100%,1,8,44,55.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03391,,,,,1,100%,1,6,33,55.0,,,,,100%,0,0,,1000,0,too few inspected small buildings
+P03306,,,,,1,100%,1,7,38,54.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01242,CHAIM REALTY CORP,high,2,12,2,100%,2,12,65,54.2,,,,,100%,0,0,,402,0,too few inspected small buildings
+P24933,,,,,1,100%,1,12,65,54.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03680,,,,,1,100%,1,5,27,54.0,,,,,100%,0,0,,3062,1,too few inspected small buildings
+P03593,,,,,1,100%,1,5,27,54.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00155,DEV DADLANI LLC,high,9,13,3,100%,3,13,70,53.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03205,,,,,1,100%,1,8,43,53.8,,,,,100%,0,0,,6000,0,too few inspected small buildings
+P00337,A I M PROPERTY HOLDINGS LLC,high,5,29,3,100%,3,27,145,53.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03483,,,,,1,100%,1,6,32,53.3,,,,,100%,0,0,,5278,0,too few inspected small buildings
+P04403,,,,,1,100%,1,3,16,53.3,,,,,100%,0,0,,0,1,too few inspected small buildings
+P04597,,,,,1,100%,1,3,16,53.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04833,,,,,1,100%,1,3,16,53.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00748,DAROOWALLA PROPERTIES INC,high,4,12,2,50%,1,6,32,53.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00376,private individual,high,5,11,1,100%,1,3,16,53.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P25224,92 WOODLAWN AVE LLC,high,2,12,2,100%,2,12,64,53.3,,,,,100%,0,0,,7712,0,too few inspected small buildings
+P05547,,,,,1,100%,1,3,16,53.3,,,,,100%,0,0,,261,0,too few inspected small buildings
+P00304,113 HANCOCK LLC,high,7,12,2,50%,1,4,21,52.5,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03662,,,,,1,100%,1,4,21,52.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P25254,,,,,1,100%,1,5,26,52.0,,,,,100%,0,0,,750,0,too few inspected small buildings
+P01047,private individual,high,3,3,1,100%,1,5,26,52.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01439,HUDSON REALTY DEVELOPMENT INC,high,2,6,1,100%,1,5,26,52.0,,,,,100%,0,0,,1153,0,too few inspected small buildings
+P00110,AVEL REALTY LLC,high,11,11,2,100%,2,6,31,51.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03363,,,,,1,100%,1,6,31,51.7,,,,,100%,0,0,,3150,0,too few inspected small buildings
+P03628,,,,,1,100%,1,6,31,51.7,,,,,100%,0,0,,36825,0,too few inspected small buildings
+P03492,,,,,1,100%,1,6,31,51.7,,,,,100%,0,0,,2188,3,too few inspected small buildings
+P00282,private individual,high,6,16,2,100%,2,8,41,51.2,,,,,100%,0,0,,1854,2,too few inspected small buildings
+P03202,,,,,1,100%,1,8,41,51.2,,,,,100%,0,0,,25276,0,too few inspected small buildings
+P00283,private individual,high,6,16,3,100%,3,9,46,51.1,,,,,100%,0,0,,175,0,too few inspected small buildings
+P00008,339 CATOR AVENUE LLC,medium,37,85,4,100%,4,18,92,51.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03175,,,,,2,100%,2,18,92,51.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01346,private individual,high,2,8,1,100%,1,9,46,51.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00060,private individual,medium,17,220,8,75%,6,58,296,51.0,,,,,83%,4,149,38.5,3526,3,not rated: less than 80% of its small buildings pulled
+P03138,,,,,1,100%,1,11,56,50.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00141,138 MYRTLE LLC,high,8,21,3,100%,3,12,61,50.8,,,,,100%,0,0,,1350,0,too few inspected small buildings
+P00269,private individual,high,6,22,3,100%,3,17,86,50.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24935,,,,,1,100%,1,10,50,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01335,private individual,high,2,8,1,100%,1,6,30,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00377,MK PROPERTY HOLDING LLC,high,5,11,2,100%,2,6,30,50.0,,,,,100%,0,0,,2833,2,too few inspected small buildings
+P00150,private individual,high,9,17,2,100%,2,10,50,50.0,,,,,50%,0,0,,268944,1,too few inspected small buildings
+P00730,private individual,high,2,8,2,50%,1,4,20,50.0,,,,,100%,0,0,,1574,0,too few inspected small buildings
+P00800,private individual,high,3,8,1,100%,1,3,15,50.0,,,,,100%,0,0,,675,0,too few inspected small buildings
+P00522,51 ELEPHANT LLC,high,4,10,1,100%,1,4,20,50.0,,,,,100%,0,0,,2660,0,too few inspected small buildings
+P00948,private individual,high,3,5,1,100%,1,3,15,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00100,SHREE SUMMIT LLC,high,11,38,1,100%,1,4,20,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05305,,,,,1,100%,1,3,15,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00455,105 MAGNOLIA LLC,high,4,36,2,50%,1,6,30,50.0,,,,,100%,1,23,27.8,0,0,too few inspected small buildings
+P03503,,,,,1,100%,1,6,30,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03161,,,,,1,100%,1,11,55,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03829,,,,,1,100%,1,4,20,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00349,private individual,high,5,16,1,100%,1,6,30,50.0,,,,,100%,0,0,,1150,0,too few inspected small buildings
+P05465,,,,,1,100%,1,3,15,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03507,,,,,1,100%,1,6,30,50.0,,,,,100%,0,0,,3638,0,too few inspected small buildings
+P05261,,,,,1,100%,1,3,15,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00372,private individual,high,5,11,1,100%,1,4,20,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01373,2 HILLARD AVE LLC,high,2,7,2,50%,1,4,20,50.0,,,,,100%,0,0,,103784,0,too few inspected small buildings
+P05236,,,,,1,100%,1,3,15,50.0,,,,,100%,0,0,,0,1,too few inspected small buildings
+P03777,,,,,1,100%,1,4,20,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00092,124 DEKALB AVE LLC,high,11,25,2,100%,2,9,45,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03342,,,,,1,100%,1,7,35,50.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00865,15 MONITOR STREET LLC,high,3,6,1,100%,1,6,30,50.0,,,,,100%,0,0,,549975,0,too few inspected small buildings
+P20163,,,,,1,100%,1,3,15,50.0,,,,,100%,0,0,,1325,0,too few inspected small buildings
+P03112,,,,,1,100%,1,12,59,49.2,,,,,100%,0,0,,33481,2,too few inspected small buildings
+P03179,,,,,1,100%,1,9,44,48.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03310,,,,,1,100%,1,7,34,48.6,,,,,100%,0,0,,1500,0,too few inspected small buildings
+P03396,,,,,1,100%,1,7,34,48.6,,,,,100%,0,0,,40222,0,too few inspected small buildings
+P03385,,,,,1,100%,1,6,29,48.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01384,private individual,high,2,7,1,100%,1,6,29,48.3,,,,,100%,0,0,,4133,1,too few inspected small buildings
+P00184,private individual,high,8,13,2,100%,2,6,29,48.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03452,,,,,1,100%,1,5,24,48.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03577,,,,,1,100%,1,5,24,48.0,,,,,100%,0,0,,6000,0,too few inspected small buildings
+P01253,JASEMO LLC,high,2,12,2,100%,2,14,67,47.9,,,,,100%,0,0,,165996,0,too few inspected small buildings
+P01225,234 LEXINGTON REALTY LLC,high,2,13,2,100%,2,13,62,47.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03583,,,,,1,100%,1,4,19,47.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01299,MARION GROUP LLC,high,3,14,3,67%,2,12,57,47.5,,,,,100%,0,0,,850,0,too few inspected small buildings
+P04080,,,,,1,100%,1,4,19,47.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00135,GREEN HOMES DEVELOPER INC,medium,10,13,1,100%,1,4,19,47.5,,,,,100%,0,0,,3498,0,too few inspected small buildings
+P00204,711 BERGEN AVE LLC,high,7,67,4,100%,4,33,156,47.3,,,,,100%,1,32,21.2,0,0,too few inspected small buildings
+P01234,236 LEXINGTON JERSEY LLC,high,2,12,2,100%,2,11,52,47.3,,,,,100%,0,0,,10283,0,too few inspected small buildings
+P00479,private individual,medium,6,25,4,100%,4,29,136,46.9,,,,,100%,0,0,,5411,1,too few inspected small buildings
+P05687,,,,,1,100%,1,3,14,46.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00516,private individual,high,4,11,3,33%,1,3,14,46.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03388,,,,,1,100%,1,6,28,46.7,,,,,100%,0,0,,9474,0,too few inspected small buildings
+P03429,,,,,1,100%,1,6,28,46.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05771,,,,,1,100%,1,3,14,46.7,,,,,100%,0,0,,619,3,too few inspected small buildings
+P17329,,,,,1,100%,1,3,14,46.7,,,,,0%,0,0,,0,0,too few inspected small buildings
+P02041,private individual,high,2,4,1,100%,1,6,28,46.7,,,,,100%,0,0,,5250,0,too few inspected small buildings
+P03625,,,,,1,100%,1,6,28,46.7,,,,,0%,0,0,,0,0,too few inspected small buildings
+P05098,,,,,1,100%,1,3,14,46.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03470,,,,,1,100%,1,6,28,46.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03485,,,,,1,100%,1,6,28,46.7,,,,,100%,0,0,,10926,0,too few inspected small buildings
+P00710,237 LEXINGTON NJ LLC,high,4,24,4,75%,3,20,93,46.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00727,295 SHERMAN LLC,high,4,17,3,67%,2,11,51,46.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03597,,,,,1,100%,1,5,23,46.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01239,175-177 VN LLC,high,2,12,2,100%,2,12,55,45.8,,,,,100%,0,0,,4572,1,too few inspected small buildings
+P01180,MT PISGAH REALTY LLC,high,2,37,1,100%,1,12,55,45.8,,,,,100%,1,25,11.6,14050,1,too few inspected small buildings
+P03278,,,,,1,100%,1,7,32,45.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03451,,,,,1,100%,1,7,32,45.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01221,78 BOSTWICK NJ LLC,high,2,14,2,100%,2,14,64,45.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03169,,,,,1,100%,1,9,41,45.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00356,private individual,high,5,14,2,100%,2,11,50,45.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00447,120 & 170 MONTICELLO LLC,high,5,11,3,100%,3,11,50,45.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00209,ACE MARKETING INC,medium,7,44,4,100%,4,20,91,45.5,,,,,75%,1,23,24.8,0,0,too few inspected small buildings
+P01268,271 VAN WAGENEN AVENUE LLC,high,3,17,2,100%,2,11,50,45.5,,,,,100%,0,0,,13191,0,too few inspected small buildings
+P03466,,,,,1,100%,1,6,27,45.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03541,,,,,1,100%,1,6,27,45.0,,,,,100%,0,0,,7287,0,too few inspected small buildings
+P00230,private individual,high,7,15,1,100%,1,4,18,45.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01191,EPSTEIN S RLYY H LLC,high,2,28,1,100%,1,4,18,45.0,,,,,100%,1,24,18.3,35862,0,too few inspected small buildings
+P01993,250 GROVE LLC,high,2,4,1,100%,1,4,18,45.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00895,private individual,high,3,6,1,100%,1,6,27,45.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00738,HUDSON ATLANTIC REALTY LLC,high,3,11,3,33%,1,4,18,45.0,,,,,100%,0,0,,27165,0,too few inspected small buildings
+P03229,,,,,1,100%,1,8,36,45.0,,,,,0%,0,0,,7843,0,too few inspected small buildings
+P00056,BSD 1515 LLC,high,15,32,1,100%,1,4,18,45.0,,,,,100%,0,0,,348,0,too few inspected small buildings
+P03332,,,,,1,100%,1,6,27,45.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03471,,,,,1,100%,1,6,27,45.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03113,,,,,1,100%,1,12,54,45.0,,,,,100%,0,0,,4925,0,too few inspected small buildings
+P00133,455 JEWEL GROUP LLC,high,8,16,2,100%,1,4,18,45.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04447,,,,,1,100%,1,4,18,45.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03133,,,,,1,100%,1,11,49,44.5,,,,,100%,0,0,,0,1,too few inspected small buildings
+P01246,BAV-CAMBRIDGE REALTY LLC,medium,3,18,3,67%,2,14,62,44.3,,,,,50%,0,0,,0,0,too few inspected small buildings
+P03068,,,,,1,100%,1,14,62,44.3,,,,,100%,0,0,,12597,0,too few inspected small buildings
+P01236,352 WEST SIDE AVE LLC,high,2,12,2,100%,2,12,53,44.2,,,,,100%,0,0,,2133,0,too few inspected small buildings
+P01244,484-486 MERCER ST LLC,high,2,12,1,100%,1,12,53,44.2,,,,,100%,0,0,,5625,0,too few inspected small buildings
+P03715,,,,,1,100%,1,5,22,44.0,,,,,100%,0,0,,2365,1,too few inspected small buildings
+P01233,private individual,high,2,13,1,100%,1,13,57,43.8,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01173,SANFORD PLACE RENTALS LLC,high,4,62,2,50%,1,3,13,43.3,,,,,100%,2,56,55.5,29852,0,too few inspected small buildings
+P00363,ROLL FAMILY II LLC,high,5,13,1,100%,1,6,26,43.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00228,WITZ REALTY LLC,high,7,15,1,100%,1,3,13,43.3,,,,,100%,0,0,,892,0,too few inspected small buildings
+P03472,,,,,1,100%,1,6,26,43.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02204,116 NEWARK AV CORP,high,2,3,1,100%,1,3,13,43.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03443,,,,,1,100%,1,6,26,43.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03414,VT SUMMIT AVE LLC,medium,2,9,1,100%,1,6,26,43.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04809,,,,,1,100%,1,3,13,43.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00156,JSQ CAPITAL LLC,high,9,12,1,100%,1,3,13,43.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03494,,,,,1,100%,1,6,26,43.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04387,,,,,1,100%,1,3,13,43.3,,,,,100%,0,0,,3649,1,too few inspected small buildings
+P13144,,,,,1,100%,1,3,13,43.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00469,WILKINSON 139 LLC,high,4,24,4,100%,4,24,103,42.9,,,,,100%,0,0,,392071,2,too few inspected small buildings
+P00260,private individual,high,7,105,2,100%,2,11,47,42.7,,,,,100%,0,0,,1562,2,too few inspected small buildings
+P24955,,,,,1,100%,1,4,17,42.5,,,,,0%,0,0,,0,1,too few inspected small buildings
+P03222,,,,,1,100%,1,8,34,42.5,,,,,0%,0,0,,0,0,too few inspected small buildings
+P04074,,,,,1,100%,1,4,17,42.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00776,private individual,medium,3,9,1,100%,1,4,17,42.5,,,,,100%,0,0,,46415,0,too few inspected small buildings
+P03563,,,,,1,100%,1,4,17,42.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00712,RUSS-EL ASSOC,high,3,17,2,100%,2,18,76,42.2,,,,,100%,0,0,,3118,1,too few inspected small buildings
+P00742,private individual,high,3,11,2,50%,1,5,21,42.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00353,private individual,high,5,15,1,100%,1,5,21,42.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03898,,,,,1,100%,1,5,21,42.0,,,,,100%,0,0,,8333,0,too few inspected small buildings
+P01201,STEGM STREET LLC,high,2,21,2,100%,2,21,88,41.9,,,,,100%,0,0,,1100,0,too few inspected small buildings
+P00277,private individual,medium,11,27,3,100%,3,11,46,41.8,,,,,67%,0,0,,348,0,too few inspected small buildings
+P03487,DS SUMMIT AVE LLC,medium,2,10,2,50%,1,6,25,41.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03428,,,,,1,100%,1,6,25,41.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00220,K R HEIGHTS LLC,high,8,38,3,100%,3,30,125,41.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03412,,,,,1,100%,1,6,25,41.7,,,,,100%,0,0,,9331,0,too few inspected small buildings
+P01313,MILLSTONE RIVER LLC,high,2,8,1,100%,1,6,25,41.7,,,,,100%,0,0,,522,0,too few inspected small buildings
+P00545,450 PALISADE LLC,medium,4,9,2,100%,2,6,25,41.7,,,,,100%,0,0,,0,1,too few inspected small buildings
+P03418,,,,,1,100%,1,6,25,41.7,,,,,100%,0,0,,223672,0,too few inspected small buildings
+P03269,,,,,1,100%,1,7,29,41.4,,,,,100%,0,0,,7625,0,too few inspected small buildings
+P03291,,,,,1,100%,1,7,29,41.4,,,,,100%,0,0,,804,0,too few inspected small buildings
+P00176,WESTSIDE GG REALTY LLC,medium,9,24,3,67%,2,8,33,41.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00709,61 RANDOLPH AVENUE LLC,high,3,18,3,100%,3,18,74,41.1,,,,,67%,0,0,,567,1,too few inspected small buildings
+P00461,B & B REALTY CORP,high,4,28,4,100%,4,30,123,41.0,,,,,75%,0,0,,0,0,too few inspected small buildings
+P01252,520 OCEAN AVENUE LLC,high,2,12,2,100%,2,12,49,40.8,,,,,100%,0,0,,675,1,too few inspected small buildings
+P00121,SHREE BHUVNESHWARI REALTY LLC,high,10,17,3,100%,3,13,53,40.8,,,,,67%,0,0,,0,0,too few inspected small buildings
+P00676,private individual,high,3,57,2,100%,2,27,110,40.7,,,,,100%,1,31,0.0,0,0,too few inspected small buildings
+P00724,HUDCO BERGEN LLC,high,4,20,4,75%,3,18,73,40.6,,,,,67%,0,0,,0,0,too few inspected small buildings
+P01418,MEMON DEVELOPMENT LLC,high,3,10,3,33%,1,3,12,40.0,,,,,100%,0,0,,631,0,too few inspected small buildings
+P03569,,,,,1,100%,1,5,20,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04703,,,,,1,100%,1,3,12,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00281,private individual,high,6,17,4,100%,4,13,52,40.0,,,,,50%,0,0,,733,1,too few inspected small buildings
+P00425,BRICK BAY PROPERTIES LLC,high,16,161,1,100%,1,4,16,40.0,,,,,100%,0,0,,170,1,too few inspected small buildings
+P00524,private individual,high,4,10,2,50%,1,6,24,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04936,,,,,1,100%,1,3,12,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03454,,,,,1,100%,1,6,24,40.0,,,,,100%,0,0,,522,0,too few inspected small buildings
+P03308,,,,,1,100%,1,5,20,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03243,,,,,1,100%,1,8,32,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00292,private individual,high,6,12,2,100%,2,7,28,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01615,private individual,high,2,5,1,100%,1,5,20,40.0,,,,,0%,0,0,,737,0,too few inspected small buildings
+P04375,,,,,1,100%,1,4,16,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01307,private individual,high,2,9,1,100%,1,6,24,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00496,455 MERCER JC LLC,high,6,21,5,40%,2,10,40,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03821,,,,,1,100%,1,6,24,40.0,,,,,100%,0,0,,175,0,too few inspected small buildings
+P05470,,,,,1,100%,1,3,12,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03548,,,,,1,100%,1,6,24,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04574,,,,,1,100%,1,3,12,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05082,,,,,1,100%,1,3,12,40.0,,,,,100%,0,0,,200,1,too few inspected small buildings
+P03732,,,,,1,100%,1,5,20,40.0,,,,,100%,0,0,,3156,0,too few inspected small buildings
+P03314,,,,,1,100%,1,7,28,40.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P12321,,,,,1,100%,1,5,20,40.0,,,,,100%,0,0,,2150,0,too few inspected small buildings
+P00950,580 OCEAN AVENUE LLC,high,3,5,1,100%,1,3,12,40.0,,,,,100%,0,0,,324,0,too few inspected small buildings
+P03970,,,,,1,100%,1,4,16,40.0,,,,,100%,0,0,,11289,1,too few inspected small buildings
+P03058,,,,,1,100%,1,16,63,39.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00015,WS DEVELOPMENT GROUP,high,18,36,2,100%,2,18,71,39.4,,,,,100%,0,0,,1922,0,too few inspected small buildings
+P03198,,,,,1,100%,1,10,39,39.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03220,,,,,1,100%,1,8,31,38.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03392,,,,,1,100%,1,6,23,38.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03053,615 PALISADE REALTY LLC,medium,2,30,2,100%,2,30,115,38.3,,,,,100%,0,0,,132561,0,too few inspected small buildings
+P01324,private individual,high,2,8,1,100%,1,6,23,38.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03325,,,,,1,100%,1,6,23,38.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P24940,,,,,1,100%,1,6,23,38.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00483,MTM NEW HEIGHTS LLC,high,4,18,3,67%,2,12,46,38.3,,,,,100%,0,0,,1175,0,too few inspected small buildings
+P03409,,,,,1,100%,1,6,23,38.3,,,,,100%,0,0,,37000,0,too few inspected small buildings
+P03344,,,,,1,100%,1,6,23,38.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00519,private individual,high,4,10,3,67%,2,6,23,38.3,,,,,50%,0,0,,0,0,too few inspected small buildings
+P03505,,,,,1,100%,1,6,23,38.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03408,,,,,1,100%,1,6,23,38.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00019,RADIA PROPERTIES LLC,medium,28,34,3,100%,3,11,42,38.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00696,EMPIRE SUMIT CORP,high,3,24,3,67%,2,20,76,38.0,,,,,100%,0,0,,350,0,too few inspected small buildings
+P00064,173 MALLORY AVE LLC,high,14,36,2,100%,2,10,38,38.0,,,,,100%,0,0,,12271,0,too few inspected small buildings
+P00515,SRI VAARAAHI LLC,high,4,11,2,50%,1,5,19,38.0,,,,,100%,0,0,,1825,0,too few inspected small buildings
+P01235,CHARMAR LLC,high,2,12,2,100%,2,12,45,37.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P12520,,,,,1,100%,1,4,15,37.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04066,,,,,1,100%,1,4,15,37.5,,,,,100%,0,0,,0,1,too few inspected small buildings
+P25237,,,,,1,100%,1,4,15,37.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03709,,,,,1,100%,1,4,15,37.5,,,,,100%,0,0,,57000,0,too few inspected small buildings
+P03899,,,,,1,100%,1,4,15,37.5,,,,,100%,0,0,,492,0,too few inspected small buildings
+P01207,221 4TH ST LLC,high,2,19,2,100%,2,19,71,37.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03146,,,,,1,100%,1,10,37,37.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01520,BLJ INVESTMENTS LLC,high,2,5,1,100%,1,3,11,36.7,,,,,100%,0,0,,500,0,too few inspected small buildings
+P00476,CORNERSTONE NEW JERSEY REALTY LLC,high,4,20,3,100%,3,18,66,36.7,,,,,100%,0,0,,546484,3,too few inspected small buildings
+P05656,134 GRIFFITH STREET LLC,medium,3,9,3,33%,1,3,11,36.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04956,,,,,1,100%,1,3,11,36.7,,,,,100%,0,0,,2174,0,too few inspected small buildings
+P01509,ANUJ SHAH JC ASSOCIATE LLC,high,2,5,1,100%,1,3,11,36.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03456,,,,,1,100%,1,6,22,36.7,,,,,100%,0,0,,1625,0,too few inspected small buildings
+P03327,,,,,1,100%,1,6,22,36.7,,,,,0%,0,0,,1024,1,too few inspected small buildings
+P03366,,,,,1,100%,1,6,22,36.7,,,,,100%,0,0,,825,0,too few inspected small buildings
+P01433,private individual,medium,2,6,2,50%,1,3,11,36.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03240,BALDWIN AVE HOLDINGS LLC,medium,2,14,2,100%,2,15,55,36.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00768,private individual,high,3,10,1,100%,1,6,22,36.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03508,,,,,1,100%,1,6,22,36.7,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03374,,,,,1,100%,1,6,22,36.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03230,,,,,1,100%,1,8,29,36.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01279,private individual,high,2,10,1,100%,1,8,29,36.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03046,,,,,1,100%,1,18,65,36.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01280,111 RESERVOIR LLC,high,2,10,2,100%,2,10,36,36.0,,,,,100%,0,0,,1175,0,too few inspected small buildings
+P00486,AOA INVESTMENTS LLC,medium,8,38,8,62%,5,30,108,36.0,,,,,80%,0,0,,0,1,not rated: less than 80% of its small buildings pulled
+P03574,,,,,1,100%,1,5,18,36.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04215,,,,,1,100%,1,5,18,36.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04135,,,,,1,100%,1,5,18,36.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03614,,,,,1,100%,1,5,18,36.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03044,,,,,1,100%,1,17,61,35.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00729,private individual,high,5,19,4,75%,2,12,43,35.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05376,,,,,1,100%,1,7,25,35.7,,,,,0%,0,0,,1222,3,too few inspected small buildings
+P00366,private individual,high,5,12,2,100%,2,7,25,35.7,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03343,,,,,1,100%,1,7,25,35.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01295,NES REALTY LLC,high,2,9,1,100%,1,7,25,35.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01318,private individual,high,2,8,2,100%,2,9,32,35.6,,,,,100%,0,0,,27555,3,too few inspected small buildings
+P03173,,,,,1,100%,1,9,32,35.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00127,private individual,medium,9,393,2,100%,2,25,89,35.6,,,,,100%,2,379,16.1,3201,0,too few inspected small buildings
+P01382,private individual,high,2,7,1,100%,1,6,21,35.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01243,OZ REALTY MANAGEMENT INC,high,2,12,2,50%,1,8,28,35.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00762,private individual,high,3,10,2,50%,1,4,14,35.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03365,,,,,1,100%,1,6,21,35.0,,,,,100%,0,0,,522,0,too few inspected small buildings
+P03399,,,,,1,100%,1,6,21,35.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03405,,,,,1,100%,1,6,21,35.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04641,,,,,1,100%,1,4,14,35.0,,,,,100%,0,0,,892,0,too few inspected small buildings
+P00767,private individual,high,3,10,1,100%,1,6,21,35.0,,,,,100%,0,0,,937,0,too few inspected small buildings
+P03356,,,,,1,100%,1,6,21,35.0,,,,,100%,0,0,,73731,0,too few inspected small buildings
+P03477,,,,,1,100%,1,6,21,35.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00368,private individual,high,5,12,1,100%,1,4,14,35.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03526,,,,,1,100%,1,6,21,35.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03575,,,,,2,100%,2,10,35,35.0,,,,,100%,0,0,,2856,0,too few inspected small buildings
+P25260,private individual,high,2,19,1,100%,1,6,21,35.0,,,,,100%,0,0,,3300,0,too few inspected small buildings
+P24956,,,,,1,100%,1,4,14,35.0,,,,,100%,0,0,,0,2,too few inspected small buildings
+P03061,,,,,1,100%,1,15,52,34.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03089,,,,,1,100%,1,13,45,34.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00478,690 SUMMIT AVENUE LLC,high,5,25,5,80%,4,22,76,34.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00509,LAMAR PROP LLC,medium,4,12,1,100%,1,11,38,34.5,,,,,100%,0,0,,853,0,too few inspected small buildings
+P03122,,,,,2,100%,2,20,69,34.5,,,,,50%,0,0,,0,0,too few inspected small buildings
+P00062,COLUMBUS REALTY LLC,medium,29,144,13,77%,10,52,179,34.4,,,,,100%,2,69,7.2,174162,2,not rated: less than 80% of its small buildings pulled
+P00352,APNAGHAR PROPERTY MANAGEMENT LLC,high,5,15,2,100%,2,9,31,34.4,,,,,100%,0,0,,892,0,too few inspected small buildings
+P00791,private individual,high,3,9,2,100%,2,7,24,34.3,,,,,50%,0,0,,825,2,too few inspected small buildings
+P03375,,,,,1,100%,1,7,24,34.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00359,3017 JFK BLVD INC,high,4,11,1,100%,1,7,24,34.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03123,,,,,1,100%,1,12,41,34.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03562,,,,,1,100%,1,5,17,34.0,,,,,100%,0,0,,325,0,too few inspected small buildings
+P00492,private individual,high,4,15,1,100%,1,8,27,33.8,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00454,LMP REALTY LLC,medium,8,51,7,14%,1,8,27,33.8,,,,,0%,1,22,45.0,0,0,too few inspected small buildings
+P00035,private individual,medium,22,86,9,78%,7,36,121,33.6,,,,,71%,1,24,20.0,13201,2,not rated: less than 80% of its small buildings pulled
+P04762,,,,,1,100%,1,3,10,33.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04939,,,,,1,100%,1,3,10,33.3,,,,,100%,0,0,,1500,0,too few inspected small buildings
+P00177,private individual,medium,15,34,4,75%,3,15,50,33.3,,,,,100%,0,0,,522,0,too few inspected small buildings
+P01317,114 DUNCAN AVENUE LLC,high,2,8,1,100%,1,6,20,33.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04946,,,,,1,100%,1,3,10,33.3,,,,,100%,0,0,,261,0,too few inspected small buildings
+P03397,,,,,1,100%,1,6,20,33.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03524,,,,,1,100%,1,6,20,33.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00288,private individual,high,6,13,3,100%,3,9,30,33.3,,,,,100%,0,0,,0,1,too few inspected small buildings
+P03450,,,,,1,100%,1,6,20,33.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24964,,,,,1,100%,1,3,10,33.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00398,private individual,high,5,8,1,100%,1,3,10,33.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03341,,,,,1,100%,1,6,20,33.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P11234,,,,,1,100%,1,3,10,33.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00783,476 CENTRAL LLC,high,3,9,2,50%,1,3,10,33.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03381,,,,,1,100%,1,6,20,33.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05676,,,,,1,100%,1,3,10,33.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00142,private individual,high,9,14,1,100%,1,3,10,33.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P05514,,,,,1,100%,1,3,10,33.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00451,DERAPELIAN PROP & FIRST CHOICE,high,4,47,3,100%,3,26,86,33.1,,,,,33%,1,21,15.7,325,0,too few inspected small buildings
+P03255,,,,,1,100%,1,7,23,32.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01372,G & S DVPT LLC,high,2,7,1,100%,1,7,23,32.9,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03168,400 CENTRAL NJ LLC,medium,2,17,2,100%,2,17,56,32.9,,,,,100%,0,0,,25,0,too few inspected small buildings
+P03261,,,,,1,100%,1,7,23,32.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00475,private individual,high,4,21,4,75%,3,18,59,32.8,,,,,67%,0,0,,0,0,too few inspected small buildings
+P24950,,,,,1,100%,1,4,13,32.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02070,private individual,high,2,4,1,100%,1,4,13,32.5,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03257,,,,,1,100%,1,8,26,32.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03909,,,,,1,100%,1,4,13,32.5,,,,,100%,0,0,,348,0,too few inspected small buildings
+P01657,COMMUNIPAW AVENUE GROUP LLC,high,2,4,1,100%,1,4,13,32.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24952,,,,,1,100%,1,4,13,32.5,,,,,100%,0,0,,1000,0,too few inspected small buildings
+P00711,KHUSH VENTURE LLC,high,3,18,3,100%,3,18,58,32.2,,,,,33%,0,0,,0,1,too few inspected small buildings
+P00489,MINDY REALTY,high,4,15,3,67%,2,9,29,32.2,,,,,50%,0,0,,0,0,too few inspected small buildings
+P01348,PAC 1060 LLC,high,3,13,3,67%,2,9,29,32.2,,,,,50%,0,0,,0,0,too few inspected small buildings
+P03620,,,,,1,100%,1,5,16,32.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03065,,,,,1,100%,1,15,48,32.0,,,,,100%,0,0,,0,1,too few inspected small buildings
+P00750,AD-FAR HOME INVESTORS INC,high,3,11,2,50%,1,5,16,32.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03627,,,,,1,100%,1,5,16,32.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00011,ZIBRO MANAGEMENT,medium,33,79,4,100%,3,16,51,31.9,,,,,67%,0,0,,0,0,too few inspected small buildings
+P01356,UNITED GROUP 1 LLC,high,2,7,1,100%,1,6,19,31.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03468,121 HUTTON APARTMENTS LLC,high,2,6,1,100%,1,6,19,31.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03504,,,,,1,100%,1,6,19,31.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03522,,,,,1,100%,1,6,19,31.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03377,,,,,1,100%,1,6,19,31.7,,,,,100%,0,0,,1150,0,too few inspected small buildings
+P03413,,,,,1,100%,1,6,19,31.7,,,,,100%,0,0,,522,0,too few inspected small buildings
+P03379,,,,,1,100%,1,6,19,31.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03458,,,,,1,100%,1,6,19,31.7,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00830,BIDWELL 206 LLC,high,4,14,2,50%,1,7,22,31.4,,,,,100%,0,0,,0,3,too few inspected small buildings
+P00068,CASTLE REALTY PARTNERS LLC,high,14,10,2,100%,2,7,22,31.4,,,,,100%,0,0,,0,2,too few inspected small buildings
+P00460,EMAAD LLC,high,4,32,4,100%,4,32,100,31.2,,,,,75%,0,0,,0,0,too few inspected small buildings
+P03307,,,,,1,100%,1,8,25,31.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00706,private individual,high,3,19,2,100%,2,18,56,31.1,,,,,100%,0,0,,1500,0,too few inspected small buildings
+P00107,private individual,high,11,16,4,100%,4,15,46,30.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00453,NNJ PROPERTIES LLC,high,4,8,4,50%,2,8,24,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03805,,,,,1,100%,1,4,12,30.0,,,,,100%,0,0,,1022,0,too few inspected small buildings
+P03439,,,,,1,100%,1,6,18,30.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03555,117 STERLING AVE LLC,medium,2,9,2,50%,1,5,15,30.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P04609,,,,,1,100%,1,3,9,30.0,,,,,100%,0,0,,0,1,too few inspected small buildings
+P00523,private individual,high,4,10,1,100%,1,6,18,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P25252,,,,,1,100%,1,13,39,30.0,,,,,100%,0,0,,1463,0,too few inspected small buildings
+P00358,private individual,high,5,14,2,100%,1,3,9,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03266,,,,,1,100%,1,7,21,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00473,TNE MANAGEMENT LLC,high,4,22,4,100%,4,22,66,30.0,,,,,100%,0,0,,33192,0,too few inspected small buildings
+P03644,private individual,medium,2,8,2,100%,2,8,24,30.0,,,,,100%,0,0,,252,0,too few inspected small buildings
+P03404,,,,,1,100%,1,6,18,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05189,,,,,1,100%,1,3,9,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03333,,,,,1,100%,1,6,18,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04455,,,,,1,100%,1,3,9,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03430,,,,,1,100%,1,6,18,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05132,,,,,1,100%,1,3,9,30.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00744,private individual,high,3,11,3,33%,1,3,9,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03611,,,,,1,100%,1,5,15,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03744,,,,,1,100%,1,4,12,30.0,,,,,100%,0,0,,0,1,too few inspected small buildings
+P24937,,,,,1,100%,1,9,27,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04055,,,,,1,100%,1,4,12,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00157,PACIFIC KATER LLC,high,9,4,1,100%,1,4,12,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01281,KANIA 3354 LLC,high,2,10,1,100%,1,6,18,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00578,private individual,high,4,7,1,100%,1,3,9,30.0,,,,,100%,0,0,,892,1,too few inspected small buildings
+P02967,,,,,1,100%,1,3,9,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00153,private individual,high,9,15,1,100%,1,4,12,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P25234,,,,,1,100%,1,6,18,30.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03464,,,,,1,100%,1,6,18,30.0,,,,,0%,0,0,,540,0,too few inspected small buildings
+P05083,,,,,1,100%,1,3,9,30.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P04851,,,,,1,100%,1,3,9,30.0,,,,,100%,0,0,,12583,0,too few inspected small buildings
+P01336,private individual,high,2,8,1,100%,1,6,18,30.0,,,,,100%,0,0,,35282,0,too few inspected small buildings
+P03200,,,,,1,100%,1,8,24,30.0,,,,,100%,0,0,,670,0,too few inspected small buildings
+P05204,,,,,1,100%,1,3,9,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03537,,,,,1,100%,1,6,18,30.0,,,,,100%,0,0,,1966,0,too few inspected small buildings
+P05137,,,,,1,100%,1,3,9,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01289,private individual,high,2,9,1,100%,1,7,21,30.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03119,,,,,1,100%,1,12,36,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00108,private individual,high,11,7,1,100%,1,4,12,30.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03479,,,,,1,100%,1,6,18,30.0,,,,,100%,0,0,,175,0,too few inspected small buildings
+P03194,ATLANTIC MANAGEMENT,medium,13,402,3,100%,3,28,83,29.6,,,,,67%,10,376,29.3,325,0,too few inspected small buildings
+P01174,VICTORIA GARDENS LP,high,2,54,1,100%,1,17,50,29.4,,,,,100%,1,37,17.0,27104,0,too few inspected small buildings
+P03117,,,,,1,100%,1,12,35,29.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03176,,,,,1,100%,1,9,26,28.9,,,,,100%,0,0,,1797,1,too few inspected small buildings
+P03246,private individual,medium,4,9,3,67%,2,8,23,28.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03217,,,,,1,100%,1,8,23,28.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03201,,,,,1,100%,1,8,23,28.8,,,,,100%,0,0,,20223,0,too few inspected small buildings
+P00698,private individual,high,3,23,3,100%,3,23,66,28.7,,,,,67%,0,0,,0,0,too few inspected small buildings
+P03276,,,,,1,100%,1,7,20,28.6,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00362,private individual,high,5,13,1,100%,1,7,20,28.6,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03303,,,,,1,100%,1,7,20,28.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03286,,,,,1,100%,1,7,20,28.6,,,,,100%,0,0,,2000,0,too few inspected small buildings
+P00761,private individual,high,3,10,1,100%,1,6,17,28.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01377,private individual,high,2,7,1,100%,1,6,17,28.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01290,160 PEARSALL AVENUE LLC,high,2,9,2,50%,1,6,17,28.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00498,private individual,high,4,13,1,100%,1,12,34,28.3,,,,,100%,0,0,,2825,0,too few inspected small buildings
+P03501,,,,,1,100%,1,6,17,28.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P25272,,,,,1,100%,1,6,17,28.3,,,,,100%,0,0,,325,0,too few inspected small buildings
+P03398,,,,,1,100%,1,6,17,28.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03336,,,,,1,100%,1,6,17,28.3,,,,,100%,0,0,,3350,0,too few inspected small buildings
+P03371,,,,,1,100%,1,6,17,28.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03422,,,,,1,100%,1,6,17,28.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00693,TONNELLE OWNER LLC,high,3,27,3,100%,3,26,73,28.1,,,,,100%,0,0,,2062,9,too few inspected small buildings
+P00341,443-445 MERCER ST NJ HOLDINGS LLC,high,5,16,3,100%,3,16,45,28.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03615,,,,,1,100%,1,5,14,28.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03586,,,,,1,100%,1,5,14,28.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03728,,,,,1,100%,1,5,14,28.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03150,,,,,1,100%,1,10,28,28.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03105,53 WRIGHT AVE LLC,medium,3,28,3,100%,3,29,81,27.9,,,,,100%,0,0,,6226,1,too few inspected small buildings
+P01226,CLENDENNY AVE RESIDENTS LLC,high,2,13,2,100%,2,14,39,27.9,,,,,100%,0,0,,28633,1,too few inspected small buildings
+P00119,139141 LINDEN AVE LLC,high,10,22,3,100%,3,14,39,27.9,,,,,100%,0,0,,1375,0,too few inspected small buildings
+P00544,11 HUTTON ST LLC,high,4,9,1,100%,1,9,25,27.8,,,,,100%,0,0,,200,0,too few inspected small buildings
+P01490,MDC INVESTMENTS INC,high,2,6,1,100%,1,4,11,27.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01263,182-184 GRIFFITH STREET LLC,high,2,12,1,100%,1,12,33,27.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01228,private individual,high,2,13,1,100%,1,12,33,27.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03232,,,,,1,100%,1,8,22,27.5,,,,,0%,0,0,,0,0,too few inspected small buildings
+P24949,,,,,1,100%,1,4,11,27.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00484,AECLIN LLC,high,4,18,3,33%,1,8,22,27.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01590,private individual,high,2,5,1,100%,1,4,11,27.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01273,332 PAVONIA AVE LLC,high,2,11,2,50%,1,8,22,27.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04241,,,,,1,100%,1,4,11,27.5,,,,,100%,0,0,,6675,0,too few inspected small buildings
+P00287,private individual,high,6,13,1,100%,1,4,11,27.5,,,,,100%,0,0,,737,1,too few inspected small buildings
+P03197,,,,,1,100%,1,16,44,27.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03745,,,,,1,100%,1,7,19,27.1,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00749,BALDWIN AUTO REPAIR INC,high,3,11,1,100%,1,7,19,27.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03219,,,,,1,100%,1,7,19,27.1,,,,,100%,0,0,,46595,0,too few inspected small buildings
+P03091,,,,,1,100%,1,13,35,26.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01231,INDEPENDENCE CAPITAL LLC,high,2,13,2,100%,2,13,35,26.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03054,,,,,1,100%,1,16,43,26.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00040,private individual,medium,18,69,4,100%,4,19,51,26.8,,,,,75%,1,33,29.4,0,0,too few inspected small buildings
+P03387,,,,,1,100%,1,6,16,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03389,,,,,1,100%,1,6,16,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01305,private individual,high,2,9,2,50%,1,6,16,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00360,private individual,high,5,13,4,100%,2,6,16,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P25229,,,,,1,100%,1,3,8,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01476,277 NEWARK AVE LLC,high,2,6,2,50%,1,3,8,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03282,,,,,1,100%,1,6,16,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03433,,,,,1,100%,1,6,16,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00465,WEBSTER AVE RENTALS LLC,high,4,25,4,75%,3,21,56,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00796,private individual,high,3,9,2,50%,1,3,8,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00740,UNITED TREE LLC,high,4,17,4,25%,1,6,16,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03480,,,,,1,100%,1,6,16,26.7,,,,,100%,0,0,,175,0,too few inspected small buildings
+P01323,private individual,high,2,8,1,100%,1,6,16,26.7,,,,,100%,0,0,,500,0,too few inspected small buildings
+P05466,,,,,1,100%,1,3,8,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03991,,,,,1,100%,1,3,8,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04142,,,,,1,100%,1,6,16,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05133,,,,,1,100%,1,3,8,26.7,,,,,100%,0,0,,392,0,too few inspected small buildings
+P03441,,,,,1,100%,1,6,16,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03769,,,,,1,100%,1,6,16,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00785,HIGHVIEW PROPERTIES LLC,high,3,9,2,100%,2,9,24,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03359,,,,,1,100%,1,6,16,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01563,private individual,high,2,5,1,100%,1,3,8,26.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00448,ROCK STREET REALTY LLC,high,4,52,3,100%,3,23,61,26.5,,,,,100%,1,29,12.1,0,0,too few inspected small buildings
+P00280,160 GARFIELD JC NJ LLC,high,8,24,6,67%,4,14,37,26.4,,,,,75%,0,0,,3460,1,too few inspected small buildings
+P00682,private individual,high,3,48,2,100%,2,27,71,26.3,,,,,100%,1,22,11.4,0,0,too few inspected small buildings
+P01205,private individual,high,2,19,2,100%,2,19,50,26.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01332,private individual,medium,2,8,2,100%,2,8,21,26.2,,,,,50%,0,0,,0,0,too few inspected small buildings
+P03576,,,,,1,100%,1,5,13,26.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00771,private individual,high,3,9,2,50%,1,5,13,26.0,,,,,100%,0,0,,675,0,too few inspected small buildings
+P03602,,,,,1,100%,1,5,13,26.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03584,,,,,1,100%,1,5,13,26.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00466,WEGMAN HOLDINGS LLC,high,4,24,4,100%,4,24,62,25.8,,,,,100%,0,0,,783,0,too few inspected small buildings
+P00144,313 DANFORTH AVE LLC,medium,11,29,4,50%,2,9,23,25.6,,,,,100%,0,0,,629,0,too few inspected small buildings
+P00223,private individual,high,7,18,3,100%,3,11,28,25.5,,,,,100%,0,0,,0,1,too few inspected small buildings
+P00715,MMG REALTY LLC,high,3,17,3,100%,3,17,43,25.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01326,HAWTHORNE JC 340 REALTY LLC,high,6,24,6,17%,1,6,15,25.0,,,,,100%,0,0,,522,0,too few inspected small buildings
+P03691,,,,,1,100%,1,4,10,25.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04283,,,,,1,100%,1,6,15,25.0,,,,,100%,0,0,,0,1,too few inspected small buildings
+P03539,,,,,1,100%,1,6,15,25.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03616,,,,,1,100%,1,6,15,25.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02187,private individual,high,2,3,1,100%,1,4,10,25.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03689,,,,,1,100%,1,4,10,25.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24946,,,,,1,100%,1,4,10,25.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24945,,,,,1,100%,1,4,10,25.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03233,,,,,1,100%,1,8,20,25.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04182,,,,,1,100%,1,4,10,25.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00462,LOGAN AVENUE ASSOCIATES LLC,high,4,27,3,100%,3,27,67,24.8,,,,,100%,0,0,,7734,0,too few inspected small buildings
+P01241,LONDON LEGACY LLC,high,3,18,3,67%,2,15,37,24.7,,,,,100%,0,0,,1525,0,too few inspected small buildings
+P03095,,,,,1,100%,1,13,32,24.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03131,,,,,1,100%,1,13,32,24.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01398,private individual,medium,2,7,3,100%,3,11,27,24.5,,,,,67%,0,0,,0,0,too few inspected small buildings
+P01271,RANDOLPH ASA GROUP LLC,high,2,11,2,100%,2,11,27,24.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03033,,,,,1,100%,1,18,44,24.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00093,80 STEVENS LLC,medium,12,18,2,100%,1,7,17,24.3,,,,,100%,0,0,,5650,1,too few inspected small buildings
+P01256,150 ST PAULS LLC,high,2,12,2,100%,2,12,29,24.2,,,,,50%,0,0,,0,0,too few inspected small buildings
+P03619,,,,,1,100%,1,5,12,24.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04324,,,,,1,100%,1,5,12,24.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03733,,,,,1,100%,1,5,12,24.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01591,private individual,high,2,5,1,100%,1,5,12,24.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00795,private individual,high,3,9,1,100%,1,5,12,24.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00819,private individual,high,3,8,2,50%,1,5,12,24.0,,,,,100%,0,0,,1153,0,too few inspected small buildings
+P06663,,,,,1,100%,1,5,12,24.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01274,179 ROOSEVELT AVE LLC,high,3,14,2,100%,2,13,31,23.8,,,,,100%,0,0,,0,1,too few inspected small buildings
+P24938,,,,,1,100%,1,8,19,23.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01223,MOLSAN PROPERTIES LLC,high,2,14,2,100%,2,14,33,23.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03036,,,,,1,100%,1,17,40,23.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01215,347-353 SUMMIT AVENUE HOLDING LLC,high,2,17,2,100%,2,29,68,23.4,,,,,100%,0,0,,8009,0,too few inspected small buildings
+P03386,,,,,1,100%,1,6,14,23.3,,,,,100%,0,0,,912,1,too few inspected small buildings
+P01485,KHEMRAJ PROPERTIES LLC,high,2,6,2,50%,1,3,7,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00058,private individual,medium,13,300,5,100%,1,3,7,23.3,,,,,100%,5,264,6.7,0,0,too few inspected small buildings
+P00346,private individual,high,5,18,4,100%,4,15,35,23.3,,,,,75%,0,0,,688,1,too few inspected small buildings
+P03557,,,,,1,100%,1,6,14,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04342,,,,,1,100%,1,3,7,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00373,private individual,high,5,11,1,100%,1,3,7,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00689,434 WEST SIDE JERSEY CITY LLC,high,3,32,1,100%,1,6,14,23.3,,,,,100%,1,24,35.4,0,0,too few inspected small buildings
+P03534,,,,,1,100%,1,6,14,23.3,,,,,100%,0,0,,522,0,too few inspected small buildings
+P24959,,,,,1,100%,1,3,7,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03181,,,,,1,100%,1,9,21,23.3,,,,,100%,0,0,,14005,0,too few inspected small buildings
+P03447,,,,,1,100%,1,6,14,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04670,,,,,1,100%,1,3,7,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01220,private individual,high,2,15,2,100%,2,15,35,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00757,private individual,high,3,10,1,100%,1,6,14,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05738,,,,,2,100%,2,6,14,23.3,,,,,50%,0,0,,0,0,too few inspected small buildings
+P05714,,,,,1,100%,1,3,7,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00482,private individual,high,4,18,3,67%,2,12,28,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00151,private individual,medium,12,23,1,100%,1,3,7,23.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01611,SLB REALTY LLC,high,2,5,1,100%,1,3,7,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03106,,,,,1,100%,1,12,28,23.3,,,,,100%,0,0,,0,3,too few inspected small buildings
+P03538,,,,,1,100%,1,6,14,23.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P05598,,,,,1,100%,1,3,7,23.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03493,,,,,1,100%,1,6,14,23.3,,,,,100%,0,0,,1283,0,too few inspected small buildings
+P03431,,,,,1,100%,1,6,14,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05638,,,,,1,100%,1,3,7,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04441,,,,,1,100%,1,3,7,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05542,,,,,1,100%,1,3,7,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03424,,,,,1,100%,1,6,14,23.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03416,,,,,1,100%,1,6,14,23.3,,,,,100%,0,0,,3237,0,too few inspected small buildings
+P17255,,,,,1,100%,1,3,7,23.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00485,817 PAVONIA AVENUE LLC,medium,7,14,4,75%,3,10,23,23.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03142,,,,,1,100%,1,10,23,23.0,,,,,100%,0,0,,3688,1,too few inspected small buildings
+P03267,,,,,1,100%,1,7,16,22.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01213,ZEKIYE PROPERTIES LLC,high,2,17,2,100%,2,17,39,22.9,,,,,50%,0,0,,24899,0,too few inspected small buildings
+P03819,,,,,2,100%,2,11,25,22.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00355,private individual,high,5,15,1,100%,1,8,18,22.5,,,,,100%,0,0,,1912,2,too few inspected small buildings
+P01355,private individual,high,2,7,2,50%,1,4,9,22.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00675,private individual,high,3,58,1,100%,1,16,36,22.5,,,,,100%,2,42,22.9,0,0,too few inspected small buildings
+P01278,private individual,high,2,10,1,100%,1,8,18,22.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03972,,,,,1,100%,1,4,9,22.5,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00329,AK REALTY LLC,high,5,41,3,100%,3,21,47,22.4,,,,,100%,1,40,14.0,0,0,too few inspected small buildings
+P00816,private individual,high,3,8,1,100%,1,9,20,22.2,,,,,100%,0,0,,6500,0,too few inspected small buildings
+P03189,,,,,1,100%,1,9,20,22.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03170,,,,,1,100%,1,9,20,22.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03558,,,,,1,100%,1,5,11,22.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03174,,,,,1,100%,1,10,22,22.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01408,private individual,high,2,6,1,100%,1,5,11,22.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03914,,,,,1,100%,1,5,11,22.0,,,,,100%,0,0,,0,1,too few inspected small buildings
+P03630,,,,,1,100%,1,5,11,22.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03626,,,,,1,100%,1,5,11,22.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05063,,,,,1,100%,1,5,11,22.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03708,,,,,1,100%,1,5,11,22.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03624,,,,,1,100%,1,5,11,22.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00474,JEAN REALTY CORP,high,4,22,2,50%,1,16,35,21.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01219,134 CLIFTON ASSOCIATES LLC,high,2,15,2,100%,2,17,37,21.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01286,private individual,high,2,10,2,50%,1,6,13,21.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00272,PANAYA INC,high,6,18,1,100%,1,6,13,21.7,,,,,100%,0,0,,0,1,too few inspected small buildings
+P25247,,,,,1,100%,1,6,13,21.7,,,,,100%,0,0,,4500,0,too few inspected small buildings
+P03118,,,,,1,100%,1,12,26,21.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00274,private individual,high,6,18,3,100%,3,12,26,21.7,,,,,33%,0,0,,3164,0,too few inspected small buildings
+P02915,WALDORF CORP & 4600 LLC,medium,2,46,1,100%,1,6,13,21.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03543,,,,,1,100%,1,6,13,21.7,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03536,,,,,1,100%,1,6,13,21.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03100,,,,,1,100%,1,13,28,21.5,,,,,100%,0,0,,137206,0,too few inspected small buildings
+P03284,,,,,1,100%,1,7,15,21.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03052,,,,,1,100%,1,16,34,21.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03172,,,,,1,100%,1,9,19,21.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00704,96 SEAVIEW REALTY LLC,high,4,27,4,100%,4,27,57,21.1,,,,,100%,0,0,,2350,0,too few inspected small buildings
+P00048,private individual,medium,17,362,2,100%,2,9,19,21.1,,,,,100%,5,328,6.0,34322,1,too few inspected small buildings
+P00674,STONEBRIDGE CAPITAL,medium,5,71,2,100%,2,18,38,21.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03128,,,,,1,100%,1,12,25,20.8,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03125,,,,,1,100%,1,12,25,20.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03050,,,,,1,100%,1,16,33,20.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01214,672 GRAND HOLDINGS LLC,high,2,17,1,100%,1,16,33,20.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00061,private individual,medium,16,132,3,67%,2,25,51,20.4,,,,,100%,3,97,30.2,5047,0,too few inspected small buildings
+P01325,private individual,high,2,8,2,50%,1,5,10,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01292,private individual,high,2,9,1,100%,1,6,12,20.0,,,,,100%,0,0,,1283,0,too few inspected small buildings
+P00736,REGREB REALTY 36 LLC,high,3,11,2,50%,1,6,12,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05278,,,,,1,100%,1,3,6,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00735,private individual,high,3,11,2,50%,1,6,12,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00245,OCEAN AVENUE INVESTMENTS LLC,high,7,8,2,100%,2,7,14,20.0,,,,,100%,0,0,,674,0,too few inspected small buildings
+P01287,private individual,high,2,12,2,50%,1,8,16,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03335,,,,,1,100%,1,6,12,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02317,142 BROADWAY SAHAJ LLC,high,2,3,1,100%,1,3,6,20.0,,,,,0%,0,0,,0,1,too few inspected small buildings
+P00790,FAZK INVESTMENTS LLC,high,3,9,1,100%,1,4,8,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01413,HF REALTY ONE LLC,high,2,6,1,100%,1,3,6,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01304,private individual,high,2,9,1,100%,1,7,14,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05685,,,,,1,100%,1,3,6,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00302,private individual,high,6,9,1,100%,1,6,12,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00702,private individual,high,3,20,3,100%,3,20,40,20.0,,,,,67%,0,0,,0,0,too few inspected small buildings
+P03322,,,,,1,100%,1,6,12,20.0,,,,,100%,0,0,,500,1,too few inspected small buildings
+P03211,,,,,1,100%,1,8,16,20.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01312,private individual,high,2,8,1,100%,1,6,12,20.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03318,,,,,1,100%,1,6,12,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03684,,,,,1,100%,1,5,10,20.0,,,,,100%,0,0,,2175,0,too few inspected small buildings
+P03248,,,,,1,100%,1,7,14,20.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03277,,,,,1,100%,1,7,14,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03376,,,,,1,100%,1,6,12,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01429,private individual,high,2,6,1,100%,1,6,12,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01391,YIER LLC,high,2,7,1,100%,1,6,12,20.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03449,,,,,1,100%,1,6,12,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03591,,,,,1,100%,1,5,10,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05441,,,,,1,100%,1,3,6,20.0,,,,,100%,0,0,,8042,1,too few inspected small buildings
+P01306,private individual,high,2,9,2,50%,1,6,12,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03196,,,,,1,100%,1,9,18,20.0,,,,,100%,0,0,,650,1,too few inspected small buildings
+P04486,,,,,1,100%,1,3,6,20.0,,,,,0%,0,0,,892,1,too few inspected small buildings
+P05007,,,,,1,100%,1,3,6,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03139,,,,,1,100%,1,3,6,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00284,RODRIGUEZ ORGANIZATION LLC,high,6,16,3,100%,3,12,24,20.0,,,,,67%,0,0,,0,0,too few inspected small buildings
+P05448,,,,,1,100%,1,3,6,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05232,,,,,1,100%,1,3,6,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04689,,,,,1,100%,1,3,6,20.0,,,,,0%,0,0,,0,3,too few inspected small buildings
+P01370,private individual,high,2,7,1,100%,1,6,12,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03151,,,,,1,100%,1,10,20,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05394,,,,,1,100%,1,3,6,20.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24934,96 JERSEY LLC,high,2,26,2,100%,2,26,51,19.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03394,31 STAGG LLC,medium,3,16,3,67%,2,12,23,19.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00497,326 FIFTH STREET LLC,medium,6,23,4,50%,2,12,23,19.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01248,910 BERGEN REALTY CO LLC,high,2,12,1,100%,1,12,23,19.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00481,private individual,medium,6,25,6,33%,2,10,19,19.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00279,SERV PROPERTIES & MANAGEMENT INC,high,6,17,2,100%,2,10,19,19.0,,,,,50%,0,0,,0,0,too few inspected small buildings
+P03160,,,,,1,100%,1,10,19,19.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03185,,,,,1,100%,1,9,17,18.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03182,,,,,1,100%,1,9,17,18.9,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03186,,,,,1,100%,1,8,15,18.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03227,,,,,1,100%,1,8,15,18.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01469,216 NEWARK AVENUE LLC,high,2,6,1,100%,1,7,13,18.6,,,,,100%,0,0,,1000,0,too few inspected small buildings
+P00030,private individual,medium,21,205,3,100%,3,14,26,18.6,,,,,67%,2,141,7.4,2856,0,too few inspected small buildings
+P00718,465 CENTRAL AVE JC LLC,high,3,16,2,100%,2,14,26,18.6,,,,,100%,0,0,,0,1,too few inspected small buildings
+P01293,GEN2 INVESTORS LLC,high,2,9,1,100%,1,7,13,18.6,,,,,0%,0,0,,0,0,too few inspected small buildings
+P24969,RINKU CAPITAL LLC,high,2,6,2,100%,2,6,11,18.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03420,,,,,1,100%,1,6,11,18.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03407,,,,,1,100%,1,6,11,18.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03102,,,,,1,100%,1,12,22,18.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01296,private individual,high,2,9,2,50%,1,6,11,18.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03542,,,,,1,100%,1,6,11,18.3,,,,,100%,0,0,,522,0,too few inspected small buildings
+P01351,private individual,high,2,8,1,100%,1,6,11,18.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00495,private individual,medium,4,14,2,100%,2,12,22,18.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03488,,,,,1,100%,1,6,11,18.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01366,private individual,high,2,7,1,100%,1,5,9,18.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03598,,,,,1,100%,1,5,9,18.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03916,,,,,1,100%,1,5,9,18.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03573,,,,,1,100%,1,5,9,18.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03193,J K CITY LLC,medium,2,14,2,100%,2,15,27,18.0,,,,,100%,0,0,,404,0,too few inspected small buildings
+P03618,,,,,1,100%,1,5,9,18.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03554,,,,,1,100%,1,5,9,18.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00753,private individual,medium,4,16,3,100%,3,18,32,17.8,,,,,33%,0,0,,0,0,too few inspected small buildings
+P03178,,,,,1,100%,1,9,16,17.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03190,,,,,1,100%,1,9,16,17.8,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01294,private individual,high,2,9,1,100%,1,9,16,17.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00456,KIRKLAND VENTURE 409 LLC,medium,5,38,5,80%,4,35,62,17.7,,,,,75%,0,0,,2431,1,too few inspected small buildings
+P03952,,,,,1,100%,1,4,7,17.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00181,HM PRESCOTT LLC,high,8,15,2,100%,2,12,21,17.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03759,,,,,1,100%,1,4,7,17.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00225,private individual,high,8,17,1,100%,1,4,7,17.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04122,,,,,1,100%,1,4,7,17.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00291,125-127 MALLORY LLC,high,6,12,1,100%,1,4,7,17.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04111,,,,,1,100%,1,4,7,17.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01179,84 VWA LLC,high,2,37,1,100%,1,8,14,17.5,,,,,100%,1,30,4.7,0,0,too few inspected small buildings
+P00087,90 BERGEN LLC,low - review,13,36,5,100%,3,11,19,17.3,,,,,100%,0,0,,0,1,too few inspected small buildings
+P03311,,,,,1,100%,1,7,12,17.1,,,,,100%,0,0,,5211,0,too few inspected small buildings
+P03280,,,,,1,100%,1,7,12,17.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00472,private individual,high,4,23,4,75%,3,20,34,17.0,,,,,33%,0,0,,0,0,too few inspected small buildings
+P00208,PASCALE INVESTMENTS LLC,medium,7,13,4,75%,3,10,17,17.0,,,,,67%,0,0,,0,0,too few inspected small buildings
+P03426,,,,,1,100%,1,6,10,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P25257,private individual,high,3,6,1,100%,1,6,10,16.7,,,,,100%,0,0,,325,0,too few inspected small buildings
+P24968,,,,,1,100%,1,3,5,16.7,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03478,,,,,1,100%,1,6,10,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04865,,,,,1,100%,1,3,5,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01471,private individual,high,2,6,2,50%,1,3,5,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03516,,,,,1,100%,1,6,10,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00543,DREAM HOMES 64 LLC,high,4,9,1,100%,1,3,5,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04344,,,,,1,100%,1,3,5,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03329,,,,,1,100%,1,6,10,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03550,,,,,1,100%,1,6,10,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01537,private individual,high,2,5,1,100%,1,3,5,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03354,,,,,1,100%,1,6,10,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05690,,,,,1,100%,1,3,5,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00104,private individual,high,11,20,1,100%,1,3,5,16.7,,,,,100%,0,0,,0,1,too few inspected small buildings
+P03521,,,,,1,100%,1,6,10,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02174,private individual,high,2,3,1,100%,1,3,5,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00051,private individual,high,33,130,1,100%,1,12,20,16.7,,,,,100%,1,28,19.3,173921,0,too few inspected small buildings
+P03351,,,,,1,100%,1,6,10,16.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00471,HNR BUILDER LLC,high,4,23,3,100%,3,23,38,16.5,,,,,67%,0,0,,0,0,too few inspected small buildings
+P01216,OLD & NEW LLC,high,2,17,2,100%,2,18,29,16.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03023,,,,,1,100%,1,18,29,16.1,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03804,,,,,1,100%,1,5,8,16.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03556,,,,,1,100%,1,5,8,16.0,,,,,0%,0,0,,1153,1,too few inspected small buildings
+P03436,,,,,1,100%,1,5,8,16.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P08711,,,,,1,100%,1,5,8,16.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04107,,,,,1,100%,1,5,8,16.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04014,,,,,1,100%,1,5,8,16.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03820,,,,,1,100%,1,5,8,16.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03631,,,,,1,100%,1,5,8,16.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03560,WOODSVIEW HOLDINGS LLC,medium,3,9,2,50%,1,5,8,16.0,,,,,100%,0,0,,435,0,too few inspected small buildings
+P03124,,,,,1,100%,1,12,19,15.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03107,,,,,1,100%,1,12,19,15.8,,,,,0%,0,0,,350,0,too few inspected small buildings
+P03315,,,,,1,100%,1,7,11,15.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00032,private individual,high,25,83,4,100%,4,42,66,15.7,,,,,100%,1,37,7.3,3361,0,too few inspected small buildings
+P03402,,,,,1,100%,1,7,11,15.7,,,,,100%,0,0,,1414,0,too few inspected small buildings
+P03301,,,,,1,100%,1,7,11,15.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03164,,,,,1,100%,1,9,14,15.6,,,,,100%,0,0,,3172,0,too few inspected small buildings
+P00221,VALLE HOLDING CO LLC,high,11,32,6,67%,4,25,39,15.6,,,,,100%,0,0,,500,0,too few inspected small buildings
+P00348,private individual,high,4,12,3,100%,3,11,17,15.5,,,,,67%,0,0,,0,0,too few inspected small buildings
+P00678,private individual,high,3,50,2,100%,2,29,45,15.5,,,,,50%,1,21,19.5,1250,0,too few inspected small buildings
+P00708,GRUNFELD FAMILIES LLC,high,3,18,3,100%,3,18,27,15.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03601,,,,,1,100%,1,4,6,15.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03474,,,,,1,100%,1,6,9,15.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03057,,,,,1,100%,1,16,24,15.0,,,,,100%,0,0,,0,1,too few inspected small buildings
+P00364,private individual,high,5,12,1,100%,1,6,9,15.0,,,,,100%,0,0,,25,0,too few inspected small buildings
+P02078,HOPKINS 5 LLC,medium,8,34,5,60%,3,22,33,15.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05642,,,,,2,100%,2,6,9,15.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00273,private individual,high,6,18,3,100%,3,12,18,15.0,,,,,67%,0,0,,0,0,too few inspected small buildings
+P00512,private individual,high,4,12,2,50%,1,6,9,15.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00450,SIXTEENTH REALTY LLC,high,4,50,1,100%,1,8,12,15.0,,,,,0%,1,40,4.5,0,0,too few inspected small buildings
+P03517,,,,,1,100%,1,6,9,15.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03502,,,,,1,100%,1,6,9,15.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03511,,,,,1,100%,1,6,9,15.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00713,421 NEW YORK AVE JC LLC,high,3,6,1,100%,1,4,6,15.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01387,private individual,high,2,7,1,100%,1,6,9,15.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00732,REX REALTY INC,high,3,12,2,50%,1,4,6,15.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03980,,,,,1,100%,1,4,6,15.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00129,private individual,high,10,116,4,100%,3,28,41,14.6,,,,,100%,3,68,42.9,0,1,too few inspected small buildings
+P00136,private individual,medium,8,17,4,100%,4,13,19,14.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01202,100 LINDEN AVE LLC,high,2,20,2,100%,2,20,29,14.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P25270,,,,,1,100%,1,11,16,14.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03147,,,,,1,100%,1,11,16,14.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00118,NEHA 3193 KENNEDY LLC,high,10,43,4,100%,4,34,49,14.4,,,,,100%,0,0,,1283,0,too few inspected small buildings
+P00470,GFC MERCER LLC,high,4,23,3,67%,2,18,26,14.4,,,,,100%,0,0,,16919,0,too few inspected small buildings
+P01188,private individual,high,2,30,1,100%,1,9,13,14.4,,,,,100%,1,21,8.6,0,0,too few inspected small buildings
+P03026,,,,,1,100%,1,18,26,14.4,,,,,100%,0,0,,5235,0,too few inspected small buildings
+P01277,EUELL DEV LTD DIV HOUS CORP,high,2,10,1,100%,1,9,13,14.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03262,,,,,1,100%,1,7,10,14.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03312,,,,,1,100%,1,7,10,14.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03260,,,,,1,100%,1,7,10,14.3,,,,,100%,0,0,,93718,0,too few inspected small buildings
+P03596,,,,,1,100%,1,5,7,14.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05615,,,,,1,100%,1,5,7,14.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00723,FIRESTREAK ENTERPRISES LLC,high,3,14,3,67%,2,10,14,14.0,,,,,50%,0,0,,0,0,too few inspected small buildings
+P01297,DJS PROPERTY MANAGEMENT LLP,high,2,9,2,50%,1,5,7,14.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03617,,,,,1,100%,1,5,7,14.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03568,,,,,1,100%,1,5,7,14.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00339,private individual,medium,8,28,4,100%,4,21,29,13.8,,,,,75%,0,0,,8366,0,too few inspected small buildings
+P01407,151 WILLIAMS LLC,high,2,6,1,100%,1,8,11,13.8,,,,,100%,0,0,,2247,0,too few inspected small buildings
+P04470,,,,,1,100%,1,3,4,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00183,private individual,high,8,13,1,100%,1,3,4,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00784,336 RANDOLPH LLC,high,3,9,1,100%,1,6,8,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04880,,,,,1,100%,1,3,4,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03523,,,,,1,100%,1,6,8,13.3,,,,,100%,0,0,,5258,0,too few inspected small buildings
+P04714,,,,,1,100%,1,3,4,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03484,,,,,1,100%,1,6,8,13.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00789,AVEYAA LLC,high,3,9,3,33%,1,3,4,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04463,,,,,1,100%,1,3,4,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03370,,,,,1,100%,1,6,8,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05371,,,,,1,100%,1,3,4,13.3,,,,,100%,0,0,,892,0,too few inspected small buildings
+P03380,,,,,1,100%,1,6,8,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01545,Y & D WEST SIDE LLC,high,2,5,1,100%,1,6,8,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03166,,,,,1,100%,1,12,16,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00507,STARWITZ GROUP LLC,high,5,18,2,100%,2,12,16,13.3,,,,,50%,0,0,,0,0,too few inspected small buildings
+P24965,,,,,1,100%,1,3,4,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05059,,,,,1,100%,1,3,4,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00286,EVEREST LLC,high,5,12,1,100%,1,3,4,13.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P05581,,,,,1,100%,1,3,4,13.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00267,327 COMMUNIPAW JERSEY CITY LLC,high,6,34,5,100%,4,13,17,13.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03056,,,,,1,100%,1,16,21,13.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P25250,168-176 OCEAN APTS LLC,high,4,92,2,100%,2,23,30,13.0,,,,,100%,2,69,29.0,20388,5,too few inspected small buildings
+P03032,,,,,1,100%,1,18,23,12.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00178,private individual,medium,10,18,2,100%,2,15,19,12.7,,,,,50%,0,0,,0,0,too few inspected small buildings
+P01319,LEFGRAM CORP,high,2,8,1,100%,1,8,10,12.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04273,,,,,1,100%,1,4,5,12.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01265,private individual,medium,2,12,2,100%,2,12,15,12.5,,,,,100%,0,0,,0,1,too few inspected small buildings
+P03453,203 GARFIELD AVE ENTITY LLC,medium,2,12,2,100%,2,12,15,12.5,,,,,100%,0,0,,1000,0,too few inspected small buildings
+P04075,,,,,1,100%,1,4,5,12.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03870,,,,,1,100%,1,4,5,12.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00812,330 MONTGOMERY LLC,high,3,8,1,100%,1,4,5,12.5,,,,,100%,0,0,,268,0,too few inspected small buildings
+P24948,,,,,1,100%,1,4,5,12.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03208,,,,,1,100%,1,8,10,12.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00033,HUDSON VENTURES LLC,medium,20,27,1,100%,1,4,5,12.5,,,,,100%,0,0,,3539,1,too few inspected small buildings
+P03204,,,,,1,100%,1,8,10,12.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00148,private individual,high,9,18,1,100%,1,4,5,12.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01212,ACS PROPERTIES LLC,high,3,24,2,100%,2,22,27,12.3,,,,,100%,0,0,,2333,0,too few inspected small buildings
+P01224,42 BEACON AVENUE LLC,high,2,14,2,100%,2,14,17,12.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03067,,,,,1,100%,1,14,17,12.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03587,,,,,1,100%,1,5,6,12.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01374,private individual,high,2,7,1,100%,1,5,6,12.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04166,,,,,1,100%,1,5,6,12.0,,,,,100%,0,0,,1957,1,too few inspected small buildings
+P24641,,,,,1,100%,1,10,12,12.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03621,,,,,1,100%,1,5,6,12.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03510,,,,,1,100%,1,6,7,11.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24962,,,,,2,100%,2,6,7,11.7,,,,,50%,0,0,,0,0,too few inspected small buildings
+P03321,,,,,1,100%,1,6,7,11.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01402,private individual,high,2,6,2,100%,2,6,7,11.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03585,,,,,1,100%,1,6,7,11.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03415,,,,,1,100%,1,6,7,11.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03108,,,,,1,100%,1,12,14,11.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03075,,,,,1,100%,1,14,16,11.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00458,SRP HOLDINGS LLC,high,4,32,3,100%,2,14,16,11.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00701,BALDWIN MGMT CORP,high,3,21,1,100%,1,7,8,11.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03298,LIBERTY STATE PARK APARTMENT LLC,medium,2,10,2,50%,1,7,8,11.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00464,EEW FAMILY LLC,medium,4,25,4,100%,4,25,28,11.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00457,private individual,high,4,33,1,100%,1,8,9,11.2,,,,,100%,1,20,2.0,0,0,too few inspected small buildings
+P00508,private individual,high,4,12,2,100%,2,11,12,10.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03152,,,,,1,100%,1,11,12,10.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03130,,,,,1,100%,1,12,13,10.8,,,,,100%,0,0,,3462,1,too few inspected small buildings
+P00700,private individual,high,3,21,1,100%,1,15,16,10.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00686,WINMORE ASSOCIATES LLC,high,5,72,4,100%,4,51,54,10.6,,,,,100%,1,21,27.1,0,0,too few inspected small buildings
+P00217,896 SUMMIT AVE LLC,high,7,31,2,100%,2,22,23,10.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00172,private individual,high,8,152,2,100%,2,21,21,10.0,,,,,100%,4,131,4.5,1921,0,too few inspected small buildings
+P03207,,,,,1,100%,1,8,8,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00720,392 ROSE AVE ONE LLC,high,3,14,2,100%,2,13,13,10.0,,,,,50%,0,0,,0,0,too few inspected small buildings
+P00463,ROSHANI LLC,high,4,26,2,50%,1,9,9,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03313,,,,,1,100%,1,7,7,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01337,private individual,high,2,8,2,50%,1,6,6,10.0,,,,,100%,0,0,,737,0,too few inspected small buildings
+P01488,PANAK REALTY,high,2,6,1,100%,1,6,6,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03212,,,,,1,100%,1,8,8,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03330,,,,,1,100%,1,6,6,10.0,,,,,0%,0,0,,522,0,too few inspected small buildings
+P03435,,,,,1,100%,1,6,6,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03423,,,,,1,100%,1,6,6,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03803,,,,,1,100%,1,4,4,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01363,172-184 DANFORTH LLC,high,2,7,1,100%,1,5,5,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05085,,,,,1,100%,1,4,4,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03589,,,,,1,100%,1,5,5,10.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01300,private individual,high,2,9,2,50%,1,6,6,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05233,,,,,1,100%,1,3,3,10.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03566,,,,,1,100%,1,5,5,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04157,,,,,1,100%,1,5,5,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01276,74 MLK NJ LLC,high,2,10,1,100%,1,8,8,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00746,72 ERIE STREET LLC,high,3,11,2,50%,1,9,9,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04124,,,,,1,100%,1,4,4,10.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04087,,,,,1,100%,1,4,4,10.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01187,AVALON LLC,high,2,32,2,100%,2,32,31,9.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00265,ABODE VAN VORST LLC,high,6,44,3,100%,3,24,23,9.6,,,,,100%,1,20,15.5,126,0,too few inspected small buildings
+P01240,229 LEMBECK LLC,high,2,12,2,100%,2,12,11,9.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03110,,,,,1,100%,1,12,11,9.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00328,private individual,medium,8,108,7,71%,5,62,56,9.0,,,,,80%,1,45,2.4,250,1,not rated: less than 80% of its small buildings pulled
+P03184,,,,,1,100%,1,10,9,9.0,,,,,100%,0,0,,0,1,too few inspected small buildings
+P25251,585 BERGEN AVE LLC,high,2,43,1,100%,1,19,17,8.9,,,,,100%,1,26,35.8,0,0,too few inspected small buildings
+P01261,private individual,high,2,12,2,50%,1,8,7,8.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03244,,,,,1,100%,1,8,7,8.8,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03289,,,,,1,100%,1,7,6,8.6,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03073,,,,,1,100%,1,14,12,8.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03264,,,,,1,100%,1,7,6,8.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01327,YONGCHENG INTERNATIONAL REALTY INC,high,2,8,2,50%,1,6,5,8.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00042,private individual,medium,38,2138,1,100%,1,6,5,8.3,,,,,100%,1,132,1.5,0,0,too few inspected small buildings
+P03545,,,,,1,100%,1,6,5,8.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03481,,,,,1,100%,1,6,5,8.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01343,private individual,high,2,8,1,100%,1,6,5,8.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03369,,,,,1,100%,1,6,5,8.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00200,RPM DEVELOPMENT GROUP,high,7,498,4,100%,3,29,24,8.3,,,,,100%,4,471,13.5,167496,0,too few inspected small buildings
+P03401,,,,,1,100%,1,6,5,8.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00717,240 SIXTH STREET LLC,high,3,16,3,100%,3,16,13,8.1,,,,,67%,0,0,,0,0,too few inspected small buildings
+P03817,,,,,1,100%,1,5,4,8.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00781,private individual,high,3,9,1,100%,1,5,4,8.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01470,KIERRE PROPERTIES LLC,high,2,6,1,100%,1,5,4,8.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03544,,,,,1,100%,1,5,4,8.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05399,,,,,1,100%,1,5,4,8.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03610,,,,,1,100%,1,5,4,8.0,,,,,100%,0,0,,1003,0,too few inspected small buildings
+P03083,,,,,1,100%,1,14,11,7.9,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01232,MAZZOLA-JERSEY CITY REALTY LLC,high,2,13,2,100%,2,24,18,7.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04219,,,,,1,100%,1,4,3,7.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01331,private individual,medium,2,8,2,50%,1,4,3,7.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03226,,,,,1,100%,1,8,6,7.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00242,private individual,high,7,9,1,100%,1,4,3,7.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03062,,,,,1,100%,1,15,11,7.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00079,316 NEWARK STREET LLC,high,12,17,2,100%,2,11,8,7.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03265,,,,,1,100%,1,7,5,7.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03285,,,,,1,100%,1,7,5,7.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00049,private individual,low - review,14,64,2,100%,2,16,11,6.9,,,,,100%,0,0,,3108,0,too few inspected small buildings
+P01194,KORCAK ENTERPRISES LLC,high,2,26,1,100%,1,6,4,6.7,,,,,100%,1,20,24.5,0,0,too few inspected small buildings
+P01257,144 ST PAUL INC,high,2,12,2,100%,2,12,8,6.7,,,,,100%,0,0,,522,0,too few inspected small buildings
+P00354,H & K NOVA HOMES LLC,high,5,15,3,100%,3,9,6,6.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01579,private individual,high,2,5,2,100%,2,6,4,6.7,,,,,100%,0,0,,500,0,too few inspected small buildings
+P05158,,,,,1,100%,1,3,2,6.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02198,81 FUTURE HOMES LLC,high,2,3,1,100%,1,3,2,6.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01395,private individual,high,2,7,1,100%,1,6,4,6.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00731,483 JERSEY AVE LLC,high,3,12,2,50%,1,6,4,6.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05734,,,,,1,100%,1,3,2,6.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03324,,,,,1,100%,1,6,4,6.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03111,,,,,1,100%,1,12,8,6.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03432,,,,,1,100%,1,6,4,6.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00969,private individual,high,3,5,1,100%,1,3,2,6.7,,,,,0%,0,0,,0,0,too few inspected small buildings
+P04309,,,,,1,100%,1,3,2,6.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00719,private individual,high,3,14,2,100%,2,11,7,6.4,,,,,50%,0,0,,0,0,too few inspected small buildings
+P00331,private individual,high,5,54,4,100%,4,52,33,6.3,,,,,75%,0,0,,0,0,too few inspected small buildings
+P00626,private individual,high,4,4,1,100%,1,8,5,6.2,,,,,100%,0,0,,1500,0,too few inspected small buildings
+P03225,,,,,1,100%,1,8,5,6.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24936,,,,,1,100%,1,8,5,6.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00375,private individual,high,5,11,1,100%,1,5,3,6.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03592,,,,,1,100%,1,5,3,6.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01260,HALCYON PROPERTIES LLC,high,2,12,2,100%,2,12,7,5.8,,,,,50%,0,0,,0,1,too few inspected small buildings
+P01229,private individual,high,2,13,1,100%,1,12,7,5.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00491,43 BOWERS ST LLC,high,4,15,2,100%,2,9,5,5.6,,,,,100%,0,0,,216,0,too few inspected small buildings
+P03177,,,,,1,100%,1,9,5,5.6,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01210,private individual,high,2,18,1,100%,1,16,9,5.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01269,private individual,medium,2,11,2,100%,2,11,6,5.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00374,SASM MORRIS CO LLC,high,6,23,3,100%,3,19,10,5.3,,,,,100%,0,0,,3785,0,too few inspected small buildings
+P03845,,,,,1,100%,1,4,2,5.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04642,,,,,1,100%,1,4,2,5.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01258,TOTAL PROPERTY LLC,high,2,12,2,100%,2,12,6,5.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03540,,,,,1,100%,1,6,3,5.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00365,private individual,high,5,12,1,100%,1,4,2,5.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03373,,,,,1,100%,1,4,2,5.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03438,,,,,1,100%,1,6,3,5.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03460,,,,,1,100%,1,6,3,5.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03319,,,,,1,100%,1,6,3,5.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03546,,,,,1,100%,1,6,3,5.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00370,JVJC MANAGEMENT LLC,high,5,11,1,100%,1,4,2,5.0,,,,,0%,0,0,,466,0,too few inspected small buildings
+P03027,,,,,1,100%,1,18,9,5.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00688,private individual,high,5,37,1,100%,1,11,5,4.5,,,,,0%,1,22,2.3,0,0,too few inspected small buildings
+P00006,MECCA REALTY,medium,52,50,1,100%,1,16,7,4.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01291,DJM HOLDINGS LLC,high,2,9,1,100%,1,7,3,4.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00047,private individual,medium,16,189,3,100%,3,24,10,4.2,,,,,67%,1,69,0.0,0,0,too few inspected small buildings
+P03022,,,,,1,100%,1,19,8,4.2,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03155,,,,,1,100%,1,10,4,4.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01394,351 GROVE STREET LLC,high,3,15,2,50%,1,8,3,3.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03203,,,,,1,100%,1,8,3,3.8,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03031,,,,,1,100%,1,19,7,3.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03268,,,,,1,100%,1,11,4,3.6,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04783,,,,,1,100%,1,3,1,3.3,,,,,100%,0,0,,750,0,too few inspected small buildings
+P01587,private individual,high,2,5,1,100%,1,3,1,3.3,,,,,100%,0,0,,762,0,too few inspected small buildings
+P01330,private individual,high,2,8,1,100%,1,6,2,3.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P04962,,,,,1,100%,1,3,1,3.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00026,212 PINE LLC,medium,23,37,3,100%,3,12,4,3.3,,,,,67%,0,0,,0,0,too few inspected small buildings
+P03444,,,,,1,100%,1,6,2,3.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01264,TRICAP CORBIN LLC,high,2,12,1,100%,1,12,4,3.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04629,,,,,1,100%,1,3,1,3.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01606,366 BRAMHALL AVENUE LLC,high,2,5,2,50%,1,3,1,3.3,,,,,100%,0,0,,643,0,too few inspected small buildings
+P01486,private individual,medium,2,6,2,50%,1,3,1,3.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02297,FRANKLIN 8989 REALTY INC,high,2,3,2,100%,2,6,2,3.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24973,,,,,1,100%,1,3,1,3.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04647,,,,,1,100%,1,3,1,3.3,,,,,0%,0,0,,0,0,too few inspected small buildings
+P04591,,,,,1,100%,1,3,1,3.3,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03090,,,,,1,100%,1,13,4,3.1,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01262,KASPERSETZ LTD PARTNERSHIP D 2,high,2,12,2,100%,2,12,3,2.5,,,,,50%,0,0,,0,0,too few inspected small buildings
+P01378,DOWNTOWN PROPERTY MANAGEMENT LLC,high,2,7,2,50%,1,4,1,2.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00525,375 ASSOCIATES LLC,high,5,12,2,50%,1,8,2,2.5,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00480,private individual,high,4,19,3,67%,2,17,4,2.4,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00721,private individual,high,3,13,1,100%,1,9,2,2.2,,,,,100%,0,0,,551,0,too few inspected small buildings
+P01272,FAMB MANAGEMENT INC,high,2,11,1,100%,1,9,2,2.2,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01423,ALBERTON HALL ASSOC,high,3,26,1,100%,1,6,1,1.7,,,,,100%,1,20,4.5,1661,1,too few inspected small buildings
+P03629,,,,,1,100%,1,6,1,1.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03515,,,,,1,100%,1,6,1,1.7,,,,,100%,0,0,,881,0,too few inspected small buildings
+P03490,,,,,1,100%,1,6,1,1.7,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00679,239-241 FOWLER AVENUE LLC,high,3,49,2,50%,1,17,2,1.2,,,,,100%,1,29,8.3,0,0,too few inspected small buildings
+P03224,,,,,1,100%,1,8,1,1.2,,,,,0%,0,0,,0,0,too few inspected small buildings
+P25255,private individual,high,4,0,1,100%,1,13,1,0.8,,,,,100%,0,0,,1963,0,too few inspected small buildings
+P02912,,,,,1,100%,1,16,1,0.6,,,,,100%,1,29,34.8,4075,0,too few inspected small buildings
+P00137,J C EPISCOPAL COMMUNITY DEV CORP,high,9,30,4,100%,4,24,1,0.4,,,,,50%,0,0,,0,0,too few inspected small buildings
+P02901,,,,,0,,0,0,0,,,,,,,1,44,0.0,0,0,too few inspected small buildings
+P02940,,,,,0,,0,0,0,,,,,,,1,33,41.2,0,0,too few inspected small buildings
+P01145,BNE MANAGEMENT,high,2,375,0,,0,0,0,,,,,,,2,375,1.4,0,0,too few inspected small buildings
+P02844,,,,,0,,0,0,0,,,,,,,1,308,9.3,0,0,too few inspected small buildings
+P00691,PREMIER REALTY ASSOC LLC,high,3,27,1,0%,0,0,0,,,,,,,1,24,0.4,0,0,too few inspected small buildings
+P02951,SUMMIT REALTY AFFILIATES,medium,3,75,0,,0,0,0,,,,,,,3,75,37.9,0,0,too few inspected small buildings
+P00677,GAVETONE INC,high,3,55,1,0%,0,0,0,,,,,,,1,52,21.3,1625,0,too few inspected small buildings
+P01283,102 BRUNSWICK STREET LLC,high,2,10,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P05052,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P24942,,,,,1,100%,1,5,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02926,,,,,0,,0,0,0,,,,,,,1,38,11.6,0,0,too few inspected small buildings
+P02988,,,,,0,,0,0,0,,,,,,,1,22,45.0,0,0,too few inspected small buildings
+P24963,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00097,private individual,high,8,202,0,,0,0,0,,,,,,,7,238,15.5,0,0,too few inspected small buildings
+P24972,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01148,private individual,medium,3,301,0,,0,0,0,,,,,,,2,463,7.4,0,0,too few inspected small buildings
+P01190,125 MANHATTAN AVE JERSEY CITY LLC,medium,2,28,0,,0,0,0,,,,,,,1,28,21.8,0,0,too few inspected small buildings
+P02870,,,,,0,,0,0,0,,,,,,,1,94,14.3,0,0,too few inspected small buildings
+P00175,DARSH PROPERTIES LLC,high,9,32,0,,0,0,0,,,,,,,1,21,7.1,200,1,too few inspected small buildings
+P03613,127 CONGRESS STREET JD LLC,high,2,5,1,100%,1,5,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03069,,,,,1,100%,1,14,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00440,POINT CAPITAL DEVELOPMENT,high,4,343,0,,0,0,0,,,,,,,3,203,4.7,0,0,too few inspected small buildings
+P00125,private individual,high,11,2119,0,,0,0,0,,,,,,,7,2541,5.4,25,0,too few inspected small buildings
+P03427,,,,,1,100%,1,6,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03171,,,,,1,100%,1,9,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00670,private individual,high,3,136,1,100%,1,9,0,0.0,,,,,100%,2,127,13.5,0,0,too few inspected small buildings
+P03159,,,,,1,100%,1,10,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02980,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00388,SS JINGAR LLC,high,5,10,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03419,,,,,1,100%,1,6,0,0.0,,,,,100%,0,0,,0,1,too few inspected small buildings
+P02873,,,,,0,,0,0,0,,,,,,,1,171,16.3,0,0,too few inspected small buildings
+P03572,,,,,1,100%,1,5,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00285,private individual,high,6,14,2,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00326,101 NEWKIRK STREET LLC,high,4,42,0,,0,0,0,,,,,,,1,42,8.8,0,0,too few inspected small buildings
+P03199,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00778,private individual,high,3,9,1,100%,1,6,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00663,private individual,high,3,743,0,,0,0,0,,,,,,,3,743,3.1,0,0,too few inspected small buildings
+P01150,private individual,high,2,289,0,,0,0,0,,,,,,,2,290,2.1,0,0,too few inspected small buildings
+P02893,246 SUMMIT APT LLC & 335 71ST LLC,medium,2,85,0,,0,0,0,,,,,,,2,85,20.0,0,0,too few inspected small buildings
+P01375,private individual,high,2,7,1,100%,1,5,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04071,,,,,1,100%,1,4,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00754,private individual,high,3,10,1,100%,1,6,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01184,174 JEWETT AVENUE ASSOCIATES LLC,high,2,34,1,100%,1,13,0,0.0,,,,,0%,1,21,16.2,0,0,too few inspected small buildings
+P00115,TITANIUM REALTY GROUP,medium,13,435,0,,0,0,0,,,,,,,2,183,3.7,0,0,too few inspected small buildings
+P00124,KRE GROUP,high,11,4590,0,,0,0,0,,,,,,,7,4089,2.5,0,0,too few inspected small buildings
+P00003,private individual,medium,66,5331,0,,0,0,0,,,,,,,13,4981,4.4,14766,0,too few inspected small buildings
+P01437,private individual,high,2,6,1,100%,1,6,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02905,,,,,0,,0,0,0,,,,,,,1,45,38.0,0,0,too few inspected small buildings
+P02862,,,,,0,,0,0,0,,,,,,,1,122,3.9,8846,0,too few inspected small buildings
+P04456,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01197,195 CLINTON LLC,high,2,25,0,,0,0,0,,,,,,,1,25,13.6,0,0,too few inspected small buildings
+P01555,WEGMAN OAK LLC,medium,3,8,2,50%,1,3,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00500,private individual,high,4,13,2,50%,1,6,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00449,private individual,high,4,52,0,,0,0,0,,,,,,,2,43,14.7,0,0,too few inspected small buildings
+P24954,,,,,1,100%,1,4,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05193,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,200,1,too few inspected small buildings
+P00296,private individual,high,6,11,2,100%,1,4,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00680,GANESH 211 BALDWIN AVE LLC,high,3,49,1,0%,0,0,0,,,,,,,1,45,5.8,2875,0,too few inspected small buildings
+P03347,,,,,1,100%,1,6,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00289,42 KENSINGTON AVENUE LLC,high,7,15,2,50%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P03223,,,,,1,100%,1,8,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00442,GOLDBERG REALTY ASSOCIATES,high,4,260,0,,0,0,0,,,,,,,4,261,16.0,0,0,too few inspected small buildings
+P03462,,,,,1,100%,1,7,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04779,,,,,1,100%,1,3,0,0.0,,,,,0%,0,0,,500,0,too few inspected small buildings
+P03551,,,,,1,100%,1,6,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04869,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,1,too few inspected small buildings
+P02973,,,,,0,,0,0,0,,,,,,,1,25,42.4,0,0,too few inspected small buildings
+P02957,,,,,0,,0,0,0,,,,,,,1,28,0.0,0,0,too few inspected small buildings
+P04053,,,,,1,100%,1,4,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00014,HUDSON VALLEY PROPERTY GROUP / NUVEEN,high,27,671,0,,0,0,0,,,,,,,5,698,16.3,0,0,too few inspected small buildings
+P03938,,,,,1,100%,1,4,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P01431,private individual,high,2,6,1,100%,1,5,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03532,JCH HUTTON 59 LLC,medium,2,9,2,50%,1,6,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03305,,,,,1,100%,1,7,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04300,,,,,1,100%,1,3,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00792,private individual,high,3,9,1,100%,1,6,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P05184,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00169,MANHATTAN BUILDING COMPANY,high,14,1029,0,,0,0,0,,,,,,,2,260,6.3,0,0,too few inspected small buildings
+P01321,SUNDARAM LLP,high,2,8,1,100%,1,6,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03251,,,,,1,100%,1,7,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P04226,,,,,1,100%,1,5,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00268,STORMS NEVIN HOLDINGS LLC,high,14,17,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P03158,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P04612,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02931,,,,,0,,0,0,0,,,,,,,1,39,24.9,0,0,too few inspected small buildings
+P01266,276 DUNCAN LLC,high,2,12,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00299,JCRES GROUP LLC,high,6,9,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00369,private individual,high,5,12,1,100%,1,5,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04011,,,,,1,100%,1,4,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P05097,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01182,285 ASSOC,high,2,36,0,,0,0,0,,,,,,,1,37,14.1,17533,0,too few inspected small buildings
+P02911,,,,,0,,0,0,0,,,,,,,1,40,4.0,0,0,too few inspected small buildings
+P03947,,,,,1,100%,1,4,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02984,,,,,0,,0,0,0,,,,,,,1,24,0.0,34673,0,too few inspected small buildings
+P00316,private individual,high,9,240,0,,0,0,0,,,,,,,1,240,1.3,0,0,too few inspected small buildings
+P02982,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P04085,,,,,1,100%,1,4,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02949,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00445,306 BERGEN AVENUE LLC,high,4,62,1,100%,0,0,0,,,,,,,1,44,8.0,0,0,too few inspected small buildings
+P00239,817 ASSOCIATES LLC,high,7,11,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P01158,LINDEN GARDENS JC LLC,high,2,56,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P01342,319-321 FOURTH ST LLC,medium,3,0,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P03002,,,,,0,,0,0,0,,,,,,,1,21,19.0,0,0,too few inspected small buildings
+P03210,,,,,1,100%,1,8,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00690,MVP ONE LLC,high,3,27,2,50%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00811,private individual,high,3,8,1,100%,1,4,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03581,,,,,1,100%,1,5,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P05852,,,,,1,100%,1,3,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00444,181-189 ACADEMY LLC,high,4,18,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P01361,private individual,high,2,7,1,100%,1,5,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02997,,,,,0,,0,0,0,,,,,,,1,21,42.4,8502,0,too few inspected small buildings
+P01200,SOPHIA PRISCILLA PROPERTIES LLC,high,2,23,1,0%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P03547,,,,,1,100%,1,6,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01308,305 ORANGE ASSOC LLC,high,2,9,1,100%,1,9,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03623,,,,,1,100%,1,5,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03263,,,,,1,100%,1,7,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03632,,,,,1,100%,1,6,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03214,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P01515,36-38 GREENVILLE AVE LLC,high,2,5,1,100%,1,6,0,0.0,,,,,100%,0,0,,4319,0,too few inspected small buildings
+P01482,,,,,1,100%,1,4,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01284,MJ 37-43 WAYNE STREET LLC,high,2,0,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P02900,FORREST SENIOR APARTMENTS LP,medium,3,88,0,,0,0,0,,,,,,,2,89,30.9,25615,0,too few inspected small buildings
+P03279,,,,,1,100%,1,7,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02879,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P05386,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00745,private individual,high,4,14,2,50%,1,7,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01399,private individual,high,2,7,2,50%,1,5,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00671,ROCK PROPERTIES,high,3,102,0,,0,0,0,,,,,,,3,102,6.9,75,0,too few inspected small buildings
+P03180,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00324,private individual,medium,5,1089,0,,0,0,0,,,,,,,1,265,2.6,0,0,too few inspected small buildings
+P00168,private individual,high,10,3785,0,,0,0,0,,,,,,,8,3230,2.2,0,0,too few inspected small buildings
+P24943,,,,,1,100%,1,4,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02839,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P04216,,,,,1,100%,1,4,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02985,,,,,0,,0,0,0,,,,,,,1,24,0.0,0,0,too few inspected small buildings
+P03565,,,,,1,100%,1,5,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P14531,,,,,1,100%,1,6,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P00275,JACKS SERVICE INC,high,6,18,2,100%,2,14,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02875,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P02970,,,,,0,,0,0,0,,,,,,,1,25,3.2,0,0,too few inspected small buildings
+P00173,private individual,high,8,8,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00198,private individual,high,7,1655,0,,0,0,0,,,,,,,2,853,6.4,0,0,too few inspected small buildings
+P00794,private individual,high,3,9,1,100%,1,5,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00170,LIHC INVESTMENT GROUP,medium,8,952,0,,0,0,0,,,,,,,3,881,10.1,0,0,too few inspected small buildings
+P00325,PANEPINTO PROPERTIES,high,12,1864,0,,0,0,0,,,,,,,1,211,2.6,0,0,too few inspected small buildings
+P03005,,,,,0,,0,0,0,,,,,,,1,21,52.4,0,0,too few inspected small buildings
+P03010,,,,,0,,0,0,0,,,,,,,1,20,4.5,0,0,too few inspected small buildings
+P14806,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00699,394 SUMMIT AVE LLC,high,3,22,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00197,private individual,medium,14,2738,0,,0,0,0,,,,,,,6,1903,1.9,16625,0,too few inspected small buildings
+P01171,399 HALLADAY ST LLC,high,2,60,0,,0,0,0,,,,,,,1,24,5.8,1000,0,too few inspected small buildings
+P24930,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P02752,BUSHBURG PROPERTIES,high,3,285,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P01163,55 SKILLMAN LLC,high,2,77,0,,0,0,0,,,,,,,2,78,9.2,0,0,too few inspected small buildings
+P03609,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P03145,,,,,1,100%,1,9,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P04015,,,,,1,100%,1,6,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03028,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P05630,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,631,0,too few inspected small buildings
+P02935,,,,,0,,0,0,0,,,,,,,1,33,39.4,8954,0,too few inspected small buildings
+P02910,,,,,0,,0,0,0,,,,,,,1,42,1.4,0,0,too few inspected small buildings
+P02948,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P03121,,,,,1,100%,1,12,0,0.0,,,,,100%,0,0,,4000,0,too few inspected small buildings
+P00672,SELA REALTY,high,3,61,1,100%,0,0,0,,,,,,,1,51,16.3,0,0,too few inspected small buildings
+P03469,,,,,2,50%,1,6,0,0.0,,,,,100%,0,0,,1483,0,too few inspected small buildings
+P03506,,,,,1,100%,1,6,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00439,FANTIN / URBAN PROPERTY DEVELOPERS,high,4,526,0,,0,0,0,,,,,,,3,229,3.3,0,0,too few inspected small buildings
+P02877,,,,,0,,0,0,0,,,,,,,1,80,10.4,0,0,too few inspected small buildings
+P00441,80 FERRY LLC,high,4,8,2,50%,1,4,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03528,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00854,private individual,high,3,7,1,100%,1,6,0,0.0,,,,,0%,0,0,,1931,0,too few inspected small buildings
+P02954,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P24920,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00276,C & C HOLDING CO LLC,high,6,17,2,100%,2,10,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03120,,,,,1,100%,1,12,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P04222,,,,,1,100%,1,4,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P00179,private individual,high,8,16,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03337,,,,,1,100%,1,6,0,0.0,,,,,0%,0,0,,0,0,too few inspected small buildings
+P03092,,,,,1,100%,1,13,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01160,500 COMMUNIPAW AVE LLC,medium,2,107,0,,0,0,0,,,,,,,1,71,10.7,17225,0,too few inspected small buildings
+P02847,,,,,0,,0,0,0,,,,,,,1,239,0.0,0,0,too few inspected small buildings
+P00665,private individual,medium,9,1053,0,,0,0,0,,,,,,,1,105,9.0,6356,0,too few inspected small buildings
+P02864,,,,,0,,0,0,0,,,,,,,1,112,3.8,0,0,too few inspected small buildings
+P24911,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00201,private individual,high,7,333,0,,0,0,0,,,,,,,3,358,4.0,175,0,too few inspected small buildings
+P01151,private individual,high,2,134,0,,0,0,0,,,,,,,1,131,14.7,11229,0,too few inspected small buildings
+P02848,AEW CAPITAL MANAGEMENT,high,2,387,0,,0,0,0,,,,,,,2,387,1.2,0,0,too few inspected small buildings
+P01189,CLIFTON PL INC,high,2,30,0,,0,0,0,,,,,,,1,34,22.4,0,0,too few inspected small buildings
+P02939,,,,,0,,0,0,0,,,,,,,1,33,9.4,0,0,too few inspected small buildings
+P01149,COLLEGE TOWERS APARTMENTS,high,2,160,0,,0,0,0,,,,,,,1,320,8.3,0,0,too few inspected small buildings
+P02890,,,,,0,,0,0,0,,,,,,,1,57,6.1,0,0,too few inspected small buildings
+P01161,private individual,high,2,92,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P02961,,,,,0,,0,0,0,,,,,,,1,27,27.8,0,0,too few inspected small buildings
+P02866,,,,,0,,0,0,0,,,,,,,1,100,0.0,0,0,too few inspected small buildings
+P02969,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P24921,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00132,JVM REALTY LLC,high,9,52,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P02889,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P02883,,,,,0,,0,0,0,,,,,,,1,67,2.4,0,0,too few inspected small buildings
+P01511,private individual,high,2,5,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P25249,,,,,0,,0,0,0,,,,,,,1,110,0.8,0,0,too few inspected small buildings
+P03001,,,,,0,,0,0,0,,,,,,,1,21,26.7,0,0,too few inspected small buildings
+P00114,LEXINGTON MANOR OWNER LP,high,10,164,0,,0,0,0,,,,,,,1,148,14.9,5000,0,too few inspected small buildings
+P01136,METROPOLIS TOWERS APT CORP MGT,high,2,790,0,,0,0,0,,,,,,,1,783,4.9,17425,0,too few inspected small buildings
+P02918,,,,,0,,0,0,0,,,,,,,1,39,2.6,0,0,too few inspected small buildings
+P02920,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00668,private individual,medium,4,201,0,,0,0,0,,,,,,,1,190,8.4,9616,0,too few inspected small buildings
+P02853,,,,,0,,0,0,0,,,,,,,1,200,3.0,16627,0,too few inspected small buildings
+P01155,MUHLENHERG GARDENS URBAN REN LLC,high,2,196,0,,0,0,0,,,,,,,2,196,2.4,0,0,too few inspected small buildings
+P01162,NEW COMMUNITY CORPORATION,high,2,81,0,,0,0,0,,,,,,,1,81,1.9,0,0,too few inspected small buildings
+P02865,,,,,0,,0,0,0,,,,,,,1,100,2.0,0,0,too few inspected small buildings
+P03016,,,,,0,,0,0,0,,,,,,,1,28,11.4,0,0,too few inspected small buildings
+P01142,39 NY AVE APARTMENTS LLC,high,2,532,0,,0,0,0,,,,,,,1,131,0.1,0,0,too few inspected small buildings
+P02854,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00673,private individual,high,3,94,0,,0,0,0,,,,,,,1,94,1.0,0,0,too few inspected small buildings
+P03187,,,,,1,100%,1,9,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P01146,SYM INVESTMENTS,medium,2,363,0,,0,0,0,,,,,,,1,164,6.6,0,0,too few inspected small buildings
+P02909,,,,,0,,0,0,0,,,,,,,1,44,28.4,0,0,too few inspected small buildings
+P02861,,,,,0,,0,0,0,,,,,,,1,130,4.8,2896,0,too few inspected small buildings
+P02880,,,,,0,,0,0,0,,,,,,,1,72,0.0,0,0,too few inspected small buildings
+P01164,ST BONIFACE HOLDINGS,medium,2,74,0,,0,0,0,,,,,,,2,74,22.3,1000,0,too few inspected small buildings
+P02886,,,,,0,,0,0,0,,,,,,,1,64,5.2,0,0,too few inspected small buildings
+P00045,private individual,medium,16,1288,0,,0,0,0,,,,,,,6,1157,5.8,5425,0,too few inspected small buildings
+P02903,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P25225,private individual,medium,7,622,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P17507,private individual,medium,5,2169,0,,0,0,0,,,,,,,1,447,1.6,0,0,too few inspected small buildings
+P01157,MOXIE PROPERTIES,high,2,79,0,,0,0,0,,,,,,,1,79,1.0,0,0,too few inspected small buildings
+P03009,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P24910,,,,,0,,0,0,0,,,,,,,2,899,4.2,12081,0,too few inspected small buildings
+P02981,,,,,0,,0,0,0,,,,,,,1,24,15.4,6114,0,too few inspected small buildings
+P03006,,,,,0,,0,0,0,,,,,,,1,21,19.0,500,0,too few inspected small buildings
+P08981,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P02739,407 EGE B LLC,high,3,63,0,,0,0,0,,,,,,,1,63,3.7,0,0,too few inspected small buildings
+P03030,,,,,1,100%,1,18,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P24551,,,,,0,,0,0,0,,,,,,,1,89,2.2,0,0,too few inspected small buildings
+P00171,private individual,high,2,408,0,,0,0,0,,,,,,,2,413,0.4,0,0,too few inspected small buildings
+P24915,,,,,0,,0,0,0,,,,,,,1,312,1.6,0,0,too few inspected small buildings
+P11375,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00128,GND BUILDERS LLC,high,10,48,0,,0,0,0,,,,,,,1,44,18.9,7071,0,too few inspected small buildings
+P03017,,,,,0,,0,0,0,,,,,,,1,20,9.5,0,0,too few inspected small buildings
+P03296,,,,,1,100%,1,7,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03007,,,,,0,,0,0,0,,,,,,,1,21,14.8,0,0,too few inspected small buildings
+P00012,WE JERSEY CITY LLC,medium,33,66,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P04737,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P03037,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P02803,GOVAN LLC,high,4,0,0,,0,0,0,,,,,,,4,217,7.1,0,0,too few inspected small buildings
+P02899,,,,,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P05411,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02914,,,,,0,,0,0,0,,,,,,,1,40,0.8,1726,0,too few inspected small buildings
+P24334,,,,,0,,0,0,0,,,,,,,1,187,10.5,0,0,too few inspected small buildings
+P01135,private individual,high,2,1017,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P02871,,,,,0,,0,0,0,,,,,,,1,93,15.5,0,0,too few inspected small buildings
+P03290,,,,,1,100%,1,7,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02950,,,,,0,,0,0,0,,,,,,,1,29,44.1,13252,0,too few inspected small buildings
+P01301,TONNELE AVENUE REALTY LLC,high,2,9,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P24650,,,,,0,,0,0,0,,,,,,,1,44,15.2,7156,0,too few inspected small buildings
+P24971,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,0,0,too few inspected small buildings
+P02891,,,,,0,,0,0,0,,,,,,,1,55,5.6,0,0,too few inspected small buildings
+P24352,,,,,0,,0,0,0,,,,,,,1,49,17.6,0,0,too few inspected small buildings
+P02934,,,,,0,,0,0,0,,,,,,,1,34,14.7,0,0,too few inspected small buildings
+P24330,,,,,0,,0,0,0,,,,,,,1,214,0.9,0,0,too few inspected small buildings
+P00667,824 PAVONIA LLC,high,4,200,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P00327,SHG 305C MEZZ LLC,high,5,0,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P02887,,,,,0,,0,0,0,,,,,,,1,64,8.4,9861,0,too few inspected small buildings
+P24251,,,,,0,,0,0,0,,,,,,,1,258,0.1,0,0,too few inspected small buildings
+P24328,,,,,0,,0,0,0,,,,,,,1,351,5.5,0,0,too few inspected small buildings
+P00664,TAY INVESTMENTS,high,3,202,0,,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings
+P02868,,,,,0,,0,0,0,,,,,,,1,100,0.1,500,0,too few inspected small buildings
+P24423,,,,,0,,0,0,0,,,,,,,1,33,0.0,0,0,too few inspected small buildings
+P24084,,,,,0,,0,0,0,,,,,,,1,69,10.3,0,0,too few inspected small buildings
+P02857,,,,,0,,0,0,0,,,,,,,1,180,3.1,5806,0,too few inspected small buildings
+P01143,BLDG MANAGEMENT,high,2,451,0,,0,0,0,,,,,,,1,450,0.5,0,0,too few inspected small buildings
+P02917,,,,,0,,0,0,0,,,,,,,1,40,24.0,0,0,too few inspected small buildings
+P02840,,,,,0,,0,0,0,,,,,,,1,366,10.4,0,0,too few inspected small buildings
+P15230,,,,,1,100%,1,3,0,0.0,,,,,100%,0,0,,261,0,too few inspected small buildings
+P04240,,,,,1,100%,0,0,0,,,,,,,0,0,,0,0,too few inspected small buildings

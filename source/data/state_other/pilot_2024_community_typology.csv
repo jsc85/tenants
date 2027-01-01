@@ -1,0 +1,9 @@
+col1,col2
+Community Typology,
+Community Type,Definition
+Central City,"Urban core city of metro area. Examples: Newark, Camden, Atlantic City"
+Old Suburb,">50% single-fam. detached hsg, most hsg built before 1970, in urbanized area. Examples: Beverly, Paramus"
+New Suburb,">50% single-fam. detached hsg, most hsg built after 1970, in urbanized area. Examples: Florham Park, W. Windsor"
+Urban Suburb,"<50% single-fam. detached hsg, in urbanized area. Examples: Garfield, Burlington, Orange"
+Rural Center,"Urban but not part of an urbanized area. Examples: Lambertville, Salem"
+Rural ,"Not in a urbanized area and not urban. Examples: Pemberton Twp., Mendham Twp."

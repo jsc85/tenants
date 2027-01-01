@@ -1,0 +1,1142 @@
+<title>Jersey City Tenant Research</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: civic field map. Map takes the room; a narrow ledger beside it holds filters, ward tallies and the selected address. */
+:root{
+  --bg:#f3f6f7; --surface:#ffffff; --ink:#18232a; --muted:#5a6a74; --line:#d3dce1;
+  --ward:#e6ecef; --ward-hi:#d2dee4; --ward-edge:#8a9aa4; --focus:#2f6fbd;
+  --t-tl:#2f6fbd; --t-hr:#d27a22; --t-rc:#7a5cc2; --t-ia:#c43d4b; --t-st:#16907f; --t-ro:#7d6b4f; --t-hc:#8a8f2a; --t-co:#b0507e; --t-ot:#6f7f8c; --t-wq:#1f8fc0; --t-fl:#2b4f9e;
+  --font-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-data:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#10161a; --surface:#182026; --ink:#e2e9ed; --muted:#93a3ad; --line:#2a353c;
+  --ward:#1d262c; --ward-hi:#27333a; --street:#3d4c56; --ward-edge:#5f707a; --focus:#6ea3e6;
+  --t-tl:#5b95e0; --t-hr:#eb9845; --t-rc:#a387e6; --t-ia:#e5636f; --t-st:#3cbfab; --t-ro:#b49d7a; --t-hc:#c2c75a; --t-co:#e07fa8; --t-ot:#9fb0bd; --t-wq:#5cc0ea; --t-fl:#7a9be0; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10161a; --surface:#182026; --ink:#e2e9ed; --muted:#93a3ad; --line:#2a353c;
+  --ward:#1d262c; --ward-hi:#27333a; --street:#3d4c56; --ward-edge:#5f707a; --focus:#6ea3e6;
+  --t-tl:#5b95e0; --t-hr:#eb9845; --t-rc:#a387e6; --t-ia:#e5636f; --t-st:#3cbfab; --t-ro:#b49d7a; --t-hc:#c2c75a; --t-co:#e07fa8; --t-ot:#9fb0bd; --t-wq:#5cc0ea; --t-fl:#7a9be0; color-scheme:dark}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:14px;line-height:1.45;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px;box-sizing:border-box}
+*,*::before,*::after{box-sizing:inherit}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:12px}
+h1{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:0}
+.num{font-family:var(--font-data);font-variant-numeric:tabular-nums}
+.note{font-size:12.5px;color:var(--muted);border-left:3px solid var(--t-hr);padding:6px 10px;background:var(--surface);margin:0 0 12px;max-width:80ch}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;align-items:start}
+@media (max-width:860px){.app{grid-template-columns:minmax(0,1fr)}}
+.mapwrap{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+svg#map{display:block;width:100%;height:min(78vh,760px);touch-action:none;cursor:grab}
+svg#map.dragging{cursor:grabbing}
+@media (max-width:860px){svg#map{height:62vh}}
+.ward{fill:var(--ward);stroke:var(--ward-edge);stroke-width:1.2;vector-effect:non-scaling-stroke;transition:fill .15s}
+.ward.hi{fill:var(--ward-hi)}
+.nbh{fill:var(--t-hr);stroke:var(--ward-edge);stroke-width:.8;vector-effect:non-scaling-stroke;cursor:pointer}
+.nbh.thin{fill:var(--ward);fill-opacity:1;stroke-dasharray:3 2}
+.nbh.sel{stroke:var(--ink);stroke-width:2.4}
+.nbh:hover{stroke:var(--ink)}
+.nbleg{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:6px;font-size:12px}
+.nbk{display:inline-flex;align-items:center;gap:4px}
+.nbsw{display:inline-block;width:14px;height:10px;background:var(--t-hr);border-radius:2px}
+.nbsw.thin{background:var(--ward);border:1px dashed var(--ward-edge);opacity:1}
+.wlabel{fill:var(--muted);font-family:var(--font-body);font-weight:800;text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--ward);stroke-width:3px}
+.wlabel tspan.hood{font-weight:400}
+.dot{stroke:var(--surface);stroke-width:1;vector-effect:non-scaling-stroke;fill-opacity:.78;cursor:pointer}
+.dot:hover,.dot.sel{fill-opacity:1;stroke:var(--ink);stroke-width:2}
+.dot.flag{stroke:var(--ink);stroke-width:1.6;stroke-dasharray:3 2}
+.ring{display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px dashed var(--ink);vertical-align:-1px;margin-right:3px}
+.pf{display:flex;flex-direction:column;gap:8px}
+.pf select{width:100%;font:13px var(--font-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:6px 8px}
+.pf select:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+.seg{display:flex;gap:6px}
+.owner{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;margin:0 0 10px;display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:12.5px}
+.owner dt{color:var(--muted)}
+.owner dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.conf{font-size:11px;padding:1px 6px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.conf.low{border-color:var(--t-ia);color:var(--t-ia)}
+.src{font-size:11.5px;color:var(--muted);margin:-4px 0 10px;overflow-wrap:anywhere}
+.item .flagnote{font-size:11.5px;color:var(--ink)}
+.bldg{font-size:12px;color:var(--muted);margin:0 0 2px;text-transform:uppercase;letter-spacing:.06em}
+.zoom{position:absolute;top:10px;right:10px;display:flex;flex-direction:column;gap:4px}
+.zoom button{width:32px;height:32px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:4px;font:600 16px var(--font-body);cursor:pointer}
+.zoom button:focus-visible,.side button:focus-visible,input:focus-visible+span,.wrow:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.scale{position:absolute;left:10px;bottom:8px;font-size:11px;color:var(--muted);background:var(--surface);padding:2px 6px;border-radius:3px}
+.side{display:flex;flex-direction:column;gap:14px;min-width:0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px;min-width:0}
+.panel h2{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
+.types{display:flex;flex-direction:column;gap:6px}
+.chk{display:flex;align-items:center;gap:8px;cursor:pointer}
+.chk input{position:absolute;opacity:0;width:1px;height:1px}
+.chk .sw{width:12px;height:12px;border-radius:50%;flex:none;border:2px solid currentColor}
+.chk input:checked~.sw{background:currentColor}
+.chk .lab{flex:1;min-width:0}
+.chk .ct{color:var(--muted);font-size:12px}
+.chk input:not(:checked)~.lab{color:var(--muted);text-decoration:line-through}
+.statuses{display:flex;flex-wrap:wrap;gap:6px}
+.pill{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:3px 10px;font:12px var(--font-body);cursor:pointer}
+.pill[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.toggle{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:13px;cursor:pointer}
+.toggle input{margin-top:3px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{font-weight:600;color:var(--muted);text-align:left;font-size:11px;padding:0 0 4px}
+td{padding:5px 0;border-top:1px solid var(--line);vertical-align:middle}
+.wrow{cursor:pointer}
+.wrow:hover td{background:var(--ward-hi)}
+td.w{font-weight:800;width:24px}
+td.c{text-align:right;width:44px}
+td.bar{width:38%;padding-left:8px}
+.barbg{height:8px;background:var(--ward);border-radius:2px;overflow:hidden}
+.barfg{height:100%;background:var(--ink);opacity:.7}
+.detail .addr{font-weight:600;font-size:15px;margin:0 0 2px}
+.detail .meta{color:var(--muted);font-size:12.5px;margin:0 0 8px}
+.mix{display:flex;height:8px;border-radius:2px;overflow:hidden;margin-bottom:10px}
+.list{display:flex;flex-direction:column;gap:8px;max-height:46vh;overflow:auto;padding-right:4px}
+.item{border-top:1px solid var(--line);padding-top:8px;font-size:12.5px}
+.item .top{display:flex;justify-content:space-between;gap:8px;margin-bottom:2px}
+.item .st{font-size:11px;color:var(--muted)}
+.item p{margin:2px 0 4px;color:var(--muted);overflow-wrap:anywhere}
+.item a{color:var(--focus);font-size:12px}
+.empty{color:var(--muted);font-size:13px;margin:0}
+footer{color:var(--muted);font-size:11.5px;margin-top:12px}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:0 0 12px}
+.tabs button{font:600 13px var(--font-body);color:var(--muted);background:transparent;border:0;border-bottom:3px solid transparent;padding:8px 12px;cursor:pointer;margin-bottom:-1px}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.tabs button:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+.tabpanel[hidden]{display:none}
+svg.mini{display:block;width:100%;height:min(74vh,720px);touch-action:none;cursor:grab}
+@media (max-width:860px){svg.mini{height:58vh}}
+/* Tables scroll inside their own box (header stays on top) so the side-scroll bar is always on screen, not at the table's end. */
+.tblwrap{overflow:auto;max-height:min(75vh,900px);overscroll-behavior:contain;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+table.dash{min-width:860px;font-size:12.5px}
+table.dash th{position:sticky;top:0;z-index:2;background:var(--surface);padding:8px 8px;cursor:pointer;white-space:nowrap;border-bottom:1px solid var(--line)}
+table.dash th[aria-sort]{color:var(--ink)}
+table.dash td{padding:6px 8px}
+table.dash td.tx{min-width:180px;max-width:280px;font-size:11.5px;color:var(--muted);line-height:1.35}
+table.dash td.r,table.dash th.r{text-align:right}
+table.dash tr.hit td{background:var(--ward-hi)}
+/* Pinned name column(s): stay in view while scrolling right. Sales pins Date and Address (left offset set in script). */
+table.dash td:first-child,table.dash th:first-child,table.pin2 td:nth-child(2),table.pin2 th:nth-child(2){position:sticky;left:0;z-index:1;background:var(--surface)}
+table.dash th:first-child,table.pin2 th:nth-child(2){z-index:3}
+table.dash:not(.pin2) td:first-child,table.dash:not(.pin2) th:first-child,table.pin2 td:nth-child(2),table.pin2 th:nth-child(2){box-shadow:inset -1px 0 0 var(--line)}
+table.pin2 td:nth-child(2),table.pin2 th:nth-child(2){left:var(--pin1w,90px)}
+.ctrls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}
+.ctrls input[type=search],.ctrls select{font:13px var(--font-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:6px 8px;min-width:0}
+.verd{font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.verd.above{border-color:var(--t-ia);color:var(--t-ia)}
+.verd.below{border-color:var(--t-st);color:var(--t-st)}
+.leg{display:flex;flex-direction:column;gap:6px;font-size:13px}
+.leg .sw2{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.dot.ask{stroke:var(--ink);stroke-width:1.8;stroke-dasharray:2 2}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.frow{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(60px,1fr) auto auto;gap:8px;align-items:center;font-size:13px;margin:5px 0}
+.flab{display:flex;align-items:center;gap:6px}
+.fbar{height:12px;background:var(--line);border-radius:2px;overflow:hidden}.fbar span{display:block;height:100%}
+.fn{text-align:right;min-width:3.5em}
+.fnote{font-size:12px;margin-top:10px}
+.fyr{width:100%;height:170px;display:block}
+.fyrlab{display:flex;font-size:10px;color:var(--muted)}.fyrlab span{flex:1;text-align:center}
+.fstack{display:flex;height:18px;border-radius:3px;overflow:hidden;margin:4px 0 10px}.fstack span{display:block;height:100%}
+.bound{margin-left:auto;display:inline-flex;align-items:center;gap:6px;padding:4px 0}
+.bound .blab{font-size:12px;color:var(--muted)}
+.bound .pill{padding:3px 10px;font-size:12px}
+.nbline{fill:var(--ward);stroke:var(--ward-edge);stroke-width:.9;vector-effect:non-scaling-stroke}
+.nblabel{fill:var(--muted);font-family:var(--font-body);font-weight:700;text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--ward);stroke-width:3px}
+.bnd-n .ward,.bnd-n .wlabel{display:none}
+.bnd-w .nbline,.bnd-w .nblabel{display:none}
+.plan{fill:var(--t-hc);fill-opacity:.16;stroke:var(--t-ro);stroke-width:1;vector-effect:non-scaling-stroke}
+.plan:hover{fill-opacity:.32}
+svg:not(.pl-on) .plan{display:none}
+.st{fill:none;stroke:var(--street,var(--surface));stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none}
+.st.mn{stroke-width:.7;stroke-opacity:.85}.st.mj{stroke-width:1.8}
+svg:not(.st-on) .st{display:none}
+.edge{fill:none!important;pointer-events:none}
+.rcx .sw{display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor}
+.rcx{border-collapse:collapse;margin-top:8px;font-size:12px}.rcx th,.rcx td{padding:2px 6px;text-align:right}.rcx th:first-child{text-align:left;font-weight:500;color:var(--muted)}
+#rccl{width:100%;font:inherit;padding:4px;margin-top:4px}
+:root{--pf0:#2f6fbd;--pf1:#d27a22;--pf2:#16907f;--pf3:#c43d4b;--pf4:#7a5cc2;--pf5:#8a8f2a;--pf6:#b5507f;--pf7:#3d8b3d;--pf8:#9c6b30;--pf9:#1f9bc4;--pf10:#c9970f;--pf11:#5563b8;--pfo:#a4b1b9}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--pf0:#5b95e0;--pf1:#eb9845;--pf2:#3cbfab;--pf3:#e5636f;--pf4:#a387e6;--pf5:#c2c75a;--pf6:#e07fae;--pf7:#6cc26c;--pf8:#c9975c;--pf9:#55c3e8;--pf10:#e8c04a;--pf11:#8c98e8;--pfo:#4a5860}}
+:root[data-theme="dark"]{--pf0:#5b95e0;--pf1:#eb9845;--pf2:#3cbfab;--pf3:#e5636f;--pf4:#a387e6;--pf5:#c2c75a;--pf6:#e07fae;--pf7:#6cc26c;--pf8:#c9975c;--pf9:#55c3e8;--pf10:#e8c04a;--pf11:#8c98e8;--pfo:#4a5860}
+table.dash tr.pick td{background:var(--ward-hi)}
+table.dash tbody tr{cursor:pointer}
+.pfsw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0;flex:none}
+.leg button.pfk{all:unset;display:flex;align-items:center;cursor:pointer;font-size:12.5px;line-height:1.3}
+.leg button.pfk:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.leg button.pfk .ct{margin-left:auto;padding-left:8px;color:var(--muted);font-size:12px}
+.rcpf{margin-top:16px}
+.rcpf h2{font-size:15px;margin:0 0 6px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;border:1px solid var(--line);border-radius:12px;padding:2px 8px;background:var(--surface)}
+.chip button{all:unset;cursor:pointer;color:var(--muted);font-weight:800}
+:root{--rc-city:var(--t-tl);--rc-yes:var(--t-ia);--rc-no:var(--t-hr);--rc-nof:var(--t-st);--rc-unk:var(--t-rc);--rc-cnd:#b39ddb;--rc-cndi:#cfd5da;--rc-none:#8a9aa4}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header>
+  <h1>Jersey City Housing</h1>
+</header>
+<nav class="tabs" role="tablist" aria-label="Views">
+  <button role="tab" id="tb-rep" aria-selected="true" aria-controls="tab-rep">Tenant reports</button>
+  <button role="tab" id="tb-dash" aria-selected="false" aria-controls="tab-dash">Top landlords</button>
+  <button role="tab" id="tb-rc" aria-selected="false" aria-controls="tab-rc">Rent control</button>
+  <button role="tab" id="tb-sale" aria-selected="false" aria-controls="tab-sale">Sales under $1,000</button>
+  <button role="tab" id="tb-fun" aria-selected="false" aria-controls="tab-fun">What happens to complaints</button>
+  <span class="bound" role="group" aria-label="Map boundaries"><span class="blab">Boundaries</span>
+    <button class="pill" id="bdW" aria-pressed="true">Wards</button><button class="pill" id="bdN" aria-pressed="false">Neighborhoods</button>
+    <span class="blab" style="margin-left:6px">Overlay</span><button class="pill" id="bdP" aria-pressed="false" title="Show redevelopment plan areas on every map">Redevelopment plans</button><button class="pill" id="bdS" aria-pressed="true" title="Show streets on every map">Streets</button></span>
+</nav>
+<section class="tabpanel" role="tabpanel" id="tab-rep" aria-labelledby="tb-rep">
+<p class="sub" style="margin:0 0 10px"><span class="num" id="shown">0</span> of <span class="num" id="total">0</span> SeeClickFix reports shown · created <span id="range"></span></p>
+<p class="note">Circles are buildings (tax lots), sized by reports. Portside Towers, owned by Vivmark Residential (formerly Equity Residential), has <span class="num" id="psN"></span> of the <span class="num" id="psT"></span> reports: mostly daily re-filings tied to an ongoing rent-control dispute (the city's Rent Leveling Board ruled the towers rent-controlled in 2023; tenants have a federal class action). Use the landlord filter to compare the rest of the city.</p>
+
+<div class="app">
+  <div class="mapwrap">
+    <svg id="map" role="img" aria-label="Map of Jersey City wards with housing reports plotted by building"></svg>
+    <div class="zoom">
+      <button id="zin" aria-label="Zoom in">+</button>
+      <button id="zout" aria-label="Zoom out">−</button>
+      <button id="zreset" aria-label="Reset view" style="font-size:12px">⟲</button>
+    </div>
+    <div class="scale"><span id="sizeNote"></span> · scroll or use buttons to zoom, drag to pan</div>
+  </div>
+
+  <div class="side">
+    <div class="panel">
+      <h2>Request type</h2>
+      <div class="types" id="types"></div>
+      <h2 style="margin-top:12px">Year</h2>
+      <div class="statuses" id="years"></div>
+      <h2 style="margin-top:12px">Status</h2>
+      <div class="statuses" id="statuses"></div>
+      <h2 style="margin-top:12px">Landlord</h2>
+      <div class="pf">
+        <label for="pfSel" class="sr" style="position:absolute;left:-9999px">Landlord portfolio</label>
+        <select id="pfSel"><option value="">All landlords</option></select>
+        <div class="seg" role="group" aria-label="Show or exclude the selected landlord">
+          <button class="pill" id="pfOnly" aria-pressed="true">Show only</button>
+          <button class="pill" id="pfEx" aria-pressed="false">Exclude</button>
+        </div>
+      </div>
+      <div hidden><button id="vB"></button><button id="vN"></button><div id="nbctl"><select id="nm"><option value="r"></option></select><p id="nbnote"></p><div id="nbleg"></div></div></div>
+    </div>
+
+    <div class="panel">
+      <h2 id="wtitle">Reports by ward</h2>
+      <table><thead id="whead"><tr><th>Ward</th><th>Area</th><th></th><th style="text-align:right">Reports</th></tr></thead><tbody id="wardrows"></tbody></table>
+    </div>
+
+    <div class="panel detail" id="detail">
+      <h2>Selected building</h2>
+      <p class="empty">Select a circle to see the building's owner and the reports filed there.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="tabpanel" role="tabpanel" id="tab-dash" aria-labelledby="tb-dash" hidden>
+<p class="note">Landlord groups with 5 or more lots, or with enough state inspections to compare. <b>State violations</b> compares violations per 10 homes at the last state inspection (buildings of 3–19 homes) with a random citywide sample (26.7 per 10 homes); a group is marked above or below only when the difference is clear. <b>City complaints</b> are counted only over the group's buildings we searched in the city's records (coverage shown). Complaints are not confirmed violations. <b>Homes</b> count existing buildings only; homes approved or under construction are shown separately as proposed. <b>Leave out rent-control exemptions</b> removes two kinds of exempt buildings from each group's counts and the map: buildings whose owners filed for a rent-control exemption that has been confirmed (a read city filing, or a completed city exemption case) and that the city hasn't rejected; and buildings exempt as redevelopment-area construction (25 or more homes, in a city redevelopment plan area, built after the plan was adopted). Buildings on the city's rent-control list always stay. State violation ratings already cover only buildings of 3–19 homes and don't change.</p>
+<div class="ctrls">
+  <label>Search <input type="search" id="dq" placeholder="Landlord, owner, manager or address"></label>
+  <label>Show <select id="dv"><option value="">All groups</option><option value="above baseline">Above the state baseline</option><option value="below baseline">Below the state baseline</option><option value="within range">Within range</option><option value="rated">Any state rating</option></select></label>
+  <label>Homes <select id="dh"><option value="0">Any number</option><option value="10">10 or more</option><option value="50">50 or more</option><option value="100">100 or more</option><option value="250">250 or more</option><option value="500">500 or more</option><option value="1000">1,000 or more</option></select></label>
+  <label class="toggle" style="align-self:center"><input type="checkbox" id="dnohr"> Leave out market-rate buildings outside rent control</label>
+  <span class="sub" id="dcount"></span>
+  <p class="sub" style="margin:4px 0 0;font-size:12px">Distress tier: county filings for the owner names searched (1 foreclosure suit since 2023; 2 suit 2019–22; 3 three or more tax liens since 2022; 4 one or two). A filing is not a finding about the owner; blank means none found, not none exist. Hover for counts.</p>
+  <button class="pill csvb" id="dcsv" hidden>Download CSV</button>
+</div>
+<div class="app" style="margin-bottom:12px">
+  <div class="mapwrap"><svg class="mini" id="pfmap" role="img" aria-label="Map of buildings of the landlord groups in the table, colored by group"></svg>
+    <div class="zoom"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="reset" aria-label="Reset view" style="font-size:12px">⟲</button></div></div>
+  <div class="side">
+    <div class="panel"><h2>Colors</h2><p class="sub" style="font-size:12px;margin:0 0 6px">The first 12 groups in the table (as sorted and filtered) get their own color; the rest are gray. Select a group to show only its buildings.</p><div class="leg" id="pfleg"></div></div>
+    <div class="panel detail" id="pfdet"><h2>Selected group</h2><p class="empty">Select a circle or a row in the table.</p></div>
+  </div>
+</div>
+<div class="tblwrap"><table class="dash"><thead><tr id="dhead"></tr></thead><tbody id="dbody"></tbody></table></div>
+</section>
+
+<section class="tabpanel" role="tabpanel" id="tab-rc" aria-labelledby="tb-rc" hidden>
+<p class="note"><b>Two sources, shown by color.</b> Blue buildings are on the city's own rent-control list (rentcontrol.jcnj.org, August 2026 copy). The other colors are our own research finding for buildings not on that list, which is not the city's position. Where our research disagrees with the city's list, the building's panel says so. It also includes newer buildings (built after 1996, outside redevelopment areas) that the city's list doesn't count and whose exemption filings we haven't found; those are marked unclear. The city's list is treated as definitive: a listed building counts as eligible whatever our research or an exemption filing says. Otherwise, an exemption filing in the city's 1987–2022 records counts only once it has been read: an unread filing leaves the building likely eligible. A read filing that grants the 30-year new-construction exemption makes it exempt for at most 30 years after it was built or converted. Redevelopment-area buildings with 25+ homes and conversions are exempt with no end year. Rent-control status for buildings checked so far (likely eligible, likely not, or unclear, with the reason and confidence), plus every building where a tenant asked the city about rent control on SeeClickFix. <b>Open questions</b> are buildings marked unclear, and buildings tenants asked about that haven't been checked yet (dashed outline). Condominiums whose units belong to separate owners are left off: each owner's rented unit is a dwelling of four or fewer homes, exempt under Chapter 260 (the city's Bureau says the same for individually owned condos). Condos where one owner may hold many of the units are marked unclear. Status is a research finding, not a legal determination.</p>
+<div class="app">
+  <div class="mapwrap"><svg class="mini" id="rcmap" role="img" aria-label="Map of rent-control status by building"></svg>
+    <div class="zoom"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="reset" aria-label="Reset view" style="font-size:12px">⟲</button></div></div>
+  <div class="side">
+    <div class="panel"><h2>Show</h2><div class="leg" id="rcleg"></div>
+<button class="pill csvb" id="rccsv" hidden style="margin-top:10px">Download buildings shown (CSV)</button>
+</div>
+    <div class="panel detail" id="rcdet"><h2>Selected building</h2><p class="empty">Select a circle.</p></div>
+  </div>
+</div>
+<div class="rcpf">
+  <h2>Rent control by landlord group</h2>
+  <p class="sub" style="font-size:12.5px;margin:0 0 8px;max-width:80ch">Landlord groups from the Top landlords tab, with the homes in their buildings checked so far, by status: on the city's list, or our research finding for buildings not on it. Only checked buildings count; most small buildings haven't been checked. Select a row to show only that group's buildings on the map.</p>
+  <div class="ctrls">
+    <label>Search <input type="search" id="rq" placeholder="Landlord group"></label>
+    <label>Homes <select id="rh"><option value="0">Any number</option><option value="50">50 or more</option><option value="100">100 or more</option><option value="250">250 or more</option><option value="500">500 or more</option><option value="1000">1,000 or more</option></select></label>
+    <label class="toggle" style="align-self:center"><input type="checkbox" id="rchk" checked> Only groups with checked buildings</label>
+    <span class="sub" id="rcount"></span><span id="rchip"></span>
+    <button class="pill csvb" id="rgcsv" hidden>Download groups CSV</button>
+  </div>
+  <div class="tblwrap"><table class="dash"><thead><tr id="rhead"></tr></thead><tbody id="rbody"></tbody></table></div>
+</div>
+</section>
+
+<section class="tabpanel" role="tabpanel" id="tab-sale" aria-labelledby="tb-sale" hidden>
+<p class="note">Deeds recorded 2019–2026 with a price under $1,000 on buildings with 3 or more homes (state sales records). Most are nominal transfers between family members, trusts or related companies, which is legal and common; a cluster of them can also show ownership being reshuffled. Not evidence of wrongdoing. Individual buyers are not named.</p>
+<div class="app">
+  <div class="mapwrap"><svg class="mini" id="salemap" role="img" aria-label="Map of sales under $1,000 by building"></svg>
+    <div class="zoom"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="reset" aria-label="Reset view" style="font-size:12px">⟲</button></div></div>
+  <div class="side">
+    <div class="panel"><h2>Deed type</h2><div class="types" id="salecodes"></div>
+      <h2 style="margin-top:12px">Sale</h2>
+      <div class="statuses" id="saletypes"></div>
+      <label class="toggle"><input type="checkbox" id="salemulti"> Sold this way 2 or more times (each condo unit counts on its own)</label>
+      <p class="sub" style="margin-top:8px"><span class="num" id="salecount"></span></p>
+      <button class="pill csvb" id="salecsv" hidden>Download sales shown (CSV)</button></div>
+    <div class="panel detail" id="saledet"><h2>Selected building</h2><p class="empty">Select a circle.</p></div>
+  </div>
+</div>
+<h2 style="margin:18px 0 6px;font-size:15px">Sales shown</h2>
+<p class="sub" id="stblnote"></p>
+<div class="tblwrap"><table class="dash pin2"><thead><tr id="shead"></tr></thead><tbody id="sbody"></tbody></table></div>
+<p class="sub"><button class="pill" id="stblmore" hidden>Show all</button></p>
+</section>
+
+<section class="tabpanel" role="tabpanel" id="tab-fun" aria-labelledby="tb-fun" hidden>
+<p class="note">Three views of what follows a housing problem: whether tenants' SeeClickFix reports show up as city cases, how many complaints the city's public case system records each year, and what happens to penalties the state bills after inspections. City case statuses are current, not historic, so a case that got a notice and was later closed shows as closed.</p>
+<div class="fgrid">
+  <div class="panel"><h2>Tenant reports → city cases (2021–2026)</h2><div id="fun1"></div>
+    <p class="sub fnote">A "problem" counts reports on the same building and of the same kind within 30 days once, so repeated filings don't inflate it. A follow-up is a city housing, health or construction-code case on the same lot, opened from 3 days before the first report. Rent-control questions are left out: they don't go to code enforcement.</p></div>
+  <div class="panel"><h2>Complaints recorded in the city's case system, by year</h2><div id="fun2"></div>
+    <p class="sub fnote" id="fun2n"></p></div>
+  <div class="panel"><h2>State inspection penalties: where the money went</h2><div id="fun3"></div>
+    <p class="sub fnote" id="fun3n"></p></div>
+  <div class="panel"><h2>City enforcement cases citywide, by current status</h2><div id="fun4"></div>
+    <p class="sub fnote">All cases in the city's portal now at each status (searched citywide, not just our buildings). These are floors: cases that moved on to another status aren't counted.</p></div>
+</div>
+</section>
+
+<footer>Data: seeclickfix.com (CC BY-NC-SA 3.0); lots and owners: NJ MOD-IV 2026 tax list and jct.rbw.sh; portfolios grouped by owner name and tax-bill mailing address (confidence shown). Individual owners are not named. Ward boundaries from the supplied KML, relabeled A–F. Redevelopment plan areas are drawn from the tax lots assigned to each plan, so streets inside a plan show as gaps and large plans include parks, port and rail land. Streets: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL), via OpenFreeMap.</footer>
+
+<script>
+var _dashL=[], _rcL=[], _rgL=[], _saleL=[], _DL=null;
+const DATA = __DATA__;
+const TYPES = {
+  tl:{name:"Tenant & Landlord Rights",full:"Tenant & Landlord Rights issue/Inquiry"},
+  hr:{name:"Housing Repair/Maintenance",full:"Housing Repair/Maintenance Concern"},
+  rc:{name:"Rent Control Status Request",full:"Rent Control Status Request"},
+  ia:{name:"Illegal Apartment(s)",full:"Illegal Apartment(s)"},
+  st:{name:"Short-Term Rental",full:"Short-Term Rental complaints/issues(AirBnB, etc)"},
+  ro:{name:"Rodent Infestation",full:"Rodent Infestation"},
+  hc:{name:"Health Conditions",full:"Health Conditions in Business or Residential"},
+  co:{name:"Construction",full:"Construction"},
+  ot:{name:"Other",full:"Other"},
+  wq:{name:"Water Quality",full:"Water Quality Issue"},
+  fl:{name:"Flooding",full:"Flooding"}
+};
+const STATUSES = ["Open","Acknowledged","Closed","Archived"];
+const LOTS = DATA.lots, PFS = DATA.pfs;
+for (const l of Object.values(LOTS)) if (l.h === "Palus Hook") l.h = "Paulus Hook";
+const pts = DATA.pts.map(p => ({id:p[0],t:p[1],s:p[2],d:p[3],lot:p[4],flag:p[5],desc:p[6],typed:p[7],w:LOTS[p[4]].w,pf:LOTS[p[4]].p}));
+const wards = DATA.wards;
+const state = {types:new Set(Object.keys(TYPES)), statuses:new Set(STATUSES), pf:"", pfMode:"only", sel:null, hiWard:null, yr:""};
+
+// Projection: equirectangular, corrected for latitude
+const allXY = Object.values(wards).flatMap(w => w.pts);
+const minLng = Math.min(...allXY.map(p=>p[0])), maxLng = Math.max(...allXY.map(p=>p[0]));
+const minLat = Math.min(...allXY.map(p=>p[1])), maxLat = Math.max(...allXY.map(p=>p[1]));
+const kx = Math.cos(40.72*Math.PI/180), S = 10000;
+const px = lng => (lng-minLng)*kx*S, py = lat => (maxLat-lat)*S;
+const W0 = px(maxLng), H0 = py(minLat), PAD = 20;
+const home = {x:-PAD, y:-PAD, w:W0+2*PAD, h:H0+2*PAD};
+let vb = {...home};
+
+const NS = "http://www.w3.org/2000/svg";
+// Circle size: one setting for every map, adjustable with the circle buttons beside the zoom buttons and remembered
+// in this browser. Circles are sized in screen pixels, so on small or high-resolution laptop screens they can look
+// tiny; the default is a bit larger than before and viewers can enlarge further.
+// Default by screen: the earlier size suits a 1920-px desktop; smaller laptop / Chromebook screens get 35% larger circles.
+// By the screen, not the window: the artifact viewer is narrower than the screen.
+let DS=((window.screen&&screen.width)||innerWidth)>=1600?1:1.35; const DS_MIN=0.7, DS_MAX=3, REDRAW=[];
+try{ const v=parseFloat(localStorage.getItem("jcDotScale")); if(v>=DS_MIN&&v<=DS_MAX) DS=v; }catch(_){}
+function setDS(f){ DS=Math.min(DS_MAX,Math.max(DS_MIN,Math.round(DS*f*100)/100));
+  try{ localStorage.setItem("jcDotScale",String(DS)); }catch(_){} REDRAW.forEach(fn=>{try{fn();}catch(_){}}); }
+function addDotButtons(zoomEl){
+  const mk=(lab,f,r)=>{const b=document.createElement("button"); b.type="button"; b.setAttribute("aria-label",lab); b.title=lab;
+    b.innerHTML=`<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="${r}" fill="currentColor"/></svg>${f>1?"+":"−"}`;
+    b.style.cssText="font-size:11px;display:flex;align-items:center;justify-content:center;gap:0;padding:0";
+    b.onclick=()=>setDS(f); zoomEl.append(b);};
+  mk("Larger circles",1.25,6); mk("Smaller circles",0.8,3); }
+const svg = document.getElementById("map");
+const gW = document.createElementNS(NS,"g"), gN = document.createElementNS(NS,"g"), gD = document.createElementNS(NS,"g"), gL = document.createElementNS(NS,"g");
+const gNB = document.createElementNS(NS,"g");
+const gPL = document.createElementNS(NS,"g"), gST = document.createElementNS(NS,"g"), gED = document.createElementNS(NS,"g");
+svg.append(gW, gNB, gST, gED, gPL, gN, gD, gL); svg.classList.add("bnd");
+
+function centroid(ring){let a=0,cx=0,cy=0;for(let i=0;i<ring.length-1;i++){const [x1,y1]=ring[i],[x2,y2]=ring[i+1],f=x1*y2-x2*y1;a+=f;cx+=(x1+x2)*f;cy+=(y1+y2)*f}a/=2;return [cx/(6*a),cy/(6*a)]}
+// Neighborhood boundaries: an overlay that replaces the ward outlines on every map (toggle in the tab bar)
+const NBGEO = (DATA.nbh||[]).map(n=>({n:n.n.replace("Palus Hook","Paulus Hook"), rings:n.rings}));
+let BOUND = "w"; try{ if(localStorage.getItem("jc_bound")==="n") BOUND="n"; }catch(_){}
+const boundHooks = [];
+function addNbLayer(gShape, gLab){
+  const labs=[];
+  for(const n of NBGEO){
+    const p=document.createElementNS(NS,"path"); p.setAttribute("class","nbline");
+    p.setAttribute("d",n.rings.map(r=>"M"+r.map(([x,y])=>px(x).toFixed(1)+","+py(y).toFixed(1)).join("L")+"Z").join("")); gShape.append(p);
+    const big=n.rings.reduce((a,r)=>r.length>a.length?r:a,n.rings[0]).map(([x,y])=>[px(x),py(y)]);
+    const [cx,cy]=centroid(big); const t=document.createElementNS(NS,"text"); t.setAttribute("class","nblabel");
+    t.setAttribute("x",cx); t.setAttribute("y",cy); t.textContent=n.n; gLab.append(t); labs.push(t);
+  }
+  return labs;
+}
+// Redevelopment plan areas: an overlay on every map (toggle in the tab bar); outlines follow the tax lots in each plan
+const PLGEO = DATA.plans||[];
+let PLANS_ON = false; try{ PLANS_ON = localStorage.getItem("jc_plans")==="1"; }catch(_){}
+function addPlanLayer(g){
+  for(const pl of PLGEO){
+    const p=document.createElementNS(NS,"path"); p.setAttribute("class","plan");
+    p.setAttribute("d",pl.rings.map(r=>"M"+r.map(([x,y])=>px(x).toFixed(1)+","+py(y).toFixed(1)).join("L")+"Z").join(""));
+    const tt=document.createElementNS(NS,"title");
+    tt.textContent=`${pl.n} redevelopment plan`+(pl.ad?` (adopted ${pl.ad})`:"")+` · ${Number(pl.he).toLocaleString()} existing homes`+(pl.hp?`, ${Number(pl.hp).toLocaleString()} planned`:"");
+    p.append(tt); g.append(p);
+  }
+}
+// Streets: base layer of street lines on every map (OpenStreetMap); toggle in the tab bar, on by default
+const STG = DATA.streets||{};
+let STREETS_ON = true; try{ STREETS_ON = localStorage.getItem("jc_streets")!=="0"; }catch(_){}
+function addStreetLayer(g){
+  for(const [k,c] of [["minor","mn"],["major","mj"]]){ if(!STG[k]) continue;
+    const p=document.createElementNS(NS,"path"); p.setAttribute("class","st "+c);
+    p.setAttribute("d",STG[k].map(a=>{let s="M";for(let i=0;i<a.length;i+=2) s+=(i?"L":"")+px(a[i]).toFixed(1)+","+py(a[i+1]).toFixed(1);return s;}).join(""));
+    g.append(p); }
+}
+function addEdges(gSrcs,gEdge){ for(const g of gSrcs) g.querySelectorAll("path.ward,path.nbline").forEach(p=>{const c=p.cloneNode(false); c.classList.add("edge"); c.classList.remove("hi"); gEdge.append(c);}); }
+function setStreets(on){ STREETS_ON=on; try{localStorage.setItem("jc_streets",on?"1":"0");}catch(_){}
+  document.getElementById("bdS").setAttribute("aria-pressed",String(on));
+  document.querySelectorAll("svg.bnd").forEach(el=>el.classList.toggle("st-on",on)); }
+function setPlans(on){ PLANS_ON=on; try{localStorage.setItem("jc_plans",on?"1":"0");}catch(_){}
+  document.getElementById("bdP").setAttribute("aria-pressed",String(on));
+  document.querySelectorAll("svg.bnd").forEach(el=>el.classList.toggle("pl-on",on)); }
+function setBound(b){ BOUND=b; try{localStorage.setItem("jc_bound",b);}catch(_){}
+  document.getElementById("bdW").setAttribute("aria-pressed",String(b==="w")); document.getElementById("bdN").setAttribute("aria-pressed",String(b==="n"));
+  document.querySelectorAll("svg.bnd").forEach(el=>{el.classList.toggle("bnd-n",b==="n"); el.classList.toggle("bnd-w",b==="w");});
+  boundHooks.forEach(f=>f()); }
+const wardEls = {};
+for (const [k,w] of Object.entries(wards)) {
+  const ring = w.pts.map(([x,y])=>[px(x),py(y)]);
+  const path = document.createElementNS(NS,"path");
+  path.setAttribute("d","M"+ring.map(p=>p[0].toFixed(1)+","+p[1].toFixed(1)).join("L")+"Z");
+  path.setAttribute("class","ward");
+  gW.append(path);
+  const [cx,cy] = centroid(ring);
+  const t = document.createElementNS(NS,"text");
+  t.setAttribute("class","wlabel"); t.dataset.x=cx; t.dataset.y=cy;
+  t.innerHTML = `<tspan class="let">Ward ${k}</tspan><tspan class="hood" dy="1.2em">${w.hood}</tspan>`;
+  gL.append(t);
+  wardEls[k] = {path,text:t};
+}
+const nbLabelsMain = addNbLayer(gNB, gL); addEdges([gW,gNB],gED);
+addStreetLayer(gST); addPlanLayer(gPL);
+// Ward A's area-weighted centre sits near its long eastern arm; nudge label into Greenville proper.
+if (wardEls.A){wardEls.A.text.dataset.x = px(-74.083); wardEls.A.text.dataset.y = py(40.695);}
+
+function filtered(){
+  return pts.filter(p => state.types.has(p.t) && state.statuses.has(p.s) && (!state.yr || p.d.startsWith(state.yr)) &&
+    (!state.pf || (state.pfMode === "only" ? p.pf === state.pf : p.pf !== state.pf)));
+}
+function groups(list){
+  const m = new Map();
+  for (const p of list){
+    const key = p.lot, L = LOTS[key];
+    if(!m.has(key)) m.set(key,{key,L,w:L.w,lat:L.lat,lng:L.lng,items:[],flags:0});
+    const g=m.get(key); g.items.push(p); g.flags+=p.flag;
+  }
+  for (const g of m.values()){
+    const c={}; g.items.forEach(i=>c[i.t]=(c[i.t]||0)+1);
+    g.top = Object.entries(c).sort((a,b)=>b[1]-a[1])[0][0]; g.mix=c; }
+  return [...m.values()].sort((a,b)=>b.items.length-a.items.length);
+}
+
+function pxPerUnit(){ // the map is fitted with "meet", so the shorter side sets the scale (short laptop screens are height-limited)
+  const w=svg.clientWidth, h=svg.clientHeight; return (w&&h) ? Math.min(w/vb.w, h/vb.h) : (w/vb.w || 1); }
+function setVB(){ svg.setAttribute("viewBox",`${vb.x} ${vb.y} ${vb.w} ${vb.h}`); }
+
+let current = [];
+function drawDots(){
+  const u = 1/pxPerUnit();
+  gD.replaceChildren();
+  if (state.view==="nbh"){ drawNbh(); positionLabels(u); return; }
+  gN.replaceChildren();
+  // Scale circles to the busiest address currently shown, so filtering re-sizes them.
+  const maxN = current.length ? current[0].items.length : 1;
+  const maxR = maxN >= 50 ? 30 : maxN >= 10 ? 24 : 18, minR = 4;
+  const legend = document.getElementById("sizeNote");
+  if (legend) legend.innerHTML = current.length ? `Largest circle = ${maxN} report${maxN>1?"s":""} at one building · <span class="ring"></span>includes a report whose location needs checking` : "No reports match these filters";
+  for (const g of [...current].reverse()){   // small on top
+    const c = document.createElementNS(NS,"circle");
+    c.setAttribute("cx",px(g.lng).toFixed(1)); c.setAttribute("cy",py(g.lat).toFixed(1));
+    {const lo=minR*DS, hi=Math.max(lo,maxR*Math.sqrt(DS)); c.setAttribute("r",((lo+(hi-lo)*Math.sqrt(g.items.length/maxN))*u).toFixed(2));}
+    c.setAttribute("fill",`var(--t-${g.top})`);
+    c.setAttribute("class","dot"+(state.sel===g.key?" sel":"")+(g.flags?" flag":""));
+    const tt = document.createElementNS(NS,"title");
+    tt.textContent = `${g.L.n ? g.L.n+" · " : ""}${g.L.a} — ${g.L.o} — ${g.items.length} report${g.items.length>1?"s":""}`;
+    c.append(tt);
+    c.addEventListener("click",e=>{e.stopPropagation();if(typeof justDragged!=="undefined"&&justDragged)return;state.sel=state.sel===g.key?null:g.key;drawDots();renderDetail();});
+    gD.append(c);
+  }
+  positionLabels(u);
+}
+function positionLabels(u){
+  const fs = 12*u;
+  nbLabelsMain.forEach(t=>t.setAttribute("font-size",(9*u).toFixed(2)));
+  for (const {text} of Object.values(wardEls)){
+    text.setAttribute("x",text.dataset.x); text.setAttribute("y",text.dataset.y);
+    text.setAttribute("font-size",fs.toFixed(2));
+    text.querySelectorAll("tspan.hood").forEach(s=>s.setAttribute("x",text.dataset.x));
+  }
+}
+
+function renderWardTable(list){
+  if (state.view==="nbh") return renderNbhTable();
+  if (BOUND==="n"){
+    const c={}; list.forEach(p=>{const h=LOTS[p.lot].h||"Not placed"; c[h]=(c[h]||0)+1;});
+    const rows=Object.entries(c).sort((a,b)=>b[1]-a[1]), max=Math.max(1,...rows.map(r=>r[1]));
+    document.getElementById("wtitle").textContent="Reports by neighborhood";
+    document.getElementById("whead").innerHTML=`<tr><th>Neighborhood</th><th></th><th></th><th style="text-align:right">Reports</th></tr>`;
+    document.getElementById("wardrows").innerHTML=rows.map(([h,n])=>`<tr><td>${esc(h)}</td><td></td><td class="bar"><div class="barbg"><div class="barfg" style="width:${(n/max*100).toFixed(1)}%"></div></div></td><td class="c num">${n}</td></tr>`).join("");
+    return; }
+  document.getElementById("wtitle").textContent="Reports by ward";
+  document.getElementById("whead").innerHTML=`<tr><th>Ward</th><th>Area</th><th></th><th style="text-align:right">Reports</th></tr>`;
+  const c = {}; list.forEach(p=>c[p.w||"—"]=(c[p.w||"—"]||0)+1);
+  const max = Math.max(1,...Object.values(c));
+  const rows = Object.keys(wards).sort().map(k=>{
+    const n=c[k]||0;
+    return `<tr class="wrow" tabindex="0" data-w="${k}"><td class="w">${k}</td><td>${wards[k].hood}</td><td class="bar"><div class="barbg"><div class="barfg" style="width:${(n/max*100).toFixed(1)}%"></div></div></td><td class="c num">${n}</td></tr>`;
+  });
+  if (c["—"]) rows.push(`<tr><td class="w">—</td><td>Outside wards</td><td></td><td class="c num">${c["—"]}</td></tr>`);
+  const tb = document.getElementById("wardrows"); tb.innerHTML = rows.join("");
+  tb.querySelectorAll(".wrow").forEach(r=>{
+    const on=()=>wardEls[r.dataset.w].path.classList.add("hi"), off=()=>wardEls[r.dataset.w].path.classList.remove("hi");
+    r.addEventListener("mouseenter",on); r.addEventListener("mouseleave",off);
+    r.addEventListener("focus",on); r.addEventListener("blur",off);
+  });
+}
+
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function renderDetail(){
+  const el = document.getElementById("detail");
+  if (state.view==="nbh") return renderNbhDetail(el);
+  const g = current.find(x=>x.key===state.sel);
+  if(!g){ el.innerHTML = `<h2>Selected building</h2><p class="empty">Select a circle to see the building's owner and the reports filed there.</p>`; return; }
+  const L = g.L, P = L.p ? PFS[L.p] : null;
+  const n = g.items.length;
+  const mix = Object.entries(g.mix).sort((a,b)=>b[1]-a[1]).map(([t,v])=>`<span title="${TYPES[t].name}: ${v}" style="width:${v/n*100}%;background:var(--t-${t})"></span>`).join("");
+  const mixTxt = Object.entries(g.mix).sort((a,b)=>b[1]-a[1]).map(([t,v])=>`${v} ${TYPES[t].name}`).join(" · ");
+  const items = [...g.items].sort((a,b)=>b.d.localeCompare(a.d));
+  const LIM = 60;
+  const per = L.u ? (100*n/L.u) : null;
+  const ownerRows = [
+    ["Owner", esc(L.o)],
+    ["Units", L.u ? `<span class="num">${L.u.toLocaleString()}</span>` : "not listed"],
+    ["Reports", `<span class="num">${n}</span>${per!==null ? ` · <span class="num">${per<10?per.toFixed(1):Math.round(per)}</span> per 100 units` : ""}`],
+  ];
+  if (P) ownerRows.push([P.kind?"Manager group":"Landlord", `${esc(P.name)}${P.kind?`<br><span style="color:var(--muted)">${esc(P.kind)}</span>`:""}<br><span class="num">${P.lots}</span> lots · <span class="num">${P.units.toLocaleString()}</span> units · <span class="conf${P.conf.startsWith("low")?" low":""}">${esc(P.conf)}</span>${P.rev?`<br><span style="color:var(--muted)">Review: ${esc(P.rev)}</span>`:""}`]);
+  else if (L.ot === "company" || L.ot === "individual") ownerRows.push(["Landlord", "owns no other lots in this data"]);
+  if (L.oe) ownerRows.push(["Ownership evidence", `${esc({"confirmed":"Confirmed","shared loans":"Strong: shared loans","officers":"Likely: officers on state filings","billing only":"Unconfirmed: billing address only"}[L.oe]||L.oe)}<br><span style="color:var(--muted)">${esc(L.oed||"")}</span>`]);
+  if (L.mg) ownerRows.push(["Manager", `${esc(L.mg)}${L.mgs?`<br><span style="color:var(--muted)">${esc(L.mgs)}</span>`:""}`]);
+  if (L.af) ownerRows.push(["Affordable", `${esc(L.af)}${L.ap?` · ${esc(L.ap)}`:""}${L.au?` · <span class="num">${esc(L.au)}</span> affordable units`:""}`]);
+  if (L.sp) ownerRows.push(["Subsidy", `${esc(L.sp)}${L.sy?` · affordability to <span class="num">${esc(L.sy)}</span>`:""}${L.fp?`<br><span style="color:var(--muted)">Federal rules likely override city rent control</span>`:""}`]);
+  if (L.rc) ownerRows.push(["Rent control", `${L.rc==="yes"?"Likely covered":L.rc==="no"?"Likely not covered":"Unclear"}${L.rcc?` <span class="conf${L.rcc==="low"?" low":""}">${esc(L.rcc)}</span>`:""}${L.rcr?`<br><span style="color:var(--muted)">${esc(L.rcr)}</span>`:""}`]);
+  if (L.ch || L.cc || L.cv || L.cs || L.cvn) ownerRows.push(["City complaints", `${L.ch?`<span class="num">${L.ch}</span> housing / health complaint${L.ch>1?"s":""}${L.ch21?` (<span class="num">${L.ch21}</span> since 2021)`:""}`:""}`
+      + `${(L.cp||L.cm||L.chh)?`<br><span style="color:var(--muted)">${[L.cp?`${L.cp} pests`:"",L.cm?`${L.cm} mold / leaks`:"",L.chh?`${L.chh} heat / hot water`:""].filter(Boolean).join(" · ")}</span>`:""}`
+      + `${L.cs?`<br><span class="num">${L.cs}</span> with a court summons`:""}${L.cv?`<br><span class="num">${L.cv}</span> with a notice of violation`:""}${L.cvn?`<br><span class="num">${L.cvn}</span> vacant-building notice${L.cvn>1?"s":""}`:""}${L.co?`<br><span class="num">${L.co}</span> opened since 2024 and still open`:""}${L.cl?`<br>Latest <span class="num">${esc(L.cl)}</span>`:""}`
+      + `${L.cc?`<br><span class="num">${L.cc}</span> construction-code case${L.cc>1?"s":""}`:""}`]);
+  if (L.bhi || L.u >= 3) ownerRows.push(["State registry", L.bhi
+    ? `NJ DCA multiple dwelling <span class="num">${esc(L.bhi)}</span>${L.bs?` · ${esc(L.bs)}`:""}`
+      + `${L.di?`<br>Last state inspection <span class="num">${esc(L.di)}</span>: <span class="num">${esc(L.dv)}</span> violation${L.dv==="1"?"":"s"}`:L.bi?`<br>Last state inspection <span class="num">${esc(L.bi)}</span>`:""}`
+      + `${L.dh?`<br><span style="color:var(--muted)">Earlier: ${esc(L.dh.split("; ").slice(0,-1).join(" · "))}</span>`:""}`
+      + `${L.dob?`<br>Unpaid state fees and penalties: $<span class="num">${L.dob.toLocaleString()}</span>`:""}`
+      + `${L.dj?`<br>Open state judgment${L.dj>1?"s":""}: <span class="num">${L.dj}</span> ($<span class="num">${L.djd.toLocaleString()}</span>)`:""}`
+      + `${L.bl==="applies"?`<br>City lead-paint inspection applies`:L.bl==="exempt"?`<br>Exempt from city lead-paint inspection`:""}`
+      + `${L.bu?`<br><a href="${esc(L.bu)}" target="_blank" rel="noopener">DCA property page</a>`:""}`
+    : "no NJ DCA multiple-dwelling registration found"]);
+  el.innerHTML = `<h2>Selected building</h2>
+    ${L.n ? `<p class="bldg">${esc(L.n)}</p>` : ""}
+    <p class="addr">${esc(L.a)}</p>
+    <p class="meta">Ward ${g.w||"—"}${L.h?` · ${esc(L.h)}`:""} · lot <span class="num">${esc(g.key)}</span></p>
+    <dl class="owner">${ownerRows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
+    ${L.src ? `<p class="src">Owner source: ${esc(L.src)}</p>` : ""}
+    <p class="meta">${esc(mixTxt)}</p>
+    <div class="mix">${mix}</div>
+    <div class="list">${items.slice(0,LIM).map(i=>`<div class="item">
+      <div class="top"><span><span class="num">${i.d}</span> · ${esc(TYPES[i.t].name)}</span><span class="st">${i.s}</span></div>
+      ${i.flag ? `<div class="flagnote"><span class="ring"></span>Filed as “${esc(i.typed)}”. Check that this is the right building.</div>` : ""}
+      ${i.desc?`<p>${esc(i.desc)}${i.desc.length>=220?"…":""}</p>`:""}
+      <a href="https://seeclickfix.com/issues/${i.id}" target="_blank" rel="noopener">Open report #${i.id}</a></div>`).join("")}
+      ${n>LIM?`<p class="empty">Showing the ${LIM} most recent of ${n}.</p>`:""}</div>`;
+}
+
+// ---------- Neighborhood view
+const NBH = (DATA.nbh||[]).map(n=>({...n, n:n.n.replace("Palus Hook","Paulus Hook")}));
+const NBM = {
+  r:{lab:"Tenant reports per 1,000 homes", val:n=>n.u?1000*n.rep/n.u:null, thin:n=>n.u<200, fmt:v=>v.toFixed(v<10?1:0),
+     note:"Counts the reports shown with the filters above, over all homes on the tax list. Neighborhoods under 200 homes are grey."},
+  c:{lab:"City complaints per 100 homes", val:n=>n.su?100*n.ch/n.su:null, thin:n=>n.sl<10, fmt:v=>v.toFixed(1),
+     note:"Housing and health complaints in the city's case system, over the buildings of 3+ homes we searched (not all of them; coverage shown). Under 10 searched buildings is grey."},
+  v:{lab:"State violations per 10 homes", val:n=>n.svu?10*n.sv/n.svu:null, thin:n=>n.sb<10, fmt:v=>v.toFixed(1),
+     note:"Last state inspection, buildings of 3–19 homes whose state pages we pulled. Those were chosen mostly for complaints and landlord groups, so this is not a random sample (the citywide random-sample rate is 26.7). Under 10 inspected buildings is grey."},
+  o:{lab:"Unpaid state fees and penalties", val:n=>n.ob, thin:n=>false, fmt:v=>"$"+Math.round(v).toLocaleString(),
+     note:"Open balance on the state pages we pulled; buildings not pulled count as zero."}
+};
+state.view="bldg"; state.nm="r"; state.nsel=null;
+function nbhRows(){
+  const c={}; filtered().forEach(p=>{const h=LOTS[p.lot].h; if(h) c[h]=(c[h]||0)+1;});
+  const m=NBM[state.nm];
+  return NBH.map(n=>{const x={...n,rep:c[n.n]||0}; const v=m.val(x); return {...x,v,thin:m.thin(x)||v===null};});
+}
+function nbhBins(rows){
+  const vs=rows.filter(r=>!r.thin).map(r=>r.v).sort((a,b)=>a-b);
+  if(!vs.length) return [];
+  return [0.2,0.4,0.6,0.8].map(q=>vs[Math.min(vs.length-1,Math.floor(q*vs.length))]);
+}
+const binOf=(v,b)=>b.filter(x=>v>x).length;
+const OPA=[0.12,0.3,0.48,0.68,0.9];
+function drawNbh(){
+  gN.replaceChildren();
+  const rows=nbhRows(), bins=nbhBins(rows), m=NBM[state.nm];
+  for(const n of rows){
+    const path=document.createElementNS(NS,"path");
+    path.setAttribute("d",n.rings.map(r=>"M"+r.map(([x,y])=>px(x).toFixed(1)+","+py(y).toFixed(1)).join("L")+"Z").join(""));
+    path.setAttribute("class","nbh"+(n.thin?" thin":"")+(state.nsel===n.n?" sel":""));
+    if(!n.thin) path.style.fillOpacity=OPA[binOf(n.v,bins)];
+    const tt=document.createElementNS(NS,"title");
+    tt.textContent=`${n.n} — ${m.lab}: ${n.thin?(n.v===null?"no data":"too few to show"):m.fmt(n.v)}`;
+    path.append(tt);
+    path.addEventListener("click",e=>{e.stopPropagation();if(typeof justDragged!=="undefined"&&justDragged)return;state.nsel=n.n;drawNbh();renderNbhDetail(document.getElementById("detail"));});
+    gN.append(path);
+  }
+  const f=m.fmt, lo=bins.length?[null,...bins]:[];
+  document.getElementById("nbleg").innerHTML = bins.length ? OPA.map((o,i)=>`<span class="nbk"><span class="nbsw" style="opacity:${o}"></span>${i===0?"under "+f(bins[0]):i===4?f(bins[3])+"+":f(bins[i-1])+"–"+f(bins[i])}</span>`).join("")+`<span class="nbk"><span class="nbsw thin"></span>too few to show</span>` : "";
+  document.getElementById("nbnote").textContent=m.note;
+  const legend=document.getElementById("sizeNote"); if(legend) legend.textContent="Neighborhoods shaded by "+m.lab.toLowerCase()+" (5 equal-count groups)";
+}
+function renderNbhTable(){
+  const m=NBM[state.nm], rows=nbhRows().sort((a,b)=>(b.thin?-1:b.v)-(a.thin?-1:a.v));
+  document.getElementById("wtitle").textContent=m.lab+" by neighborhood";
+  document.getElementById("whead").innerHTML=`<tr><th>Neighborhood</th><th style="text-align:right">Homes</th><th></th><th style="text-align:right">Value</th></tr>`;
+  const max=Math.max(1e-9,...rows.filter(r=>!r.thin).map(r=>r.v));
+  const tb=document.getElementById("wardrows");
+  tb.innerHTML=rows.map(r=>`<tr class="wrow" tabindex="0" data-n="${esc(r.n)}"><td>${esc(r.n)}</td><td class="c num">${r.u.toLocaleString()}</td><td class="bar"><div class="barbg"><div class="barfg" style="width:${r.thin?0:(r.v/max*100).toFixed(1)}%"></div></div></td><td class="c num">${r.thin?"—":m.fmt(r.v)}</td></tr>`).join("");
+  tb.querySelectorAll(".wrow").forEach(tr=>tr.addEventListener("click",()=>{state.nsel=tr.dataset.n;drawNbh();renderNbhDetail(document.getElementById("detail"));}));
+}
+function renderNbhDetail(el){
+  const n=nbhRows().find(x=>x.n===state.nsel);
+  if(!n){el.innerHTML=`<h2>Selected neighborhood</h2><p class="empty">Select a neighborhood on the map or in the table.</p>`;return;}
+  const pc=(a,b)=>b?Math.round(100*a/b)+"%":"—", f1=v=>v.toFixed(1);
+  el.innerHTML=`<h2>Selected neighborhood</h2><p class="addr">${esc(n.n)}</p>
+   <p class="meta"><span class="num">${n.lots.toLocaleString()}</span> lots · <span class="num">${n.u.toLocaleString()}</span> homes (<span class="num">${n.u3.toLocaleString()}</span> in buildings of 3+)</p>
+   <dl class="owner">
+    <dt>Tenant reports</dt><dd><span class="num">${n.rep}</span> with the current filters${n.u?` · <span class="num">${f1(1000*n.rep/n.u)}</span> per 1,000 homes`:""}</dd>
+    <dt>City complaints</dt><dd>${n.su?`<span class="num">${n.ch}</span> housing / health complaints over <span class="num">${n.sl}</span> searched buildings (<span class="num">${n.su.toLocaleString()}</span> homes, ${pc(n.su,n.u3)} of homes in 3+ buildings) · <span class="num">${f1(100*n.ch/n.su)}</span> per 100 homes`:"no buildings searched"}${n.cn?`<br><span class="num">${n.cn}</span> notices of violation or summonses`:""}</dd>
+    <dt>State inspections</dt><dd>${n.sb?`<span class="num">${n.sb}</span> inspected buildings of 3–19 homes pulled, of <span class="num">${n.sm}</span> registered (${pc(n.sb,n.sm)}) · <span class="num">${f1(10*n.sv/n.svu)}</span> violations per 10 homes${n.sb<10?" (too few to compare)":""}`:"none pulled"}${n.rb?`<br><span style="color:var(--muted)">Random-sample buildings only: <span class="num">${n.rb}</span>, <span class="num">${f1(10*n.rv/n.rvu)}</span> per 10 homes${n.rb<10?" (too few to compare)":""}</span>`:""}</dd>
+    <dt>Unpaid state fines</dt><dd>$<span class="num">${Math.round(n.ob).toLocaleString()}</span>${n.oj?` · <span class="num">${n.oj}</span> open judgment${n.oj>1?"s":""}`:""}</dd>
+   </dl>`;
+}
+function setView(v){state.view=v; document.getElementById("vB").setAttribute("aria-pressed",String(v==="bldg"));
+  document.getElementById("vN").setAttribute("aria-pressed",String(v==="nbh")); document.getElementById("nbctl").hidden=v!=="nbh";
+  if(v==="bldg") gN.replaceChildren(); render();}
+document.getElementById("vB").onclick=()=>setView("bldg");
+document.getElementById("vN").onclick=()=>setView("nbh");
+document.getElementById("nm").addEventListener("change",e=>{state.nm=e.target.value; render();});
+
+function render(){
+  const list = filtered();
+  current = groups(list);
+  if (state.sel && !current.some(g=>g.key===state.sel)) state.sel=null;
+  document.getElementById("shown").textContent = list.length.toLocaleString();
+  renderWardTable(list); drawDots(); renderDetail();
+}
+
+// Controls
+const tc = {}; pts.forEach(p=>tc[p.t]=(tc[p.t]||0)+1);
+document.getElementById("types").innerHTML = Object.entries(TYPES).filter(([k])=>tc[k]).sort((a,b)=>tc[b[0]]-tc[a[0]]).map(([k,v])=>
+  `<label class="chk" style="color:var(--t-${k})"><input type="checkbox" id="t-${k}" data-t="${k}" checked><span class="sw"></span><span class="lab" style="color:var(--ink)">${v.name}</span><span class="ct num">${tc[k]}</span></label>`).join("");
+document.querySelectorAll("#types input").forEach(i=>i.addEventListener("change",()=>{i.checked?state.types.add(i.dataset.t):state.types.delete(i.dataset.t);render();}));
+const sc = {}; pts.forEach(p=>sc[p.s]=(sc[p.s]||0)+1);
+document.getElementById("statuses").innerHTML = STATUSES.filter(s=>sc[s]).map(s=>`<button class="pill" id="s-${s}" aria-pressed="true" data-s="${s}">${s} <span class="num">${sc[s]}</span></button>`).join("");
+document.querySelectorAll("#statuses .pill").forEach(b=>b.addEventListener("click",()=>{
+  const on=b.getAttribute("aria-pressed")==="true"; b.setAttribute("aria-pressed",String(!on));
+  on?state.statuses.delete(b.dataset.s):state.statuses.add(b.dataset.s); render();}));
+const yc = {}; pts.forEach(p=>{const y=p.d.slice(0,4); yc[y]=(yc[y]||0)+1;});
+document.getElementById("years").innerHTML = [["","All years",pts.length],...Object.keys(yc).sort().map(y=>[y,y,yc[y]])]
+  .map(([v,l,n])=>`<button class="pill" data-y="${v}" aria-pressed="${v===""}">${l} <span class="num">${n.toLocaleString()}</span></button>`).join("");
+document.querySelectorAll("#years .pill").forEach(b=>b.addEventListener("click",()=>{
+  state.yr=b.dataset.y; document.querySelectorAll("#years .pill").forEach(x=>x.setAttribute("aria-pressed",String(x===b))); state.sel=null; render();}));
+const pfCount = {}; pts.forEach(p=>{ if(p.pf) pfCount[p.pf]=(pfCount[p.pf]||0)+1; });
+const sel = document.getElementById("pfSel");
+Object.entries(pfCount).sort((a,b)=>b[1]-a[1]||PFS[a[0]].name.localeCompare(PFS[b[0]].name)).forEach(([pid,n])=>{
+  const o=document.createElement("option"); o.value=pid;
+  o.textContent=`${PFS[pid].name} — ${n} report${n>1?"s":""}, ${PFS[pid].lots} lots`; sel.append(o);});
+sel.addEventListener("change",()=>{state.pf=sel.value; state.sel=null; render();});
+const setMode=m=>{state.pfMode=m; document.getElementById("pfOnly").setAttribute("aria-pressed",String(m==="only"));
+  document.getElementById("pfEx").setAttribute("aria-pressed",String(m==="exclude")); render();};
+document.getElementById("pfOnly").onclick=()=>setMode("only");
+document.getElementById("pfEx").onclick=()=>setMode("exclude");
+
+// Zoom & pan
+function zoomAt(f,cx,cy){
+  const nw=Math.min(home.w*1.2,Math.max(home.w/40,vb.w*f)), r=nw/vb.w;
+  vb={x:cx-(cx-vb.x)*r,y:cy-(cy-vb.y)*r,w:nw,h:vb.h*r}; setVB(); drawDots();
+}
+function toSVG(e){const b=svg.getBoundingClientRect(), s=Math.max(vb.w/b.width,vb.h/b.height);
+  const ox=(b.width*s-vb.w)/2, oy=(b.height*s-vb.h)/2;
+  return [vb.x-ox+(e.clientX-b.left)*s, vb.y-oy+(e.clientY-b.top)*s];}
+svg.addEventListener("wheel",e=>{e.preventDefault();const [x,y]=toSVG(e);zoomAt(e.deltaY>0?1.2:1/1.2,x,y);},{passive:false});
+let drag=null;
+// Capture the pointer only once a drag starts: capturing on pointerdown sends the click to the map instead of the dot.
+svg.addEventListener("pointerdown",e=>{drag={x:e.clientX,y:e.clientY,vb:{...vb},moved:false,id:e.pointerId};});
+svg.addEventListener("pointermove",e=>{if(!drag)return;const b=svg.getBoundingClientRect(),s=Math.max(vb.w/b.width,vb.h/b.height);
+  const dx=e.clientX-drag.x, dy=e.clientY-drag.y;
+  if(!drag.moved){ if(Math.abs(dx)+Math.abs(dy)<=4) return; drag.moved=true; svg.classList.add("dragging");
+    try{svg.setPointerCapture(drag.id);}catch(_){} }
+  vb={...vb,x:drag.vb.x-dx*s,y:drag.vb.y-dy*s}; setVB();});
+let justDragged=false;
+const endDrag=()=>{if(drag&&drag.moved){justDragged=true;setTimeout(()=>{justDragged=false;},0);}
+  drag=null;svg.classList.remove("dragging");};
+svg.addEventListener("pointerup",endDrag); svg.addEventListener("pointercancel",endDrag);
+const mid=()=>[vb.x+vb.w/2,vb.y+vb.h/2];
+document.getElementById("zin").onclick=()=>zoomAt(1/1.5,...mid());
+document.getElementById("zout").onclick=()=>zoomAt(1.5,...mid());
+document.getElementById("zreset").onclick=()=>{vb={...home};setVB();drawDots();};
+window.addEventListener("resize",drawDots); REDRAW.push(drawDots); addDotButtons(document.querySelector("#map").parentElement.querySelector(".zoom"));
+
+// Header facts
+const dates = pts.map(p=>p.d).sort();
+const fmt = d => new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
+document.getElementById("total").textContent = pts.length.toLocaleString();
+document.getElementById("psN").textContent = pts.filter(p=>p.lot==="15902-1").length.toLocaleString();
+document.getElementById("psT").textContent = pts.length.toLocaleString();
+document.getElementById("range").textContent = `${fmt(dates[0])} – ${fmt(dates[dates.length-1])}`;
+svg.setAttribute("preserveAspectRatio","xMidYMid meet");
+setVB(); render();
+</script>
+<script>
+(function(){
+const fmtN = n => Number(n||0).toLocaleString();
+const money = n => n ? "$"+Number(n).toLocaleString() : "—";
+const escH = s => String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// ---------- tabs
+// ---------- What happens to complaints (funnel)
+try{ (function(){
+  const F = DATA.fun||{}; if(!F.rep||!F.pen||!F.st||!F.yr) return;
+  const fmt=n=>Math.round(n).toLocaleString(), usd=n=>"$"+(n>=1e6?(n/1e6).toFixed(2)+"M":fmt(n));
+  const bars=(rows,max,col)=>rows.map(([l,n],i)=>`<div class="frow"><span class="flab">${escH(l)}</span><span class="fbar"><span style="width:${Math.max(n?0.6:0,100*n/max).toFixed(1)}%;background:var(${col})"></span></span><span class="fn num">${fmt(n)}</span></div>`).join("");
+  document.getElementById("fun1").innerHTML=bars(F.rep,F.rep[0][1],"--t-hr");
+  const Y=F.yr, ymax=Math.max(...Y.map(y=>y[1]+y[2])), H=150, bw=100/Y.length;
+  document.getElementById("fun2").innerHTML=`<svg class="fyr" viewBox="0 0 100 ${H+16}" preserveAspectRatio="none" role="img" aria-label="Complaints per year">`
+    + Y.map(([y,h,c],i)=>{const hh=H*h/ymax, ch=H*c/ymax; return `<g><title>${y}: ${h} housing-code, ${c} Health Department${y==="2026"?" (year to date)":""}</title><rect x="${i*bw+bw*0.15}" width="${bw*0.7}" y="${H-hh-ch}" height="${ch}" fill="var(--t-st)"/><rect x="${i*bw+bw*0.15}" width="${bw*0.7}" y="${H-hh}" height="${hh}" fill="var(--t-tl)"/></g>`;}).join("")
+    + `</svg><div class="fyrlab">${Y.map(([y])=>`<span>${y.slice(2)}</span>`).join("")}</div>
+    <div class="nbleg"><span class="nbk"><span class="nbsw" style="background:var(--t-tl)"></span>housing-code complaints</span><span class="nbk"><span class="nbsw" style="background:var(--t-st)"></span>Health Department complaints</span></div>`;
+  const last=Y.slice(-3).map(y=>`${y[0]}: ${y[1]+y[2]}`).join(", ");
+  document.getElementById("fun2n").textContent=`Over the ${fmt(F.searched)} buildings we searched in the city's portal. The Health Department series stops in early 2023; the housing-code series restarts in 2024 (${last}; 2026 is year to date). Whether complaint casework moved to another system is an open question for the city.`;
+  const P=F.pen, parts=[["Paid as billed",P.paid,"--t-st"],["Replaced by a negotiated penalty",P.neg,"--t-tl"],["Still open (active, judgment, collections, levy)",P.open,"--t-hr"],["Written off as uncollectable",P.woff,"--t-ia"],["Marked no further action",P.nfa,"--t-rc"],["Other (cancelled etc.)",P.other||0,"--rc-none"]];
+  document.getElementById("fun3").innerHTML=`<div class="fstack">${parts.map(([l,v,c])=>`<span title="${escH(l)}: ${usd(v)}" style="width:${(100*v/P.total).toFixed(2)}%;background:var(${c})"></span>`).join("")}</div>`
+    + parts.map(([l,v,c])=>`<div class="frow"><span class="flab"><span class="nbsw" style="background:var(${c})"></span> ${escH(l)}</span><span class="fn num">${usd(v)}</span><span class="fn num">${Math.round(100*v/P.total)}%</span></div>`).join("");
+  document.getElementById("fun3n").textContent=`${usd(P.total)} in violation and obstruction penalties billed on the ${fmt(P.regs)} penalized registrations whose state pages we pulled. Negotiated penalties replacing ${usd(P.neg)} have brought in ${usd(P.neg_paid)} so far. Paid in all, counting partial payments on open bills and negotiated settlements: ${usd(P.paid_all)} (${Math.round(100*P.paid_all/P.total)}%).`;
+  document.getElementById("fun4").innerHTML=bars(F.st,Math.max(...F.st.map(x=>x[1])),"--t-ia");
+})(); }catch(e){ console.error("funnel tab:", e); }
+
+document.getElementById("bdW").onclick=()=>setBound("w");
+document.getElementById("bdN").onclick=()=>setBound("n");
+document.getElementById("bdP").onclick=()=>setPlans(!PLANS_ON);
+setPlans(PLANS_ON);
+document.getElementById("bdS").onclick=()=>setStreets(!STREETS_ON);
+setStreets(STREETS_ON);
+boundHooks.push(()=>{ if(typeof render==="function") render(); });
+const TABS = ["rep","dash","rc","sale","fun"], drawn = {};
+function show(t){
+  TABS.forEach(k=>{document.getElementById("tb-"+k).setAttribute("aria-selected",String(k===t));
+    document.getElementById("tab-"+k).hidden = k!==t;});
+  if (t==="rep") drawDots();
+  if (t==="rc") rcMap.redraw();
+  if (t==="dash") pfMap.redraw();
+  if (t==="sale") saleMap.redraw();
+  try{ localStorage.setItem("jc_tab",t); }catch(_){}
+}
+TABS.forEach((k,i)=>{const b=document.getElementById("tb-"+k);
+  b.addEventListener("click",()=>show(k));
+  b.addEventListener("keydown",e=>{ if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const n=TABS[(i+(e.key==="ArrowRight"?1:TABS.length-1))%TABS.length];
+    show(n); document.getElementById("tb-"+n).focus();}});});
+
+// ---------- mini map (same projection and ward shapes as the reports map)
+function MiniMap(svgEl, opts){
+  let v = {...home}, items = [], sel = null;
+  const g1=document.createElementNS(NS,"g"), gA=document.createElementNS(NS,"g"), g2=document.createElementNS(NS,"g"), g3=document.createElementNS(NS,"g");
+  const gNb=document.createElementNS(NS,"g"), gPl=document.createElementNS(NS,"g"), gSt=document.createElementNS(NS,"g"), gEd=document.createElementNS(NS,"g"); svgEl.append(g1,gNb,gSt,gEd,gPl,gA,g2,g3); let areas=null;
+  svgEl.classList.add("bnd","bnd-"+BOUND); if(PLANS_ON) svgEl.classList.add("pl-on"); if(STREETS_ON) svgEl.classList.add("st-on"); svgEl.setAttribute("preserveAspectRatio","xMidYMid meet");
+  const labels=[];
+  for (const [k,w] of Object.entries(wards)){
+    const ring=w.pts.map(([x,y])=>[px(x),py(y)]);
+    const p=document.createElementNS(NS,"path"); p.setAttribute("class","ward");
+    p.setAttribute("d","M"+ring.map(q=>q[0].toFixed(1)+","+q[1].toFixed(1)).join("L")+"Z"); g1.append(p);
+    let [cx,cy]=centroid(ring); if(k==="A"){cx=px(-74.083);cy=py(40.695);}
+    const t=document.createElementNS(NS,"text"); t.setAttribute("class","wlabel"); t.textContent="Ward "+k;
+    t.setAttribute("x",cx); t.setAttribute("y",cy); g3.append(t); labels.push(t);
+  }
+  const nbLabs=addNbLayer(gNb,g3); addStreetLayer(gSt); addEdges([g1,gNb],gEd); addPlanLayer(gPl);
+  const ppu=()=>{ const w=svgEl.clientWidth, h=svgEl.clientHeight; return (w&&h) ? Math.min(w/v.w, h/v.h) : (w/v.w || 1); };
+  const setV=()=>svgEl.setAttribute("viewBox",`${v.x} ${v.y} ${v.w} ${v.h}`);
+  function draw(){
+    if(!svgEl.clientWidth) return;
+    const u=1/ppu(); g2.replaceChildren(); gA.replaceChildren();
+    if(areas){ for(const a of areas){ const p=document.createElementNS(NS,"path");
+        p.setAttribute("d",a.rings.map(r=>"M"+r.map(([x,y])=>px(x).toFixed(1)+","+py(y).toFixed(1)).join("L")+"Z").join(""));
+        p.setAttribute("class","nbh"+(a.thin?" thin":"")+(a.sel?" sel":"")); if(!a.thin) p.style.fillOpacity=a.op;
+        const tt=document.createElementNS(NS,"title"); tt.textContent=a.title; p.append(tt);
+        p.addEventListener("click",e=>{e.stopPropagation(); if(moved) return; a.onclick&&a.onclick();}); gA.append(p);}
+      labels.forEach(t=>t.setAttribute("font-size",(12*u).toFixed(2))); return; }
+    const maxN=Math.max(1,...items.map(opts.size)), frag=document.createDocumentFragment();
+    sorted.forEach((it,i)=>{
+      const c=document.createElementNS(NS,"circle");
+      c.setAttribute("cx",px(it.lng).toFixed(1)); c.setAttribute("cy",py(it.lat).toFixed(1));
+      {const lo=4*DS, hi=Math.max(lo,14*Math.sqrt(DS)); c.setAttribute("r",((lo+(hi-lo)*Math.sqrt(opts.size(it)/maxN))*u).toFixed(2));}
+      c.setAttribute("fill",opts.color(it));
+      c.setAttribute("class","dot"+(sel===it.k?" sel":"")+(opts.ring&&opts.ring(it)?" ask":""));
+      c.dataset.i=i; frag.append(c);
+    });
+    g2.append(frag);
+    labels.forEach(t=>t.setAttribute("font-size",(12*u).toFixed(2)));
+    nbLabs.forEach(t=>t.setAttribute("font-size",(9*u).toFixed(2)));
+  }
+  let sorted=[];
+  g2.addEventListener("mouseover",e=>{const c=e.target; if(c.tagName!=="circle"||c.firstChild) return;
+    const tt=document.createElementNS(NS,"title"); tt.textContent=opts.title(sorted[+c.dataset.i]); c.append(tt);});
+  g2.addEventListener("click",e=>{const c=e.target; if(c.tagName!=="circle") return; e.stopPropagation(); if(moved) return;
+    const it=sorted[+c.dataset.i]; if(sel===it.k){ sel=null; draw(); if(opts.clear) opts.clear(); return; }   // click the selected circle again to clear
+    sel=it.k; draw(); opts.select(it);});
+  function zoomAt(f,cx,cy){const nw=Math.min(home.w*1.2,Math.max(home.w/40,v.w*f)),r=nw/v.w;
+    v={x:cx-(cx-v.x)*r,y:cy-(cy-v.y)*r,w:nw,h:v.h*r}; setV(); draw();}
+  function toV(e){const b=svgEl.getBoundingClientRect(),s=Math.max(v.w/b.width,v.h/b.height);
+    return [v.x-(b.width*s-v.w)/2+(e.clientX-b.left)*s, v.y-(b.height*s-v.h)/2+(e.clientY-b.top)*s];}
+  svgEl.addEventListener("wheel",e=>{e.preventDefault();const [x,y]=toV(e);zoomAt(e.deltaY>0?1.2:1/1.2,x,y);},{passive:false});
+  let d=null, moved=false;
+  svgEl.addEventListener("pointerdown",e=>{d={x:e.clientX,y:e.clientY,v:{...v},id:e.pointerId}; moved=false;});
+  svgEl.addEventListener("pointermove",e=>{if(!d)return;const b=svgEl.getBoundingClientRect(),s=Math.max(v.w/b.width,v.h/b.height);
+    const dx=e.clientX-d.x,dy=e.clientY-d.y; if(!moved){if(Math.abs(dx)+Math.abs(dy)<=4)return; moved=true; svgEl.classList.add("dragging"); try{svgEl.setPointerCapture(d.id);}catch(_){}}
+    v={...v,x:d.v.x-dx*s,y:d.v.y-dy*s}; setV();});
+  const end=()=>{d=null; svgEl.classList.remove("dragging"); setTimeout(()=>{moved=false;},0);};
+  svgEl.addEventListener("pointerup",end); svgEl.addEventListener("pointercancel",end);
+  const wrap=svgEl.parentElement, mid=()=>[v.x+v.w/2,v.y+v.h/2];
+  wrap.querySelector('[data-z="in"]').onclick=()=>zoomAt(1/1.5,...mid());
+  wrap.querySelector('[data-z="out"]').onclick=()=>zoomAt(1.5,...mid());
+  wrap.querySelector('[data-z="reset"]').onclick=()=>{v={...home};setV();draw();};
+  window.addEventListener("resize",draw); REDRAW.push(draw); addDotButtons(wrap.querySelector(".zoom"));
+  setV();
+  return {set(list){items=list; sorted=[...list].sort((a,b)=>opts.size(b)-opts.size(a)); if(sel&&!list.some(i=>i.k===sel)) sel=null; draw();}, redraw:draw,
+          areas(a){areas=a; draw();}};
+}
+
+// ---------- Neighborhood view for the mini maps (rent control, sales)
+function NbhControl(prefix, map, detEl, measures){
+  const box=document.getElementById(prefix+"nb");
+  box.innerHTML=`<h2 style="margin-top:12px">View</h2><div class="seg" role="group" aria-label="Show buildings or neighborhoods">
+    <button class="pill" data-v="b" aria-pressed="true">Buildings</button><button class="pill" data-v="n" aria-pressed="false">Neighborhoods</button></div>
+    <div class="nbc" hidden><select aria-label="Neighborhood measure" style="width:100%;font:inherit;padding:4px;margin-top:6px">${measures.map((m,i)=>`<option value="${i}">${m.lab}</option>`).join("")}</select>
+    <p class="sub" style="font-size:12px;margin:6px 0 0"></p><div class="nbleg"></div></div>`;
+  const nbc=box.querySelector(".nbc"), selEl=box.querySelector("select");
+  let on=false, cur=[], selN=null;
+  const NB=(DATA.nbh||[]).map(n=>({...n,n:n.n.replace("Palus Hook","Paulus Hook")}));
+  function render(){ if(!on){map.areas(null); return;}
+    const m=measures[+selEl.value]; const by={}; cur.forEach(x=>{const h=x.h; if(!h) return; (by[h]=by[h]||[]).push(x);});
+    const rows=NB.map(n=>{const its=by[n.n]||[]; const v=m.val(its,n); return {...n,its,v,thin:m.thin?m.thin(its,n):false};});
+    const vs=rows.filter(r=>!r.thin&&r.v>0).map(r=>r.v).sort((a,b)=>a-b);
+    const bins=vs.length?[0.2,0.4,0.6,0.8].map(q=>vs[Math.min(vs.length-1,Math.floor(q*vs.length))]):[];
+    const OP=[0.12,0.3,0.48,0.68,0.9], f=m.fmt||(v=>Math.round(v).toLocaleString());
+    map.areas(rows.map(r=>({rings:r.rings,thin:r.thin,sel:selN===r.n,op:r.v>0?OP[bins.filter(b=>r.v>b).length]:0.04,
+      title:`${r.n} — ${m.lab}: ${r.thin?"too few to show":f(r.v)}`,onclick:()=>{selN=r.n; render(); detail(r,m,f);}})));
+    box.querySelector(".nbleg").innerHTML=bins.length?OP.map((o,i)=>`<span class="nbk"><span class="nbsw" style="opacity:${o}"></span>${i===0?"under "+f(bins[0]):i===4?f(bins[3])+"+":f(bins[i-1])+"–"+f(bins[i])}</span>`).join(""):"";
+    box.querySelector(".sub").textContent=m.note||"";}
+  function detail(r,m,f){ detEl.innerHTML=`<h2>Selected neighborhood</h2><p class="addr">${escH(r.n)}</p>
+    <p class="meta"><span class="num">${r.u.toLocaleString()}</span> homes on the tax list</p>${m.detail(r.its,r)}`; }
+  box.querySelectorAll(".pill").forEach(b=>b.onclick=()=>{on=b.dataset.v==="n"; box.querySelectorAll(".pill").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+    nbc.hidden=!on; if(!on){selN=null; detEl.innerHTML=`<h2>Selected building</h2><p class="empty">Select a circle.</p>`;} render();});
+  selEl.onchange=render;
+  return {update(list){cur=list; render();}};
+}
+
+// ---------- Top landlords
+const D = DATA.dash||[];
+const COLS = [["n","Landlord group",0],["dts","Distress tier",1],["l","Lots",1],["u","Homes",1],["pu","Proposed homes",1],["rct","Rent control (by building)",0],["r","Tenant reports",1],["ch","City complaints",1],["chr","per 100 homes",1],
+  ["cn","Notices / summonses",1],["vr","State violations per 10 homes",1],["ob","Unpaid state fines",1],["oj","Open judgments",1],["mg","Manager",0],
+  ["on","Owner names",1],["ot","Owner types",0],["tn","Top owner names",0],["ma","Top mailing addresses",0],["co","Care of",0],
+  ["ev","Evidence for the grouping",0],["nt","Notes",0],["sa","Sample addresses",0]];
+const TXT = new Set(["n","rct","mg","ot","tn","ma","co","ev","nt","sa"]);
+D.forEach(x=>{x.chr = x.chu ? 100*x.ch/x.chu : null; x.vrN = x.vr===""?null:+x.vr;});
+// "Leave out redevelopment-area buildings": each group's totals without its buildings in redevelopment plan areas (hx); groups left with no lots drop out
+const HLS = new Set(D.flatMap(x=>x.hl||[]));
+const DNH = D.map(x=>{const h=x.hx||[0,0,0,0,0,0,0,0,0], y={...x, l:x.l-h[0], u:x.u-h[1], r:x.r-h[2], ch:x.ch-h[3], chu:x.chu-h[4], cn:x.cn-h[5], ob:x.ob-h[6], oj:x.oj-h[7], pu:(x.pu||0)-(h[8]||0)};
+  y.cov = y.u ? Math.round(100*y.chu/y.u) : 0; y.chr = y.chu ? 100*y.ch/y.chu : null; return y;}).filter(y=>y.l>0);
+let DV = D;
+let sortK="u", sortD=-1;
+const head=document.getElementById("dhead");
+head.innerHTML = COLS.map(([k,l,r])=>`<th class="${r&&k!=="dts"?"r":""}" data-k="${k}" tabindex="0" scope="col">${l}</th>`).join("");
+head.querySelectorAll("th").forEach(th=>{const go=()=>{const k=th.dataset.k; sortD = sortK===k ? -sortD : (TXT.has(k)?1:-1); sortK=k; renderDash();};
+  th.addEventListener("click",go); th.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}});});
+// Landlord map: buildings of the groups in the table, colored by group (first 12 rows), gray for the rest
+const DL = DATA.dl||{}; let DBY = Object.fromEntries(D.map(x=>[x.id,x]));
+let PFC = {}, pfSel = null, pfList = [], pfOthers = false;
+const pfDet = document.getElementById("pfdet");
+const pfMap = MiniMap(document.getElementById("pfmap"),{
+  size:x=>Math.min(100,Math.max(1,x.u)),
+  color:x=>PFC[x.p]!=null?`var(--pf${PFC[x.p]})`:"var(--pfo)",
+  title:x=>`${x.a} — ${DBY[x.p].n} — ${fmtN(x.u)} homes${x.pp?` (+${fmtN(x.pp)} proposed)`:""}`,
+  select:x=>pfPick(x.p, x), clear:()=>pfPick(null)});
+function pfDetail(id, it){ const x=DBY[id]; if(!x){pfDet.innerHTML=`<h2>Selected group</h2><p class="empty">Select a circle or a row in the table.</p>`; return;}
+  const noh=document.getElementById("dnohr").checked;
+  const ls=(DL[id]||[]).filter(l=>!(noh&&HLS.has(l[3]))).slice().sort((a,b)=>(b[2]+(b[5]||0))-(a[2]+(a[5]||0)));
+  pfDet.innerHTML=`<h2>Selected group</h2><p class="addr">${PFC[id]!=null?`<span class="pfsw" style="background:var(--pf${PFC[id]})"></span>`:""}${escH(x.n)}</p>
+    <p class="meta"><span class="num">${fmtN(x.l)}</span> lots · <span class="num">${fmtN(x.u)}</span> homes · <span class="num">${fmtN(x.r||0)}</span> tenant reports</p>
+    ${it?`<p class="meta">Selected: ${escH(it.a)} (<span class="num">${fmtN(it.u)}</span> homes)</p>`:""}
+    <dl class="owner"><dt>Rent-control exemptions</dt><dd><span class="num">${D.find(g=>g.id===id).hr||0}%</span> of the group's homes${noh?" (left out here)":""}</dd>${x.pu?`<dt>Proposed homes</dt><dd><span class="num">${fmtN(x.pu)}</span> (not counted in homes)</dd>`:""}${x.mg?`<dt>Manager</dt><dd>${escH(x.mg)}</dd>`:""}${["above baseline","below baseline","within range"].includes(x.v)?`<dt>State violations</dt><dd><span class="num">${x.vr}</span> per 10 homes (${escH(x.v)})</dd>`:""}
+    ${x.chu?`<dt>City complaints</dt><dd><span class="num">${fmtN(x.ch)}</span> (${x.cov}% of homes searched)</dd>`:""}</dl>
+    <h2>Largest buildings</h2><div class="list">${ls.slice(0,8).map(l=>`<div class="item"><div class="top"><span>${escH(l[4])}</span><span class="num">${l[2]?fmtN(l[2]):""}${l[5]?`${l[2]?" + ":""}${fmtN(l[5])} proposed`:""}</span></div></div>`).join("")}</div>
+    <p style="margin:8px 0 0"><button class="pill" id="pfclr" aria-pressed="false">Show all groups</button></p>`;
+  document.getElementById("pfclr").onclick=()=>pfPick(null);}
+function pfPick(id, it){ pfSel=id; renderDash(); pfDetail(id, it); }
+function drawPf(L){
+  PFC={}; L.slice(0,12).forEach((x,i)=>PFC[x.id]=i);
+  if(pfSel&&!PFC.hasOwnProperty(pfSel)&&L.some(x=>x.id===pfSel)) PFC[pfSel]=0;
+  const noh=document.getElementById("dnohr").checked;
+  pfList=[]; for(const x of L){ for(const l of (DL[x.id]||[])) if(l[2]>0&&!(noh&&HLS.has(l[3]))) pfList.push({k:l[3],lat:l[0],lng:l[1],u:l[2],a:l[4],p:x.id,pp:l[5]||0}); }
+  pfMap.set(pfSel?pfList.filter(x=>x.p===pfSel):pfOthers?pfList:pfList.filter(x=>PFC[x.p]!=null));
+  const n=L.length;
+  document.getElementById("pfleg").innerHTML = L.slice(0,12).map(x=>`<button class="pfk" data-id="${escH(x.id)}" aria-pressed="${pfSel===x.id}"><span class="pfsw" style="background:var(--pf${PFC[x.id]})"></span>${escH(x.n.length>34?x.n.slice(0,33)+"…":x.n)}<span class="ct num">${fmtN(x.u)}</span></button>`).join("")
+    + (n>12?`<label class="chk" style="font-size:12.5px;color:var(--pfo)"><input type="checkbox" id="pfoth"${pfOthers?" checked":""}><span class="sw"></span><span class="lab" style="color:var(--ink)">${n-12} other groups</span></label>`:"");
+  const oth=document.getElementById("pfoth"); if(oth) oth.onchange=()=>{pfOthers=oth.checked; renderDash();};
+  document.querySelectorAll("#pfleg .pfk").forEach(b=>b.onclick=()=>pfPick(pfSel===b.dataset.id?null:b.dataset.id));
+}
+const dtCell=x=>x.dts?`<span class="sub" style="font-size:12px" title="${escH(x.dtd)}">${5-x.dts} · ${escH(x.dt)}</span>`:"—";
+function val(x,k){ if(k==="chr") return x.chr==null?-1:x.chr; if(k==="vr") return x.vrN==null?-1:x.vrN; return x[k]; }
+function renderDash(){
+  const q=document.getElementById("dq").value.trim().toLowerCase(), f=document.getElementById("dv").value,
+        hmin=+document.getElementById("dh").value||0, nohr=document.getElementById("dnohr").checked;
+  DV = nohr ? DNH : D; DBY = Object.fromEntries(DV.map(x=>[x.id,x]));
+  let L=DV.filter(x=>(x.u||0)>=hmin && (!q||[x.n,x.mg,x.tn,x.ma,x.co,x.sa].join(" ").toLowerCase().includes(q)) && (!f || (f==="rated" ? ["above baseline","below baseline","within range"].includes(x.v) : x.v===f)));
+  L.sort((a,b)=>{const A=val(a,sortK),B=val(b,sortK); return (typeof A==="string"? A.localeCompare(B) : A-B)*sortD;});
+  head.querySelectorAll("th").forEach(th=>th.dataset.k===sortK? th.setAttribute("aria-sort",sortD>0?"ascending":"descending") : th.removeAttribute("aria-sort"));
+  document.getElementById("dcount").textContent = `${L.length} of ${DV.length} groups`+(nohr?` · ${HLS.size} market-rate buildings left out: confirmed exemptions, redevelopment-area buildings and buildings of 25+ homes our research finds likely not eligible; subsidized and income-restricted buildings stay (${D.length-DNH.length} groups had only such buildings)`:"");
+  drawPf(L); _dashL=L;
+  document.getElementById("dbody").innerHTML = L.slice(0,400).map(x=>{
+    const vt = x.v==="above baseline"||x.v==="below baseline"||x.v==="within range"
+      ? `<span class="num">${x.vr}</span> <span class="verd ${x.v.split(" ")[0]}">${x.v==="within range"?"within range":x.v.replace(" baseline","")}</span><br><span class="sub" style="font-size:11px">${x.vb} buildings · range ${x.vlo}–${x.vhi}</span>`
+      : `<span class="sub">${x.vb?`too few (${x.vb})`:"—"}</span>`;
+    return `<tr data-id="${escH(x.id)}"${pfSel===x.id?' class="pick"':""}><td>${PFC[x.id]!=null?`<span class="pfsw" style="background:var(--pf${PFC[x.id]})"></span>`:""}${escH(x.n)}${x.c.startsWith("medium")?` <span class="conf">medium</span>`:""}</td><td>${dtCell(x)}</td><td class="r num">${fmtN(x.l)}</td><td class="r num">${fmtN(x.u)}</td><td class="r num">${x.pu?fmtN(x.pu):"—"}</td><td class="tx">${escH(x.rct)||"—"}</td>
+      <td class="r num">${x.r?fmtN(x.r):"—"}</td>
+      <td class="r num">${x.chu?fmtN(x.ch):"—"}${x.chu?`<br><span class="sub" style="font-size:11px">${x.cov}% of homes searched</span>`:""}</td>
+      <td class="r num">${x.chr==null?"—":x.chr.toFixed(1)}</td><td class="r num">${x.cn||"—"}</td>
+      <td class="r">${vt}</td><td class="r num">${money(x.ob)}</td><td class="r num">${x.oj||"—"}</td><td>${escH(x.mg)||"—"}</td>
+      <td class="r num">${x.on||"—"}</td><td class="tx">${escH(x.ot)||"—"}</td><td class="tx">${escH(x.tn)||"—"}</td>
+      <td class="tx">${escH(x.ma)||"—"}</td><td class="tx">${escH(x.co)||"—"}</td><td class="tx">${escH(x.ev)||"—"}</td>
+      <td class="tx">${escH(x.nt)||"—"}</td><td class="tx">${escH(x.sa)||"—"}</td></tr>`;}).join("")
+    + (L.length>400?`<tr><td colspan="22" class="sub">Showing 400 of ${L.length}; search or sort to see others.</td></tr>`:"");
+}
+document.getElementById("dbody").addEventListener("click",e=>{const tr=e.target.closest("tr[data-id]"); if(!tr) return;
+  pfPick(pfSel===tr.dataset.id?null:tr.dataset.id);});
+document.getElementById("dq").addEventListener("input",renderDash);
+document.getElementById("dv").addEventListener("change",renderDash);
+document.getElementById("dh").addEventListener("change",renderDash);
+document.getElementById("dnohr").addEventListener("change",()=>{pfSel=null; pfDetail(null); renderDash();});
+renderDash();
+
+// ---------- Rent control
+const RC = (DATA.rcm||[]).map(x=>({...x, cat: x.s==="yes"?"yes":x.s==="no"?(x.fc?"nof":"no"):x.s?"unk":"none"}));   // condos: individually owned ones are off the tab; unclear ones are ordinary unclear
+const RCN = {yes:"Likely eligible",nof:"Exempt: exemption filed and confirmed",no:"Likely not eligible, other reasons",unk:"Unclear",cnd:"Unclear: condominium, possibly one owner renting units",cndi:"Not covered: individually owned condominium units",none:"Not checked; a tenant asked"};
+const RCL = {city:"On the city's rent-control list",yes:"Our research: likely eligible",nof:"Exempt: exemption filed and confirmed",no:"Likely not eligible, other reasons",unk:"Our research: unclear",cnd:"Condo, possibly rented by one owner: unclear",cndi:"Condo, units individually owned: not covered",none:"Not checked; a tenant asked"};
+const rcOn = new Set(["city","yes","nof","no","unk","cnd","cndi","none"]);
+const isOpen = x => x.cat==="unk" || x.cat==="none";
+const clOf = x => x.cl.startsWith("on city list")?"on":x.cl?"off":"nc";
+const CLN = {on:"On the city's list", off:"Not on the city's list", nc:"Not compared"};
+const disagree = x => (clOf(x)==="on"&&(x.cat==="no"||x.cat==="nof"))||(clOf(x)==="off"&&x.cat==="yes");
+RC.forEach(x=>{x.d = clOf(x)==="on" ? "city" : x.cat;});   // the city's list is definitive
+document.getElementById("rcleg").innerHTML = Object.entries(RCL).map(([k,l])=>{const n=RC.filter(x=>x.d===k).length; if(!n) return "";
+  return `<label class="chk"><input type="checkbox" data-c="${k}" checked><span class="sw" style="color:var(--rc-${k})"></span><span class="lab">${l}</span><span class="ct num">${n}</span></label>`;}).join("")
+  + `<label class="chk" style="margin-top:4px"><input type="checkbox" id="rcta"><span class="ring"></span><span class="lab">Only buildings a tenant asked about</span><span class="ct num">${RC.filter(x=>x.qn).length}</span></label>`;
+const rcDet=document.getElementById("rcdet");
+const rcMap = MiniMap(document.getElementById("rcmap"),{
+  size:x=>Math.min(100,Math.max(1,x.u)), color:x=>`var(--rc-${x.d})`, ring:x=>x.qn>0,
+  title:x=>`${x.a} — city list: ${CLN[clOf(x)].replace("On the city's list","on").replace("Not on the city's list","not on").toLowerCase()} — our research: ${RCN[x.cat]}${x.qn?` — ${x.qn} tenant question${x.qn>1?"s":""}`:""}`,
+  clear:()=>{rcDet.innerHTML=`<h2>Selected building</h2><p class="empty">Select a circle.</p>`;},
+  select:x=>{rcDet.innerHTML=`<h2>Selected building</h2><p class="addr">${escH(x.a)}</p><p class="meta">Ward ${escH(x.w||"—")} · lot <span class="num">${escH(x.k)}</span> · <span class="num">${fmtN(x.u)}</span> homes</p>
+    <dl class="owner"><dt>City's list</dt><dd>${clOf(x)==="on"?(x.cl.includes("mistyped")?"Listed, under a mistyped block / lot":"Listed"):clOf(x)==="off"?"Not listed":"Not compared"}${disagree(x)?` <span class="conf low">our research disagrees</span>`:""}</dd>
+    <dt>Our research</dt><dd>${RCN[x.cat]}${x.cf?` <span class="conf${x.cf==="low"?" low":""}">${escH(x.cf)}</span>`:""}${x.why?`<br><span style="color:var(--muted)">${escH(x.why)}</span>`:""}</dd>
+    ${x.fl?`<dt>Exemption filing</dt><dd>The city's records list an exemption filing for this building (filed as ${escH(x.fl)}), from its 1987–2022 filings released under a 2022 public-records request. ${x.fr==="city"?"The city lists this building as rent-controlled, and we treat its list as definitive, so the filing doesn't change its status.":x.fr==="max"?`We count it as exempt until <span class="num">${escH(x.exe||"")}</span> at most: the exemption runs 30 years from the certificate of occupancy, or less if the first mortgage is paid off sooner, and only if the claim was filed on time, which we haven't checked.`:x.fr==="perm"?"It is exempt on other grounds with no end year (a redevelopment-area building with 25+ homes, or a conversion), so the filing doesn't change anything.":x.fr==="no"?"It is counted as not eligible on other grounds.":x.fr==="unread"?"The filing hasn't been read yet, so we count the building as likely eligible until it shows otherwise.":"Thirty years after construction have passed, or the year built is unknown, so the filing doesn't change its status."}</dd>`:""}
+    ${x.ex?`<dt>Exemption</dt><dd>${escH(x.ex)}${x.exe?` (to <span class="num">${escH(x.exe)}</span>)`:""}</dd>`:""}
+    <dt>Owner</dt><dd>${escH(x.o)}</dd>${x.pf?`<dt>Landlord</dt><dd>${escH(x.pf)}</dd>`:""}${x.oe?`<dt>Ownership evidence</dt><dd>${escH({"confirmed":"Confirmed","shared loans":"Strong: shared loans","officers":"Likely: officers on state filings","billing only":"Unconfirmed: billing address only"}[x.oe]||x.oe)}<br><span style="color:var(--muted)">${escH(x.oed||"")}</span></dd>`:""}</dl>
+    ${x.qn?`<h2>Tenant questions (${x.qn})</h2><div class="list">${x.q.map(q=>`<div class="item"><div class="top"><span class="num">${q[0]}</span></div><p>${escH(q[1])}</p><a href="https://seeclickfix.com/issues/${q[2]}" target="_blank" rel="noopener">Open report #${q[2]}</a></div>`).join("")}</div>`:""}`;}
+});
+const _rcNbUnused = 0 && NbhControl("rc", rcMap, rcDet, [
+  {lab:"Rent-controlled homes found (city list + our research)", val:its=>its.filter(x=>x.d==="city"||x.d==="yes").reduce((a,x)=>a+x.u,0),
+   note:"Homes in buildings shown with the filters above that are on the city's list or that our research finds likely eligible. Only buildings checked so far count.",
+   detail:its=>`<dl class="owner">${Object.entries(RCL).map(([k,l])=>{const b=its.filter(x=>x.d===k);return b.length?`<dt>${l}</dt><dd><span class="num">${b.length}</span> buildings, <span class="num">${b.reduce((a,x)=>a+x.u,0).toLocaleString()}</span> homes</dd>`:"";}).join("")}</dl>`},
+  {lab:"Buildings shown (filters above)", val:its=>its.length, note:"Count of buildings that match the filters above.",
+   detail:its=>`<p class="meta"><span class="num">${its.length}</span> buildings match the filters</p>`},
+  {lab:"Open questions (unclear or not checked)", val:its=>its.filter(isOpen).length, note:"Buildings marked unclear, or asked about by a tenant and not yet checked.",
+   detail:its=>`<p class="meta"><span class="num">${its.filter(isOpen).length}</span> open questions</p>`}]);
+function renderRC(){
+  const L=RC.filter(x=>rcOn.has(x.d)&&(!document.getElementById("rcta").checked||x.qn>0)&&(!rcPf||x.p===rcPf)); rcMap.set(L); _rcL=L;}
+document.getElementById("rcta").addEventListener("change",renderRC);
+document.querySelectorAll("#rcleg input[data-c]").forEach(i=>i.addEventListener("change",()=>{i.checked?rcOn.add(i.dataset.c):rcOn.delete(i.dataset.c);renderRC();}));
+// Rent control by landlord group (groups from the Top landlords table)
+let rcPf = null;
+const RG = D.map(g=>{const b=RC.filter(x=>x.p===g.id), h=k=>b.filter(x=>x.d===k).reduce((a,x)=>a+x.u,0), c=k=>b.filter(x=>x.d===k).length;
+  const ck=b.reduce((a,x)=>a+x.u,0), cov=h("city")+h("yes");
+  return {id:g.id,n:g.n,dts:g.dts,dt:g.dt,dtd:g.dtd,u:g.u,b:b.length,ck,city:h("city"),cityB:c("city"),yes:h("yes"),yesB:c("yes"),no:h("no")+h("cndi"),noB:c("no")+c("cndi"),
+          nof:h("nof"),nofB:c("nof"),unk:h("unk")+h("cnd")+h("none"),unkB:c("unk")+c("cnd")+c("none"),sh:ck?100*cov/ck:-1,q:b.reduce((a,x)=>a+(x.qn||0),0)};});
+const RCOLS=[["n","Landlord group",0],["dts","Distress tier",1],["u","Homes (all)",1],["b","Buildings checked",1],["ck","Homes checked",1],["city","On the city's list",1],
+  ["yes","Likely eligible",1],["nof","Exempt: filed and confirmed",1],["no","Not eligible, other reasons",1],["unk","Unclear",1],["sh","Eligible share of checked homes",1],["q","Tenant questions",1]];
+let rsK="ck", rsD=-1;
+const rhead=document.getElementById("rhead");
+rhead.innerHTML=RCOLS.map(([k,l,r])=>`<th class="${r&&k!=="dts"?"r":""}" data-k="${k}" tabindex="0" scope="col">${l}</th>`).join("");
+rhead.querySelectorAll("th").forEach(th=>{const go=()=>{const k=th.dataset.k; rsD=rsK===k?-rsD:(k==="n"?1:-1); rsK=k; renderRG();};
+  th.addEventListener("click",go); th.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}});});
+const hb=(h,b)=>h||b?`<span class="num">${fmtN(h)}</span><br><span class="sub" style="font-size:11px">${fmtN(b)} bldg${b===1?"":"s"}</span>`:"—";
+function renderRG(){const q=document.getElementById("rq").value.trim().toLowerCase(), hm=+document.getElementById("rh").value||0, only=document.getElementById("rchk").checked;
+  const L=RG.filter(x=>x.u>=hm&&(!only||x.b)&&(!q||x.n.toLowerCase().includes(q)));
+  L.sort((a,b)=>{const A=a[rsK],B=b[rsK]; return (typeof A==="string"?A.localeCompare(B):A-B)*rsD;});
+  rhead.querySelectorAll("th").forEach(th=>th.dataset.k===rsK?th.setAttribute("aria-sort",rsD>0?"ascending":"descending"):th.removeAttribute("aria-sort"));
+  document.getElementById("rcount").textContent=`${L.length} of ${RG.length} groups`; _rgL=L;
+  document.getElementById("rbody").innerHTML=L.slice(0,400).map(x=>`<tr data-id="${escH(x.id)}"${rcPf===x.id?' class="pick"':""}><td>${escH(x.n)}</td><td>${dtCell(x)}</td>
+    <td class="r num">${fmtN(x.u)}</td><td class="r num">${x.b||"—"}</td><td class="r num">${x.ck?fmtN(x.ck):"—"}</td>
+    <td class="r">${hb(x.city,x.cityB)}</td><td class="r">${hb(x.yes,x.yesB)}</td><td class="r">${hb(x.nof,x.nofB)}</td><td class="r">${hb(x.no,x.noB)}</td><td class="r">${hb(x.unk,x.unkB)}</td>
+    <td class="r num">${x.sh<0?"—":Math.round(x.sh)+"%"}</td><td class="r num">${x.q||"—"}</td></tr>`).join("")
+    +(L.length>400?`<tr><td colspan="11" class="sub">Showing 400 of ${L.length}; search or sort to see others.</td></tr>`:"");
+  const g=RG.find(x=>x.id===rcPf);
+  document.getElementById("rchip").innerHTML=g?`<span class="chip">Map: ${escH(g.n.length>40?g.n.slice(0,39)+"…":g.n)} <button aria-label="Show all buildings" id="rcclr">×</button></span>`:"";
+  if(g) document.getElementById("rcclr").onclick=()=>{rcPf=null; renderRG(); renderRC();};}
+document.getElementById("rbody").addEventListener("click",e=>{const tr=e.target.closest("tr[data-id]"); if(!tr) return;
+  rcPf=rcPf===tr.dataset.id?null:tr.dataset.id; renderRG(); renderRC();});
+["rq","rh","rchk"].forEach(id=>document.getElementById(id).addEventListener(id==="rq"?"input":"change",renderRG));
+renderRC(); renderRG();
+
+// ---------- Sales under $1,000
+const SL = DATA.sales||[];
+const CODE = [["Nominal consideration ($100 or less)","Nominal price ($100 or less)","--t-tl"],["Doubtful title, incl. quitclaim deed","Quitclaim / doubtful title","--t-ia"],
+  ["Fiduciary sale (executor, trustee, guardian)","Executor or trustee","--t-st"],["Transfer of convenience (e.g. title correction)","Transfer of convenience","--t-rc"],
+  ["Corporation and its stockholder/affiliate","Company to its owner or affiliate","--t-hr"]];
+const codeName = c => (CODE.find(x=>x[0]===c)||[c,"Other recorded reason","--rc-none"]);
+const codesOn = new Set([...CODE.map(x=>x[1]),"Other recorded reason"]), typesOn = new Set(["whole lot","condo unit"]);
+const cnt={}; SL.forEach(b=>b.s.forEach(s=>{const n=codeName(s[2])[1]; cnt[n]=(cnt[n]||0)+1;}));
+document.getElementById("salecodes").innerHTML=[...CODE.map(x=>[x[1],x[2]]),["Other recorded reason","--rc-none"]].map(([n,c])=>
+  `<label class="chk" style="color:var(${c})"><input type="checkbox" data-n="${escH(n)}" checked><span class="sw"></span><span class="lab" style="color:var(--ink)">${escH(n)}</span><span class="ct num">${cnt[n]||0}</span></label>`).join("");
+document.getElementById("saletypes").innerHTML=["whole lot","condo unit"].map(t=>`<button class="pill" aria-pressed="true" data-t="${t}">${t==="whole lot"?"Whole building":"Condo unit"}</button>`).join("");
+const sDet=document.getElementById("saledet");
+// A condo unit is its own property: sales of different units in one building are not repeat sales, and a condo
+// building's unit sales are not sales of the building. Circle size = most sales on any one property.
+const propKey = s => s[3]==="condo unit" ? "u:"+(s[5]||s[0]) : "lot";
+const propCounts = vs => {const c={}; vs.forEach(s=>{const k=propKey(s); c[k]=(c[k]||0)+1;}); return c;};
+function saleSummary(b){const c=propCounts(b.vs), whole=b.vs.filter(s=>s[3]==="whole lot").length,
+  units=Object.keys(c).filter(k=>k.startsWith("u:")).length, unitSales=b.vs.length-whole;
+  return [whole?`${whole} whole-building sale${whole>1?"s":""}`:"", unitSales?`${unitSales} condo-unit sale${unitSales>1?"s":""} on ${units} separate unit${units>1?"s":""}`:""].filter(Boolean).join("; ");}
+function visSales(b){return b.s.filter(s=>codesOn.has(codeName(s[2])[1])&&typesOn.has(s[3]));}
+const saleMap = MiniMap(document.getElementById("salemap"),{
+  size:b=>Math.max(...Object.values(propCounts(b.vs))), color:b=>{const c={};b.vs.forEach(s=>{const k=codeName(s[2]);c[k[2]]=(c[k[2]]||0)+1;}); return `var(${Object.entries(c).sort((a,b)=>b[1]-a[1])[0][0]})`;},
+  title:b=>`${b.a} — ${saleSummary(b)}`,
+  clear:()=>{sDet.innerHTML=`<h2>Selected building</h2><p class="empty">Select a circle.</p>`;},
+  select:b=>{sDet.innerHTML=`<h2>Selected building</h2><p class="addr">${escH(b.a)}</p><p class="meta">Ward ${escH(b.w||"—")} · lot <span class="num">${escH(b.k)}</span> · <span class="num">${fmtN(b.u)}</span> homes</p>
+    <dl class="owner"><dt>Owner now</dt><dd>${escH(b.o)}</dd>${b.pf?`<dt>Landlord</dt><dd>${escH(b.pf)}</dd>`:""}</dl>
+    <p class="meta">${escH(saleSummary(b))}</p>
+    <div class="list">${(()=>{const c=propCounts(b.vs); return [...b.vs].sort((x,y)=>(c[propKey(y)]-c[propKey(x)])||propKey(x).localeCompare(propKey(y))||y[0].localeCompare(x[0])).map(s=>`<div class="item"><div class="top"><span><span class="num">${escH(s[0])}</span> · $<span class="num">${fmtN(s[1])}</span></span><span class="st">${s[3]==="whole lot"?"whole building":`condo unit${s[5]?` ${escH(s[5])}`:""}`}${c[propKey(s)]>1?` · sold this way ${c[propKey(s)]}×`:""}</span></div>
+      <p>${escH(codeName(s[2])[1])}${s[4]?` · buyer: ${escH(s[4])}`:""}</p></div>`).join("")})()}</div>`;}
+});
+function repeatSales(vs){const c=propCounts(vs); return vs.filter(s=>c[propKey(s)]>=2);}
+const _saleNbUnused = 0 && NbhControl("sale", saleMap, sDet, [
+  {lab:"Sales under $1,000 (filters above)", val:its=>its.reduce((a,b)=>a+b.vs.length,0), note:"Sales matching the filters above, on lots with 3+ homes. Condo units count separately.",
+   detail:its=>{const s=its.reduce((a,b)=>a+b.vs.length,0), p=its.reduce((a,b)=>a+Object.keys(propCounts(b.vs)).length,0);
+     return `<p class="meta"><span class="num">${s}</span> sales on <span class="num">${p}</span> properties in <span class="num">${its.length}</span> buildings</p>`;}},
+  {lab:"Properties sold this way 2+ times", val:its=>its.reduce((a,b)=>a+Object.values(propCounts(b.vs)).filter(v=>v>=2).length,0),
+   note:"A property is a whole building or one condo unit.", detail:its=>`<p class="meta"><span class="num">${its.reduce((a,b)=>a+Object.values(propCounts(b.vs)).filter(v=>v>=2).length,0)}</span> properties sold this way 2+ times</p>`},
+  {lab:"Whole-building sales only", val:its=>its.reduce((a,b)=>a+b.vs.filter(s=>s[3]==="whole lot").length,0), note:"Sales of an entire lot (not condo units).",
+   detail:its=>`<p class="meta"><span class="num">${its.reduce((a,b)=>a+b.vs.filter(s=>s[3]==="whole lot").length,0)}</span> whole-building sales</p>`}]);
+// Sales list: one row per sale, following the filters above; click a header to sort.
+const SCOLS=[["d","Date",0],["a","Address",0],["h","Neighborhood",0],["p","Price",1],["c","Reason on the deed",0],["t","Sold as",0],["b","Buyer",0],["o","Owner now",0],["u","Homes",1]];
+let ssK="d", ssD=-1, ssAll=false;
+const shead=document.getElementById("shead");
+shead.innerHTML=SCOLS.map(([k,l,r])=>`<th class="${r?"r":""}" data-k="${k}" tabindex="0" scope="col">${l}</th>`).join("");
+shead.querySelectorAll("th").forEach(th=>{const go=()=>{const k=th.dataset.k; ssD=ssK===k?-ssD:(k==="d"||k==="p"||k==="u"?-1:1); ssK=k; renderSaleTbl();};
+  th.addEventListener("click",go); th.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}});});
+document.getElementById("stblmore").addEventListener("click",()=>{ssAll=true; renderSaleTbl();});
+function renderSaleTbl(){
+  const rows=_saleL.flatMap(b=>b.vs.map(s=>({d:s[0],a:b.a,h:b.h||"",p:+s[1]||0,c:codeName(s[2])[1],t:s[3]==="condo unit"?"Condo unit"+(s[5]?" "+s[5]:""):"Whole building",b:s[4]||"",o:b.o||"",u:b.u||0})));
+  const num=ssK==="p"||ssK==="u";
+  rows.sort((x,y)=>(num?(x[ssK]-y[ssK]):String(x[ssK]).localeCompare(String(y[ssK])))*ssD||y.d.localeCompare(x.d));
+  const cap=ssAll?rows.length:200, show=rows.slice(0,cap);
+  shead.querySelectorAll("th").forEach(th=>th.dataset.k===ssK?th.setAttribute("aria-sort",ssD>0?"ascending":"descending"):th.removeAttribute("aria-sort"));
+  document.getElementById("sbody").innerHTML=show.map(r=>`<tr><td class="num">${escH(r.d)}</td><td>${escH(r.a)}</td><td>${escH(r.h)}</td><td class="r num">$${r.p.toLocaleString()}</td><td>${escH(r.c)}</td><td>${escH(r.t)}</td><td>${escH(r.b)}</td><td>${escH(r.o)}</td><td class="r num">${fmtN(r.u)}</td></tr>`).join("");
+  document.getElementById("stblnote").textContent=rows.length?`${rows.length.toLocaleString()} sales (the filters above apply). Click a column heading to sort.`:"No sales match the filters above.";
+  const more=document.getElementById("stblmore"); more.hidden=ssAll||rows.length<=cap; more.textContent=`Show all ${rows.length.toLocaleString()}`;
+}
+function renderSales(){const multi=document.getElementById("salemulti").checked;
+  const L=SL.map(b=>{const vs=visSales(b); return {...b,vs:multi?repeatSales(vs):vs};}).filter(b=>b.vs.length);
+  const props=L.reduce((a,b)=>a+Object.keys(propCounts(b.vs)).length,0);
+  document.getElementById("salecount").textContent=`${L.reduce((a,b)=>a+b.vs.length,0).toLocaleString()} sales on ${props.toLocaleString()} properties in ${L.length.toLocaleString()} buildings (each condo unit is its own property; circle size = most sales on one property)`;
+  saleMap.set(L); _saleL=L; renderSaleTbl();}
+document.querySelectorAll("#salecodes input").forEach(i=>i.addEventListener("change",()=>{i.checked?codesOn.add(i.dataset.n):codesOn.delete(i.dataset.n);renderSales();}));
+document.querySelectorAll("#saletypes .pill").forEach(b=>b.addEventListener("click",()=>{const on=b.getAttribute("aria-pressed")==="true";
+  b.setAttribute("aria-pressed",String(!on)); on?typesOn.delete(b.dataset.t):typesOn.add(b.dataset.t); renderSales();}));
+document.getElementById("salemulti").addEventListener("change",renderSales);
+renderSales();
+
+let start="rep"; try{ const t=localStorage.getItem("jc_tab"); if(TABS.includes(t)) start=t; }catch(_){}
+show(start);
+setBound(BOUND);
+// CSV downloads for the Top landlords, Rent control and Sales tabs (the rows currently shown, as filtered and sorted).
+// Saved through the artifact's downloads capability; where that is unavailable (e.g. viewers not logged in), a plain browser download plus a copyable text box.
+function _csv(head, rows){ const e=v=>{v=v==null?"":String(v); return /[",\n\r]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;};
+  return "\ufeff"+[head,...rows].map(r=>r.map(e).join(",")).join("\r\n"); }
+function _fallback(fn, txt){
+  // Logged-out viewers get no downloads capability: try a plain browser download, and if the page
+  // is not allowed to download, show the CSV in a box to copy.
+  try{ const u=URL.createObjectURL(new Blob([txt],{type:"text/csv;charset=utf-8"})); const a=document.createElement("a");
+    a.href=u; a.download=fn; a.style.display="none"; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(u),60000); }catch(_){}
+  let m=document.getElementById("csvbox"); if(!m){ m=document.createElement("div"); m.id="csvbox";
+    m.style.cssText="position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px";
+    m.innerHTML='<div style="background:var(--surface);color:var(--ink);max-width:820px;width:100%;border-radius:8px;padding:14px;box-shadow:0 6px 30px rgba(0,0,0,.3)">'+
+      '<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:8px"><b id="csvt"></b><span>'+
+      '<button id="csvc" type="button">Copy</button> <button id="csvx" type="button">Close</button></span></div>'+
+      '<div style="font-size:12px;margin-bottom:6px">If the file did not download, copy this text and paste it into a spreadsheet or a .csv file.</div>'+
+      '<textarea id="csva" readonly style="width:100%;height:50vh;font:12px monospace;box-sizing:border-box"></textarea></div>';
+    document.body.appendChild(m);
+    m.addEventListener("click",e=>{ if(e.target===m) m.style.display="none"; });
+    m.querySelector("#csvx").onclick=()=>{ m.style.display="none"; };
+    m.querySelector("#csvc").onclick=async()=>{ const t=m.querySelector("#csva"); t.select();
+      try{ await navigator.clipboard.writeText(t.value); }catch(_){ try{ document.execCommand("copy"); }catch(__){} }
+      const b=m.querySelector("#csvc"); b.textContent="Copied"; setTimeout(()=>b.textContent="Copy",2000); }; }
+  m.querySelector("#csvt").textContent=fn; m.querySelector("#csva").value=txt.replace(/^\ufeff/,""); m.style.display="flex"; }
+async function _save(btn, name, head, rows){
+  if(!rows.length) return; const d=new Date().toISOString().slice(0,10), fn=`${name}_${d}.csv`, txt=_csv(head,rows);
+  if(!_DL){ _fallback(fn,txt); return; }
+  try{ await _DL.save({filename:fn, data:txt}); }
+  catch(e){ _fallback(fn,txt); } }   // any refusal, including viewers outside the organization: offer the copyable CSV
+document.getElementById("dcsv").addEventListener("click",e=>_save(e.currentTarget,"jc_top_landlords",["group_id",...COLS.map(c=>c[1])],
+  _dashL.map(x=>[x.id,...COLS.map(c=>{const v=val(x,c[0]); return (c[0]==="chr"||c[0]==="vr")&&v===-1?"":c[0]==="dts"?x.dt:v;})])));
+document.getElementById("rccsv").addEventListener("click",e=>_save(e.currentTarget,"jc_rent_control_buildings",
+  ["lot","address","ward","neighborhood","homes","city_list","our_research","confidence","reason","exemption","exemption_ends","owner","landlord_group","tenant_questions"],
+  _rcL.map(x=>[x.k,x.a,x.w,x.h,x.u,CLN[clOf(x)],RCN[x.cat],x.cf,x.why,x.ex,x.exe,x.o,x.pf,x.qn])));
+document.getElementById("rgcsv").addEventListener("click",e=>_save(e.currentTarget,"jc_rent_control_by_landlord",RCOLS.map(c=>c[1]),
+  _rgL.map(x=>RCOLS.map(([k])=>k==="sh"?(x.sh<0?"":Math.round(x.sh)):k==="dts"?x.dt:x[k]))));
+document.getElementById("salecsv").addEventListener("click",e=>_save(e.currentTarget,"jc_sales_under_1000",
+  ["lot","address","neighborhood","homes","owner","landlord_group","sale_date","price","state_sale_code","property","buyer","unit"],
+  _saleL.flatMap(b=>b.vs.map(s=>[b.k,b.a,b.h,b.u,b.o,b.pf,s[0],s[1],s[2],s[3],s[4],s[5]]))));
+document.querySelectorAll(".csvb").forEach(b=>b.hidden=false);
+{ const st=document.getElementById("shead").closest("table"); const fix=()=>{const th=st.querySelector("th"); if(th&&th.offsetWidth) st.style.setProperty("--pin1w",th.offsetWidth+"px");};
+  try{ new ResizeObserver(fix).observe(st); }catch(_){ window.addEventListener("resize",fix); } fix(); }
+(async()=>{ try{ if(window.claude&&typeof window.claude.use==="function"){ _DL=await window.claude.use("downloads"); } }catch(_){} })();
+
+})();
+</script>

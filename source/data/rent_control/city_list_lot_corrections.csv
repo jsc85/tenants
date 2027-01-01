@@ -1,0 +1,46 @@
+city_id,city_address,city_block_lot,correct_block_lot,tax_list_address,found_in_list,source
+JC-RC-1637,89-95 WAYNE STREET,12803-6,12803-5,95 WAYNE ST.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1065,150 NEWARK AVENUE,11404-17,11404-3,150 NEWARK AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1382,252-254 SIP AVENUE,10501-13,10501-23,252-254 SIP AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-0379,122 CORBIN AVENUE,9035-16,9305-16,122 CORBIN AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1066,190 NEWARK AVENUE,11401-6,11401-3,190 NEWARK AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-0003,170 ACADEMY STREET,12301-10,12301-9,170 ACADEMY ST,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-0908,260 LIBERTY AVENUE,941-16,4202-1,260 LIBERTY AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-0064,289 BARROW STREET,13804-11,12804-11,289 BARROW ST.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1402,404 STEGMAN PARKWAY,23801-12,23801-73,404 STEGMAN PKWY.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1103,200 OCEAN AVENUE,28802-4,28802-44,200 OCEAN AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1546,232 VAN HORNE STREET,23003-28,20003-28,232 VAN HORNE ST.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1536,325 UNION STREET,20501-2,20601-2,325 UNION ST.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-0022,37 BALDWIN AVENUE,15301-4,15103-4,37 BALDWIN AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1050,236 NEW YORK AVENUE,3905-20,3902-20,236 NEW YORK AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-0100,91 BERGEN AVENUE,23902-13,23903-13,91 BERGEN AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-0029,111 BALDWIN AVENUE,12301-13,12307-13,111 BALDWIN AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1215,42 POPLAR STREET,12906-29,802-43,42 POPLAR ST.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1428,116 STUYVESANT AVENUE,12001-8,12001-32,116 STUYVESANT AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-0784,2034 JOHN F KENNEDY BOULEVARD,7105-12,23001-12,2034 KENNEDY BLVD.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1228,10-12 RANDOLPH AVENUE,23703-3,23703-2,12 RANDOLPH AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1253,88 RESERVOIR AVENUE,4905-7,4905-17,88 RESERVOIR AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1163,395 PALISADE AVENUE,2301-22,3901-22,395 PALISADE AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1024,191 MYRTLE AVENUE,231036-14,23103-14,191 MYRTLE AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-1281,5-7 RUTGERS AVENUE,2701-38,27103-38,7 RUTGERS AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-0871,57 LAIDLAW AVENUE,5903-31,5906-31,57 LAIDLAW AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-0157,141 BOORAEM AVENUE,4401-9,4904-9,141 BOORAEM AVE.,yes,our research lot check (Nov 2026): the city list carries this building under the wrong block-lot; correct lot from the 2026 tax list
+JC-RC-0288,155 CHRISTOPHER COLUMBUS DRIVE,12705-8,12705-9,155 COLUMBUS DR.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-0546,491-495 GARFIELD AVENUE,25901-19,25901-18,491-5 GARFIELD AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-0563,40 GIFFORD AVENUE,17801-44,17801-45,40 GIFFORD AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-0866,83 LAFAYETTE STREET,20005-35,20005-2,83 LAFAYETTE ST.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1089,61 OAK STREET,19503-32,19503-33,61 OAK ST.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1129,228 OGDEN AVENUE,3904-12,3904-13,228 OGDEN AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1134,168 OLD BERGEN ROAD,29305-1,29305-2,168 OLD BERGEN RD.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1151,303 PACIFIC AVENUE,2004-20,20004-20,303 PACIFIC AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1169,525 PALISADE AVENUE,2305-6,2305-36,525 PALISADE AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1173,565 PALISADE AVENUE,2304-20,2304-26,565 PALISADE AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1200,622 PAVONIA AVENUE,584-19,7905-24,622 PAVONIA AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot; pre-2018 block number"
+JC-RC-1287,42 RUTGERS AVENUE,28201-24,27205-31,42 RUTGERS AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1436,123-125 SUMMIT AVENUE,16802-21,16802-40,123-5 SUMMIT AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1543,229 VAN HORNE STREET,20002-9,20002-7,229 VAN HORNE ST.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1667,546 WEST SIDE AVENUE,19302-1,19302-1.01,546 WEST SIDE AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1698,145 WILKINSON AVENUE,23502-19,23502-18,145 WILKINSON AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot"
+JC-RC-1601,15 VROOM STREET,12306-10,12306-1,15 VROOM ST.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot; city also gives 1 unit; the tax list has 10"
+JC-RC-1257,35 ROCK STREET,1883-27,12301-1,364-366 SUMMIT AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot; found by the city map point (corner of Summit Ave and Rock St); 29 homes match; owner Rock Street Realty LLC; city lot is a pre-2018 number"
+JC-RC-1555,42-46 VAN NOSTRAND AVENUE,5902-42,25901-44.02,42 VAN NOSTRAND AVE.,yes,"our research, full-list check Dec 2 2026: the address is on a different tax lot; the city lot 5902-42 is 40 Laidlaw Ave; 42 Van Nostrand has 5 homes, matching the city count"

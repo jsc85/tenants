@@ -1,0 +1,45 @@
+block_lot,tax_list_address,homes_on_lot,development,hud_public_housing_units_2019,public_housing,confidence
+15502-1,107 MANNING AVE.,124,Lafayette II,77.0,"yes, partly (77 of 124)",high
+15601-7.01,463 PACIFIC AVE.,146,Lafayette Senior Living Center,82.0,"yes, partly (82 of 146)",high
+15601-6.02,507 GRAND ST.,63,Glenview I,38.0,"yes, partly (38 of 63)",high
+15601-6.01,511 GRAND ST.,40,Glenview Townhouses II,26.0,"yes, partly (26 public housing in a 64-unit project)",high
+15601-10,240-250 CARBON ST.,54,Barbara Place Terrace,40.0,"yes, partly (40 public housing)",medium
+20201-1,208-224 PACIFIC AVE.,38,Pacific Court,41.0,"yes, partly (41 of 72)",high
+20201-4,230-240 PACIFIC AVE.,20,Pacific Court,41.0,"yes, partly (41 of 72)",high
+20201-60,2-16 CANNON DR.,14,Pacific Court,41.0,"yes, partly (41 of 72)",high
+15601-5.01,4-16 MAY DR.,70,Woodward Terrace / Woodward Homes,45.0,"likely, partly",medium
+15502-2.01,349 WOODWARD ST.,37,Unidentified (built 2020),,unknown,low
+28702-10,199 OCEAN AVENUE,156,Berry Gardens,356.0,yes,high
+28801-21,72 DANFORTH AVE.,42,Berry Gardens,356.0,yes,high
+28801-22,82 DANFORTH AVE.,42,Berry Gardens,356.0,yes,high
+28801-2,92 DANFORTH AVENUE,0,Berry Gardens,356.0,yes,high
+7101-1,235 SIXTEENTH ST.,192,Holland Gardens,189.0,yes,high
+8301-1,514 NEWARK AVE.,0,Hudson Gardens,221.0,yes,medium
+11703-2,57 DALES AVE.,0,Marion Gardens,228.0,yes,high
+13604-1,62 FREMONT ST.,0,Booker T. Washington Apts,297.0,yes,high
+11304-15,88 ERIE ST.,48,Thomas Stewart Apts,48.0,yes,high
+13602-1.03,20 FLORENCE ST.,0,Montgomery Gardens (remaining towers),152.0,yes as of 2019; current status unknown,low
+13602-1.02,547 MONTGOMERY ST.,68,Catherine Todd Senior Living Center (rehabbed Montgomery Gardens tower),,not confirmed (not in HUD's 2019 Montgomery Gardens record),medium
+13602-1.04,194 CORNELISON AVE,40,Mill Creek Gardens,26.0,"yes, partly (26 of 126)",medium
+13602-1.06,200 CORNELISON AVE,36,Mill Creek Gardens,26.0,"yes, partly (26 of 126)",medium
+13602-1.08,214 CORNELISON AVE,28,Mill Creek Gardens,26.0,"yes, partly (26 of 126)",medium
+13602-1.09,557 MONTGOMERY ST.,21,Mill Creek Gardens,26.0,"yes, partly (26 of 126)",medium
+14601-29,4-28 HARVEY AVE.,36,Gloria Robinson Court Homes I-IV,179.0,"yes, partly (179 public housing across these lots)",medium
+14601-33,39-85 HARVEY AVE.,24,Gloria Robinson Court Homes I-IV,179.0,"yes, partly (179 public housing across these lots)",medium
+14601-27,MARCY & ROBINSON AVE.,36,Gloria Robinson Court Homes I-IV,179.0,"yes, partly (179 public housing across these lots)",medium
+14601-28,344-348 DUNCAN AVE.,24,Gloria Robinson Court Homes I-IV,179.0,"yes, partly (179 public housing across these lots)",medium
+14601-25,9-31 WILMOT AVE.,36,Gloria Robinson Court Homes I-IV,179.0,"yes, partly (179 public housing across these lots)",medium
+14601-34,103-143 HARVEY AVE.,24,Gloria Robinson Court Homes I-IV,179.0,"yes, partly (179 public housing across these lots)",medium
+14601-22.01,2-10 WILMOT AVE.,22,Gloria Robinson Court Homes I-IV,179.0,"yes, partly (179 public housing across these lots)",medium
+14601-23.01,16-134 WILMOT AVE.,20,Gloria Robinson Court Homes I-IV,179.0,"yes, partly (179 public housing across these lots)",medium
+14601-36,229-235 FREEMAN AVE.,8,Gloria Robinson Court Homes I-IV,179.0,"yes, partly (179 public housing across these lots)",medium
+25202-1.01,460 OCEAN AVE.,27,Ocean Pointe East and West,40.0,"yes, partly (40 of 59)",high
+25101-26,461 OCEAN AVE.,32,Ocean Pointe East and West,40.0,"yes, partly (40 of 59)",high
+25001-42,140 STEGMAN ST.,2,Dwight Street Homes,16.0,yes,high
+25001-45,146 STEGMAN ST.,1,Dwight Street Homes,16.0,yes,high
+25804-7,103 DWIGHT ST.,2,Dwight Street Homes,16.0,yes,high
+25804-6,107 DWIGHT ST.,2,Dwight Street Homes,16.0,yes,high
+25101-38,176 DWIGHT ST.,2,Dwight Street Homes,16.0,yes,high
+30201-1,61 MERRITT ST.,0,Curries Woods (likely),295.0,yes (development); lot match likely,medium
+,,,Unnamed HUD development,12.0,yes (development); tax lot not found,low
+18803-11,380-390 ARLINGTON AVE.,90,Arlington Gardens,,yes (per 2022 state guide; not in HUD 2019 records),medium

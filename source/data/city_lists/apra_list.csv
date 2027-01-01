@@ -1,0 +1,71 @@
+row_id,house_no,street,block,lot,lot_id,owner,ward
+1,9,Myrtle Avenue,23703,12,23703-12,9 Myrtle Realty LLC,F
+2,11,Clinton Avenue,18801,10,18801-10,"Mauro Solution, LLC",F
+3,16,Fulton Avenue,25202,42,25202-42,"Hudson Ventures, LLC",A
+4,18,Orchard Street,15104,2.01,15104-2.01,"18 Orchard JC, LLC",B
+5,26,Siedler Street,18503,33,18503-33,private individual,F
+6,28,Magnolia Avenue,9705,43,9705-43,private individual,C
+7,28,Terhune Avenue,26902,17,26902-17,Terhune Bora LLC,A
+8,29,Summit Avenue,17101,35,17101-35,private individual,F
+9,30,Terhune Avenue,26902,18,26902-18,Bron. Inc,A
+10,32,Siedler Street,18503,36,18503-36,"Hudson Ventures, LLC",F
+11,34,Charles Street,2804,43,2804-43,"377 Ogden Avenue JC, LLC",D
+12,54,Wayne Street,12901,22,12901-22,"54 WAYNE, LLC",E
+13,58,Gardner Avenue,16802,60,16802-60,Gardner Ave Holdings LLC,F
+14,61,Arlington Avenue,23603,4,23603-4,private individual,F
+15,63,Wegman Parkway,24103,6,24103-6,private individual,A
+16,79,Warner Avenue,27102,12.01,27102-12.01,private individual,A
+17,80,Astor Place,17002,55,17002-55,private individual,F
+18,81,Orient Avenue,22503,34,22503-34,"Hudson Ventures, LLC",F
+19,81.5,Orient Avenue,22503,33,22503-33,"Hudson Caliber Holding, LLC",F
+20,97,Charles Street,2604,24,2604-24,private individual,D
+21,101,Ocean Avenue,29302,31,29302-31,"103 Ocean, LLC",A
+22,103,Claremont Avenue,23201,8,23201-8,U.S. Bank National Assoc.,F
+23,103,Ocean Avenue,29302,29,29302-29,"103 Ocean, LLC",A
+24,117,Storms Avenue,15003,10,15003-10,"NJ Properties 117 USA, LLC",B
+25,125,Monitor Street,17503,1.01,17503-1.01,Jersey City Redevelopment Agency,A
+26,145,Grant Avenue,18703,9,18703-9,private individual,F
+27,159,Van Horne Street,20101,66,20101-66,private individual,A
+28,161,New York Avenue,4503,31,4503-31,"161 New York Ave, LLC",A
+29,169,Summit Avenue,15202,20,15202-20,KNS PROPERTIES 2022 LLC,B
+30,182,Claremont Avenue,22503,58,22503-58,private individual,F
+31,185,Bidwell Avenue,24002,3,24002-3,Ceeaar LLC Limited Liability Company,F
+32,195,Baldwin Avenue,10803,35,10803-35,"195 Baldwin Avenue Holdings, LLC",C
+33,197,Palisade Avenue,5902,20,5902-20,"197 Palisade Avenue, LLC",C
+34,197,Webster Avenue,2904,18,2904-18,"95 Webster JC, LLC",D
+35,199,Webster Avenue,2904,17,2904-17,"Ogden & Zabriskie JC, LLC",D
+36,200,Rose Avenue,25704,37,25704-37,private individual,A
+37,205,Clinton Avenue,18303,27,18303-27,private individual,B
+38,205,Thorne Street,2502,30,2502-30,private individual,D
+39,217,Fourth Street,11302,7,11302-7,"C&Z 217 4th Street, LLC",E
+40,221,Olean Avenue,14703,2,14703-2,private individual,B
+41,241,Clinton Avenue,18303,10,18303-10,private individual,B
+42,253,Winfield Avenue,28502,18.02,28502-18.02,private individual,A
+43,262,Linden Avenue,28001,28,28001-28,private individual,A
+44,274,Seventh Street,10006,34,10006-34,"JGA Development, LLC",E
+45,275,Forrest Street,21305,16,21305-16,"275 Forrest, LLC",F
+46,275,Third Street,11108,12,11108-12,private individual,E
+47,282,Fulton Avenue,23904,40,23904-40,private individual,B
+48,299,Bergen Avenue,22404,18,22404-18,private individual,B
+49,324,Whiton Street,19005,26,19005-26,"95 Webster JC, LLC",A
+50,355.5,Fourth Street,9902,3,9902-3,private individual,E
+51,358,Central Avenue,2901,34,2901-34,"358-360 Central Ave.,LLC",D
+52,360,Central Avenue,2901,35,2901-35,"358-360 Central Ave.,LLC",D
+53,373.5,Bramhall Avenue,19901,25,19901-25,private individual,A
+54,375,Fourth Street,11002,6,11002-6,"DM Capital Group, LLC",E
+55,415,Palisade Avenue,3902,35.01,3902-35.01,"377 Ogden JC, LLC",D
+56,415.5,Monmouth Street,9902,17,9902-17,415 Monmouth Street Associates LLC,E
+57,428,Pacific Avenue,17506,17,17506-17,private individual,A
+58,444,Palisade Avenue,3002,9,3002-9,"318 Whiton JC, LLC",D
+59,454,Palisade Avenue,3002,13,3002-13,"Paho Properties, LLC",D
+60,461,Palisade Avenue,3001,22,3001-22,CB Domestic Holdings LLC,D
+61,479,Bramhall Avenue,19603,3,19603-3,private individual,F
+62,479,Martin Luther King Drive,19501,28,19501-28,"Hudson Ventures, LLC",F
+63,512,Ocean Avenue,24102,82,24102-82,Garden State Episcopal Community Development Corp.,A
+64,622,Bramhall Avenue,18506,10,18506-10,private individual,F
+66,1123,Summit Avenue,805,11,805-11,"1123 S Ave, LLC",D
+67,3342,John F. Kennedy Boulevard,3502,35,3502-35,"218 Webster JC, LLC",D
+68,14-22,Clinton Avenue,18705,35,18705-35,14-22 Clinton JC LLC 337,F
+69,159-159A,Virginia Avenue,21002,12,21002-12,"Lakay Virginia, LLC",B
+70,364-366,Palisade Avenue,5101,1,5101-1,"Roxy 364-366, LLC",D
+71,420-420A,Pacific Avenue,17506,13,17506-13,private individual,A
